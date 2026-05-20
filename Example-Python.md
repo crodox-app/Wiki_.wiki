@@ -42,11 +42,11 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
     <:>
 
     <:function:>
-        <| async <||> |> def <<name:up>> ( <? <-{parameter}-> ?> ) -->> : <--->
+        <| async <||> |> def <<name:up>> ( <? <-{parameter}-> ?> ) -->> :
     <:>
 
     <:class:>
-        class <<name:up>> <| ( <? <<'name'>> <| , <||> |> ?> ) <||> |> : <-function->
+        class <<name:up>> <| ( <? <<'name'>> <| , <||> |> ?> ) <||> |> :
     <:>
 
     <:return:>
@@ -58,39 +58,39 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
     <:>
 
     <:if:>
-        if -->> : <--->
+        if -->> :
     <:>
 
     <:elif:>
-        elif -->> : <--->
+        elif -->> :
     <:>
 
     <:else:>
-        else : <--->
+        else :
     <:>
 
     <:for:>
-        for <<name>> in -->> : <--->
+        for <<name>> in -->> :
     <:>
 
     <:while:>
-        while -->> : <--->
+        while -->> :
     <:>
 
     <:try:>
-        try : <--->
+        try :
     <:>
 
     <:except:>
-        except <| <<'name'>> <| as <<name>> <||> |> <||> |> : <--->
+        except <| <<'name'>> <| as <<name>> <||> |> <||> |> :
     <:>
 
     <:finally:>
-        finally : <--->
+        finally :
     <:>
 
     <:with:>
-        with -->> as <<name>> : <--->
+        with -->> as <<name>> :
     <:>
 
     <:assert:>
