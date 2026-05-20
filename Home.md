@@ -31,6 +31,8 @@ Welcome to the Crodox documentation wiki. This guide covers the complete syntax,
 11. [Query Language](Query-Language)
 12. **Examples**
     - [Angular](Example-Angular)
+    - [Python](Example-Python)
+13. [Template Generator](Template-Generator)
 
 ---
 

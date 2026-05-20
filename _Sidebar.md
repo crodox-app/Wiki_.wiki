@@ -33,3 +33,7 @@
 
 **Examples**
 - [Angular](Example-Angular)
+- [Python](Example-Python)
+
+**Tools**
+- [Template Generator](Template-Generator)
