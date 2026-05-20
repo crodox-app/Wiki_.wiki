@@ -59,7 +59,7 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
 
     <:update:>
         UPDATE <<'name'>>
-        SET <? <<'name'>> = -->> <| , <||> |> ?>
+        SET <? <<'name'>> = -->> <| , <||> \n |> ?>
         <| WHERE -->> \n <||> |>
         <| ; <||> \n |>
     <:>
