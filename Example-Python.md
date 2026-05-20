@@ -42,7 +42,7 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
     <:>
 
     <:function:>
-        <| async <||> |> def <<name:up>> ( <? <-{parameter}-> <| , <||> |> ?> ) <| -> <<'name'>> <||> |> : <--->
+        <| async <||> |> def <<name:up>> ( <? <-{parameter}-> ?> ) <| -> <<'name'>> <||> |> : <--->
     <:>
 
     <:class:>
