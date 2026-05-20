@@ -36,3 +36,7 @@ Each `let` declaration overwrites the `NAME` variable, but no dependency is crea
 ```
 
 With a standard `<<name>>`, each declaration both overwrites the variable **and** establishes a dependency to the matching object.
+
+---
+
+> **See also:** [Path Variables](Variables-Path) · [Reference Variables](Variables-Reference) · [All Variables](Variables)

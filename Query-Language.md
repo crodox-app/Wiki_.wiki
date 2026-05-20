@@ -54,3 +54,7 @@ Defines the variable used. Index must be included as each variable is a list of 
 | `<~[] or ()~cutoffA~cutoffB~>` | Cuts off matching end (cuts off longest matching) |
 | `<§Input§§...<~...~>...§>` | Input template |
 | `<§Output§§...<~...~>...§>` | Output template |
+
+---
+
+> **See also:** [Variables](Variables) · [Dependency Structure](Dependency-Structure)

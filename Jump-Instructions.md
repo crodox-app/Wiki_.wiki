@@ -1,6 +1,8 @@
 # Jump Instructions
 
-The jump instruction accepts any tokens and stops at the token after the `-->>` symbol. This is useful for defining constructs where the content between start and end delimiters is irrelevant to the grammar (e.g., comments).
+The jump instruction skips all tokens until a **concrete target token** is found. Useful when the content between delimiters is irrelevant to the grammar.
+
+---
 
 ## Syntax
 
@@ -8,20 +10,31 @@ The jump instruction accepts any tokens and stops at the token after the `-->>` 
 -->> stopToken
 ```
 
+> **Rule:** The target must be a **concrete literal** — e.g., `\n`, `)`, `;`, `BEGIN`, `*/`. It cannot be an or-statement with an empty branch.
+
+---
+
 ## Examples
+
+| Pattern | Matches |
+|---------|---------|
+| `// -->> \n` | Single-line comment: from `//` to end of line |
+| `/* -->> */` | Block comment: from `/*` to `*/` |
+| `( -->> )` | Parenthesized content: skip to closing `)` |
+| `' -->> '` | String literal: from `'` to `'` |
 
 ### Single-line comment
 
 ```
-<:comment1:> // -->> \n <:>
+<*comment_line*> // -->> \n <*>
 ```
-
-Matches everything from `//` until a newline character.
 
 ### Multi-line comment
 
 ```
-<:comment2:> /* -->> */ <:>
+<*comment_block*> /* -->> */ <*>
 ```
 
-Matches everything from `/*` until `*/`.
+---
+
+> **Next:** [Variables](Variables) — Capturing tokens and controlling scope.

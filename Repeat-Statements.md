@@ -1,12 +1,16 @@
 # Repeat Statements
 
-The repeat statement indicates that the syntax within it can repeat multiple times in succession. An empty string (zero occurrences) is also accepted.
+The repeat statement matches a pattern **zero or more times** in succession.
+
+---
 
 ## Syntax
 
 ```
 <? ... ?>
 ```
+
+---
 
 ## Example
 
@@ -16,10 +20,15 @@ A function with a comma-separated parameter list:
 <:function:> function <<name>> ( <? <<var>> <| , <||> |> ?> ) { <---> } <:>
 ```
 
-This matches:
-- `function myFunc ( ) { ... }` — zero parameters
-- `function myFunc ( x ) { ... }` — one parameter
-- `function myFunc ( x , y ) { ... }` — multiple parameters
-- `function myFunc ( x , y , z ) { ... }` — any number of parameters
+| Input | Repetitions |
+|-------|-------------|
+| `function myFunc ( ) { }` | 0 |
+| `function myFunc ( x ) { }` | 1 |
+| `function myFunc ( x , y ) { }` | 2 |
+| `function myFunc ( x , y , z ) { }` | 3 |
 
-The `<| , <||> |>` inside the repeat provides an optional comma separator between repetitions.
+> **Pattern:** `<| , <||> |>` inside the repeat provides an optional comma separator between repetitions.
+
+---
+
+> **Next:** [Jump Instructions](Jump-Instructions) — Skipping tokens until a target is found.

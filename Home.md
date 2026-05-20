@@ -1,44 +1,127 @@
-# Crodox Tutorial
+# Crodox Documentation
 
 **Changing Software Development for Good — Simplifying the Complex**
 
-Welcome to the Crodox documentation wiki. This guide covers the complete syntax, grammar structures, dependency rules, and query language used in Crodox.
+Welcome to the official Crodox documentation. Crodox is a grammar definition tool that lets you describe how source code is structured — files, objects, variables, and their relationships — so it can be parsed, queried, and understood.
 
 ---
 
-## Table of Contents
+## How It Works
 
-1. [Syntax Overview](Syntax-Overview)
-2. [Dependency Structure](Dependency-Structure)
-3. [Grammar & Subgrammar Structure](Grammar-and-Subgrammar-Structure)
-4. [Objects](Objects)
-5. [Sub-bodies](Sub-bodies)
-6. [References](References)
-7. [Or Statements](Or-Statements)
-8. [Repeat Statements](Repeat-Statements)
-9. [Jump Instructions](Jump-Instructions)
-10. [Variables](Variables)
-    - [Variable Declarations](Variable-Declarations)
-    - [Path Variables `<<"path">>`](Variables-Path)
-    - [Reference Variables `<<'name'>>`](Variables-Reference)
-    - [Uppercase Variables `<<NAME>>`](Variables-Uppercase)
-    - [Scoping: `:following`](Variables-Following)
-    - [Scoping: `:up`](Variables-Up)
-    - [Scoping: `:down`](Variables-Down)
-    - [Scoping: `:siblings`](Variables-Siblings)
-    - [Scoping: `:global`](Variables-Global)
-    - [Scoping: `:hook`](Variables-Hook)
-11. [Query Language](Query-Language)
-12. **Examples**
-    - [Angular](Example-Angular)
-    - [Python](Example-Python)
-    - [T-SQL](Example-TSQL)
-13. [Template Generator](Template-Generator)
+```mermaid
+graph LR
+    subgraph "Grammar Definition"
+        FILE["<b>File</b><br/><code>&lt;~ file.xy ~&gt;</code>"]
+        VOBJ["<b>Visible Object</b><br/><code>&lt;: name :&gt;</code>"]
+        HOBJ["<b>Hidden Object</b><br/><code>&lt;* name *&gt;</code>"]
+        FILE --> VOBJ
+        FILE --> HOBJ
+    end
+
+    subgraph "Inside Objects"
+        VAR["<b>Variable</b><br/><code>&lt;&lt; var &gt;&gt;</code>"]
+        SUB["<b>Sub-body</b><br/><code>&lt;---&gt;</code>"]
+        REF["<b>Reference</b><br/><code>&lt;-{ref}-&gt;</code>"]
+        OR["<b>Or Statement</b><br/><code>&lt;| a &lt;||&gt; b |&gt;</code>"]
+        REP["<b>Repeat</b><br/><code>&lt;? ... ?&gt;</code>"]
+        JUMP["<b>Jump</b><br/><code>--&gt;&gt; target</code>"]
+    end
+
+    VOBJ --> VAR
+    VOBJ --> SUB
+    VOBJ --> REF
+    VOBJ --> OR
+    VOBJ --> REP
+    VOBJ --> JUMP
+
+    subgraph "Output"
+        TREE["Dependency<br/>Tree"]
+        QUERY["Query<br/>Language"]
+    end
+
+    VAR --> TREE
+    TREE --> QUERY
+
+    style FILE fill:#4a90d9,color:#fff
+    style VOBJ fill:#7b68ee,color:#fff
+    style HOBJ fill:#888,color:#fff
+    style VAR fill:#e67e22,color:#fff
+    style TREE fill:#27ae60,color:#fff
+    style QUERY fill:#27ae60,color:#fff
+```
 
 ---
 
-## Contact
+## Quick Start
 
-Crodox Software GmbH  
-An der Mauer 4, 73479 Ellwangen, Germany  
-[www.crodox.com](http://www.crodox.com)
+| Step | Topic | Description |
+|:----:|-------|-------------|
+| 1 | [Syntax Overview](Syntax-Overview) | All grammar elements at a glance |
+| 2 | [Objects](Objects) | Visible `<: :>` and hidden `<* *>` building blocks |
+| 3 | [Sub-bodies](Sub-bodies) | Nesting child objects inside parents |
+| 4 | [References](References) | Reusing objects without nesting |
+| 5 | [Variables](Variables) | Capturing tokens and controlling scope |
+| 6 | [Query Language](Query-Language) | Querying the dependency tree |
+
+---
+
+## Full Reference
+
+### Core Concepts
+
+| Page | Description |
+|------|-------------|
+| [Syntax Overview](Syntax-Overview) | Complete syntax reference table |
+| [Objects](Objects) | Visible vs. hidden objects |
+| [Sub-bodies](Sub-bodies) | `<--->` child object nesting |
+| [References](References) | `<-{ref}->` object substitution |
+| [Or Statements](Or-Statements) | `<\| a <\|\|> b \|>` alternatives |
+| [Repeat Statements](Repeat-Statements) | `<? ... ?>` repeating patterns |
+| [Jump Instructions](Jump-Instructions) | `-->>` skip to target |
+
+### Grammar Structure
+
+| Page | Description |
+|------|-------------|
+| [Grammar & Subgrammar Structure](Grammar-and-Subgrammar-Structure) | File composition and subgrammar nesting |
+| [Dependency Structure](Dependency-Structure) | How objects form dependency trees |
+
+### Variables & Scoping
+
+| Page | Description |
+|------|-------------|
+| [Variables Overview](Variables) | All variable types and scoping rules |
+| [Declarations](Variable-Declarations) | How variables are declared |
+| [Path `<<"path">>`](Variables-Path) | File path references |
+| [Reference `<<'name'>>`](Variables-Reference) | Dependency-creating references |
+| [Uppercase `<<NAME>>`](Variables-Uppercase) | Overwrite variables |
+| [Scope: `:following`](Variables-Following) | Default forward scope |
+| [Scope: `:up`](Variables-Up) | Parent scope |
+| [Scope: `:down`](Variables-Down) | Child scope |
+| [Scope: `:siblings`](Variables-Siblings) | Sibling scope |
+| [Scope: `:global`](Variables-Global) | Global scope |
+| [Scope: `:hook`](Variables-Hook) | Hook scope |
+
+### Advanced
+
+| Page | Description |
+|------|-------------|
+| [Query Language](Query-Language) | Querying parsed dependency trees |
+
+### Examples
+
+| Language | Description |
+|----------|-------------|
+| [Angular](Example-Angular) | Multi-file grammar (`.ts`, `.html`, `.css`, `.module.ts`, `.service.ts`, `.component.ts`) |
+| [Python](Example-Python) | Single-file grammar with indentation-based scoping |
+| [T-SQL](Example-TSQL) | SQL grammar with `BEGIN ... END` sub-bodies |
+
+### Tools
+
+| Tool | Description |
+|------|-------------|
+| [Template Generator](Template-Generator) | Python CLI to generate starter Crodox definitions |
+
+---
+
+<sub>Crodox Software GmbH · An der Mauer 4, 73479 Ellwangen, Germany · [www.crodox.com](http://www.crodox.com)</sub>

@@ -1,31 +1,61 @@
 # Sub-bodies
 
-A sub-body defines where child objects can appear within an object definition. Child objects are listed in a tree-like structure.
+Sub-bodies define where child objects can appear within a parent object, creating hierarchical nesting.
 
-## Basic Sub-body
+---
 
-The `<--->` syntax defines a sub-body that accepts any child object.
+## How Sub-bodies Work
+
+```mermaid
+graph TD
+    subgraph "<--->  Default Sub-body"
+        CLASS1["<b>class</b>"] <-->|"both-sided<br/>dependency"| FUNC1["<b>function</b>"]
+    end
+
+    subgraph "<-function->  Typed Sub-body"
+        CLASS2["<b>class</b>"] ---|"no dependency<br/>on child"| FUNC2["<b>function</b>"]
+        FUNC2 -->|"depends on<br/>parent"| CLASS2
+    end
+
+    style CLASS1 fill:#4a90d9,color:#fff
+    style FUNC1 fill:#7b68ee,color:#fff
+    style CLASS2 fill:#4a90d9,color:#fff
+    style FUNC2 fill:#7b68ee,color:#fff
+```
+
+---
+
+## Basic Sub-body `<--->`
+
+Accepts **any** child object. Creates a both-sided dependency between parent and child.
 
 ```
 <*{}*> { <---> } <*>
 <:class:> class <<name>> () { <---> } <:>
 ```
 
-A sub-body can contain objects which are listed as child nodes in a tree-like structure.
+---
 
-## Typed Sub-body
+## Typed Sub-body `<-name->`
 
-Object types can be listed within sub-bodies to control the dependency structure.
+Accepts only the **named** object type. Only the child depends on the parent — not the other way around.
 
 ```
-<*{}*> { <---> } <*>
 <:class:> class <<name>> () { <-function-> } <:>
 <:function:> function <<name>> () { <---> } <:>
 ```
 
-### Dependency Behavior
+This allows loosely coupled structures — e.g., functions within a class where the class doesn't depend on its functions.
 
-- **Default:** A parent node has a dependency on its child nodes (both-sided).
-- **Typed sub-body:** If the object type is specified in the sub-body (e.g., `<-function->`), only the child node depends on the parent — **not** the other way around.
+---
 
-This allows you to define structures where certain children are loosely coupled to their parent, such as functions within a class.
+## Dependency Comparison
+
+| Sub-body | Accepts | Parent → Child | Child → Parent |
+|----------|---------|:--------------:|:--------------:|
+| `<--->` | Any object | ✅ | ✅ |
+| `<-name->` | Named type only | ❌ | ✅ |
+
+---
+
+> **Next:** [References](References) — Substituting objects into other definitions.

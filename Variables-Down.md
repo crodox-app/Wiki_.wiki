@@ -45,3 +45,7 @@ The function parameter `hhh` (declared with `:down`) is only visible within the 
 ```
 
 With default scope, the parameter would also be visible to younger siblings, causing `let ccc = hhh` to resolve to the parameter instead of the outer variable.
+
+---
+
+> **See also:** [`:following`](Variables-Following) · [`:up`](Variables-Up) · [`:siblings`](Variables-Siblings) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)

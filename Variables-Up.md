@@ -44,3 +44,7 @@ class C1 ( ) {
 ```
 
 With default scope, `F2` would only be visible to younger siblings and their downstream — it would **not** be visible to `F1` (an older sibling) or the parent scope above it.
+
+---
+
+> **See also:** [`:following`](Variables-Following) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)

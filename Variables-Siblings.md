@@ -38,3 +38,7 @@ The `aaa` variable is visible to sibling elements at the same level, but **not**
 ```
 
 With default scope, `aaa` would also be visible inside the nested `{ }` block (downstream elements).
+
+---
+
+> **See also:** [`:following`](Variables-Following) · [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)

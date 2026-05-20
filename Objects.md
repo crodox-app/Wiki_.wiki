@@ -1,23 +1,80 @@
 # Objects
 
-Objects are the fundamental building blocks of a Crodox grammar definition. There are two types of objects: **visible** and **invisible** (hidden).
+Objects are the fundamental building blocks of a Crodox grammar. Every pattern you define — a class, a function, a comment — is an object. There are two types: **visible** and **hidden**.
+
+---
+
+## At a Glance
+
+```mermaid
+graph LR
+    subgraph "Visible Objects  <: :>"
+        V1["Can be referenced"]
+        V2["Appear in dependency graph"]
+        V3["Support sub-bodies & references"]
+    end
+
+    subgraph "Hidden Objects  <* *>"
+        H1["Cannot be referenced"]
+        H2["Not in dependency graph"]
+        H3["Structural / organizational"]
+    end
+
+    style V1 fill:#7b68ee,color:#fff
+    style V2 fill:#7b68ee,color:#fff
+    style V3 fill:#7b68ee,color:#fff
+    style H1 fill:#888,color:#fff
+    style H2 fill:#888,color:#fff
+    style H3 fill:#888,color:#fff
+```
+
+---
 
 ## Visible Objects `<: :>`
 
-Visible objects can be referenced by other objects and appear in the dependency graph.
+Visible objects can be referenced by other objects and appear in the dependency graph. Use them for named language constructs.
 
 ```
-<:visible:> class <<name>> () { <---> } <:>
+<:class:> class <<name>> () { <---> } <:>
+<:function:> function <<name>> () { <---> } <:>
 ```
 
-## Invisible (Hidden) Objects `<* *>`
+**Key properties:**
+- Have a **name** between `<:` and `:>`
+- Can contain [sub-bodies](Sub-bodies), [references](References), [variables](Variables), and all other elements
+- Participate in the [dependency structure](Dependency-Structure)
+- Can be used as [references](References) in other objects: `<-{class}->` 
 
-Invisible objects are used for structural purposes. They cannot be referenced by other objects.
+---
+
+## Hidden Objects `<* *>`
+
+Hidden objects are structural — they define patterns the parser needs to recognize but don't participate in the dependency graph.
 
 ```
-<*invisible*> { <---> } <*>
+<*comment*> // -->> \n <*>
+<*()*> ( <---> ) <*>
 ```
 
-## Key Difference
+**Key properties:**
+- Have a **name** between `<*` and `*>`
+- Cannot be referenced by other objects
+- Not shown in the dependency graph
+- Ideal for: comments, delimiters, structural brackets
 
-Both `<:>` and `<*>` define objects. However, only **visible objects** can be referenced. Invisible objects are mainly used for structural definitions that organize the grammar without participating in the dependency graph.
+---
+
+## Comparison
+
+| Feature | Visible `<: :>` | Hidden `<* *>` |
+|---------|:----------------:|:--------------:|
+| Named | ✅ | ✅ |
+| Referenceable | ✅ | ❌ |
+| In dependency graph | ✅ | ❌ |
+| Sub-bodies | ✅ | ✅ |
+| Variables | ✅ | ✅ |
+| Use case | Language constructs | Structural patterns |
+
+---
+
+> **Next:** [Sub-bodies](Sub-bodies) — Nesting child objects inside parents.

@@ -1,18 +1,24 @@
 # Variable Declarations
 
-All variable declaration forms available in Crodox:
+All declaration forms available in Crodox, shown with their type and default scope.
 
-```
-<< variable >>
-<< "path" >>
-<< 'variable' >>
-<< VARIABLE >>
-<< variable:hook >>
-<< variable:global >>
-<< variable:up >>
-<< variable:siblings >>
-<< variable:down >>
-<< variable:following >>
-```
+---
 
-See the [Variables](Variables) page for a summary table and links to detailed documentation on each form.
+## Declaration Forms
+
+| Syntax | Type | Scope | Behavior |
+|--------|------|-------|----------|
+| `<< variable >>` | Standard | `:following` | Creates dependency, overwrites |
+| `<< "path" >>` | Path | — | File path reference |
+| `<< 'variable' >>` | Reference | — | Creates dependency, no overwrite |
+| `<< VARIABLE >>` | Uppercase | — | Overwrites, no dependency |
+| `<< variable:following >>` | Standard | `:following` | Explicit default scope |
+| `<< variable:up >>` | Standard | `:up` | Visible to parent |
+| `<< variable:down >>` | Standard | `:down` | Visible to children |
+| `<< variable:siblings >>` | Standard | `:siblings` | Visible to all siblings |
+| `<< variable:global >>` | Standard | `:global` | Visible everywhere |
+| `<< variable:hook >>` | Standard | `:hook` | Cross-file matching |
+
+---
+
+> **See also:** [Variables Overview](Variables) · [Path](Variables-Path) · [Reference](Variables-Reference) · [Uppercase](Variables-Uppercase)

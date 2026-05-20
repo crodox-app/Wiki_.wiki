@@ -1,14 +1,34 @@
 # References
 
-References substitute recurring objects in certain places. They do not appear as child objects; instead, their variables are added to the object that refers to them.
+References substitute reusable object patterns into other definitions. The referenced object's **variables** are merged into the parent — without creating a child relationship.
 
-> **Important:** References do not accept empty strings.
+---
+
+## How References Work
+
+```mermaid
+graph LR
+    FUNC["<b>function</b><br/>&lt;-{string, int}-&gt;"] -.->|"merges variables"| STR["<b>string</b><br/>&lt;&lt;var&gt;&gt;"]
+    FUNC -.->|"merges variables"| INT["<b>int</b><br/>&lt;&lt;var&gt;&gt;"]
+
+    style FUNC fill:#4a90d9,color:#fff
+    style STR fill:#e67e22,color:#fff
+    style INT fill:#e67e22,color:#fff
+```
+
+> **Key:** Referenced objects do **not** appear as children. Only their variables are merged.
+
+---
 
 ## Syntax
 
 ```
 <-{ refA, refB ... }->
 ```
+
+> References **cannot** be empty.
+
+---
 
 ## Example
 
@@ -19,10 +39,24 @@ Define reusable parameter types:
 <:int:> int <<var>> <:>
 ```
 
-Use them as references within a function definition:
+Use them as references in a function definition:
 
 ```
 <:function:> function <<name>> ( <-{string, int}-> ) { <---> } <:>
 ```
 
-In this example, the function object can accept `string` or `int` parameters. The variables from the referenced objects (`<<var>>`) are added to the function object's variable set, but the referenced objects themselves do not appear as children in the tree.
+The function can accept `string` or `int` parameters. The `<<var>>` variable from each referenced object is added to the function's variable set.
+
+---
+
+## vs. Sub-bodies
+
+| Feature | Reference `<-{}->`  | Sub-body `<--->` |
+|---------|:-------------------:|:----------------:|
+| Creates children | ❌ | ✅ |
+| Merges variables | ✅ | ❌ |
+| Appears in tree | ❌ | ✅ |
+
+---
+
+> **Next:** [Or Statements](Or-Statements) — Matching one of several alternatives.

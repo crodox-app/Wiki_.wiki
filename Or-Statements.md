@@ -1,6 +1,8 @@
 # Or Statements
 
-Or statements allow you to define alternative paths within an object definition.
+Or statements define alternative paths — the parser matches **one** of the listed options.
+
+---
 
 ## Syntax
 
@@ -8,17 +10,24 @@ Or statements allow you to define alternative paths within an object definition.
 <| optionA <||> optionB <||> ... |>
 ```
 
+---
+
 ## Example
 
-A function that can be `private`, `public`, or neither:
+A function with an optional visibility modifier:
 
 ```
 <:function:> <| private <||> public <||> |> function <<name>> ( ) { <---> } <:>
 ```
 
-This matches any of:
-- `private function myFunc ( ) { ... }`
-- `public function myFunc ( ) { ... }`
-- `function myFunc ( ) { ... }` (empty option = optional)
+| Input | Matched Option |
+|-------|----------------|
+| `private function myFunc () { }` | `private` |
+| `public function myFunc () { }` | `public` |
+| `function myFunc () { }` | *(empty — optional)* |
 
-> **Note:** An empty option before the closing `|>` means the entire or-block is optional (zero occurrences accepted).
+> **Tip:** An empty option before `|>` makes the entire or-block **optional** (zero occurrences accepted).
+
+---
+
+> **Next:** [Repeat Statements](Repeat-Statements) — Matching a pattern zero or more times.

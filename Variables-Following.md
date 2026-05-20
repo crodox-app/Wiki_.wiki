@@ -39,3 +39,7 @@ class C1 ( ) {
 - `yyy = xxx` → resolves to the first `xxx` (the one at the same level — the inner `xxx` is not visible outside its block)
 
 Variables with `:following` scope are visible to younger siblings and their downstream, following the hierarchical order.
+
+---
+
+> **See also:** [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)

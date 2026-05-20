@@ -36,3 +36,7 @@ The `<<'name'>>` creates a dependency to the matching `hhh` object but does **no
 ```
 
 With a standard `<<name>>`, the variable **is** overwritten, so subsequent references resolve to the new object.
+
+---
+
+> **See also:** [Path Variables](Variables-Path) · [Uppercase Variables](Variables-Uppercase) · [All Variables](Variables)

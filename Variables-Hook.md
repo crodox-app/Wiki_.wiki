@@ -44,3 +44,7 @@ The `:hook` variable `name` in the `.ts` file connects to matching variables acr
 - Any file in the project that uses `aaa-component` establishes a dependency
 
 This is particularly useful for framework patterns (like Angular) where components are referenced across multiple file types (.ts, .html, .css).
+
+---
+
+> **See also:** [`:following`](Variables-Following) · [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:global`](Variables-Global)

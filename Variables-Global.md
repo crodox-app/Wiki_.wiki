@@ -38,3 +38,7 @@ The `aaa` variable is visible everywhere in the file — to all siblings, upstre
 ```
 
 With default scope, `aaa` would only be visible to younger siblings and their downstream.
+
+---
+
+> **See also:** [`:following`](Variables-Following) · [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:hook`](Variables-Hook)
