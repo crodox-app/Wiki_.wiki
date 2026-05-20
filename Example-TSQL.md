@@ -53,7 +53,7 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
 
     <:insert:>
         INSERT INTO <<'name'>> <| ( <? <<'name'>> <| , <||> |> ?> ) <||> |>
-        <| VALUES ( <? -->> <| , <||> |> ?> ) <||> |>
+        <| VALUES ( -->> ) <||> |>
         <| ; <||> \n |>
     <:>
 
