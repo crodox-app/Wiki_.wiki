@@ -33,9 +33,9 @@
         SELECT <| TOP <<name>> <||> |> <? <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> <| , <||> |> ?> 
         <| FROM <? <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> <| , <||> |> ?> <||> |>
         <? <-{join}-> ?>
-        <| WHERE -->> <||> |>
+        <| WHERE -->> \n <||> |>
         <| GROUP BY <? <<'name'>> <| , <||> |> ?> <||> |>
-        <| HAVING -->> <||> |>
+        <| HAVING -->> \n <||> |>
         <| ORDER BY <? <<'name'>> <| ASC <||> DESC <||> |> <| , <||> |> ?> <||> |>
         <| ; <||> \n |>
     <:>
@@ -49,13 +49,13 @@
     <:update:>
         UPDATE <<'name'>>
         SET <? <<'name'>> = -->> <| , <||> |> ?>
-        <| WHERE -->> <||> |>
+        <| WHERE -->> \n <||> |>
         <| ; <||> \n |>
     <:>
 
     <:delete:>
         DELETE FROM <<'name'>>
-        <| WHERE -->> <||> |>
+        <| WHERE -->> \n <||> |>
         <| ; <||> \n |>
     <:>
 
@@ -83,7 +83,7 @@
     <:column_def:>
         <<name>> <<'name'>> <| ( <<name>> ) <||> |>
         <| NOT NULL <||> NULL <||> |>
-        <| DEFAULT -->> <||> |>
+        <| DEFAULT -->> \n <||> |>
         <| PRIMARY KEY <||> |>
         <| IDENTITY ( <<name>> , <<name>> ) <||> |>
         <| REFERENCES <<'name'>> ( <<'name'>> ) <||> |>
@@ -107,7 +107,7 @@
     <:>
 
     <:param:>
-        <<name>> <<'name'>> <| = -->> <||> |> <| OUTPUT <||> |> <| , <||> |>
+        <<name>> <<'name'>> <| = -->> <| , <||> \n |> <||> |> <| OUTPUT <||> |> <| , <||> |>
     <:>
 
     <:create_proc:>

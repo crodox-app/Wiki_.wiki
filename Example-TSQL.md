@@ -44,9 +44,9 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
         SELECT <| TOP <<name>> <||> |> <? <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> <| , <||> |> ?>
         <| FROM <? <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> <| , <||> |> ?> <||> |>
         <? <-{join}-> ?>
-        <| WHERE -->> <||> |>
+        <| WHERE -->> \n <||> |>
         <| GROUP BY <? <<'name'>> <| , <||> |> ?> <||> |>
-        <| HAVING -->> <||> |>
+        <| HAVING -->> \n <||> |>
         <| ORDER BY <? <<'name'>> <| ASC <||> DESC <||> |> <| , <||> |> ?> <||> |>
         <| ; <||> \n |>
     <:>
@@ -60,13 +60,13 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
     <:update:>
         UPDATE <<'name'>>
         SET <? <<'name'>> = -->> <| , <||> |> ?>
-        <| WHERE -->> <||> |>
+        <| WHERE -->> \n <||> |>
         <| ; <||> \n |>
     <:>
 
     <:delete:>
         DELETE FROM <<'name'>>
-        <| WHERE -->> <||> |>
+        <| WHERE -->> \n <||> |>
         <| ; <||> \n |>
     <:>
 
@@ -94,7 +94,7 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
     <:column_def:>
         <<name>> <<'name'>> <| ( <<name>> ) <||> |>
         <| NOT NULL <||> NULL <||> |>
-        <| DEFAULT -->> <||> |>
+        <| DEFAULT -->> \n <||> |>
         <| PRIMARY KEY <||> |>
         <| IDENTITY ( <<name>> , <<name>> ) <||> |>
         <| REFERENCES <<'name'>> ( <<'name'>> ) <||> |>
@@ -118,7 +118,7 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
     <:>
 
     <:param:>
-        <<name>> <<'name'>> <| = -->> <||> |> <| OUTPUT <||> |> <| , <||> |>
+        <<name>> <<'name'>> <| = -->> <| , <||> \n |> <||> |> <| OUTPUT <||> |> <| , <||> |>
     <:>
 
     <:create_proc:>
