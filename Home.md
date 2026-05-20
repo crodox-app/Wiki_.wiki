@@ -29,6 +29,8 @@ Welcome to the Crodox documentation wiki. This guide covers the complete syntax,
     - [Scoping: `:global`](Variables-Global)
     - [Scoping: `:hook`](Variables-Hook)
 11. [Query Language](Query-Language)
+12. **Examples**
+    - [Angular](Example-Angular)
 
 ---
 
