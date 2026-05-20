@@ -1,0 +1,90 @@
+<~"FROM".py~>
+
+    <*comment_line*> # -->> \n <*>
+    <*comment_block*> <| """ -->> """ <||> ''' -->> ''' |> <*>
+
+    <*()*> ( <---> ) <*>
+    <*[]*> [ <---> ] <*>
+    <*{}*> { <---> } <*>
+
+    <:import:>
+        import <<name:up>> <| as <<name:up>> <||> |> \n
+    <:>
+
+    <:from_import:>
+        from <<"FROM">> import <| <<name:up>> <||> ( <? <<name:up>> <| , <||> |> ?> ) |> \n
+    <:>
+
+    <:decorator:>
+        @ <<'name'>> <| ( <? <| <<'name'>> <||> ' <<'name'>> ' <||> " <<'name'>> " <||> <<name>> |> <| , <||> |> ?> ) <||> |> \n
+    <:>
+
+    <:variable:>
+        <<name>> <| : <<'name'>> <||> |> = -->> \n
+    <:>
+
+    <:parameter:>
+        <<name>> <| : <<'name'>> <||> |> <| = -->> <| , <||> ) |> <||> <| , <||> ) |> |>
+    <:>
+
+    <:function:>
+        <| async <||> |> def <<name:up>> ( <? <-{parameter}-> ?> ) <| -> <<'name'>> <||> |> : <--->
+    <:>
+
+    <:class:>
+        class <<name:up>> <| ( <? <<'name'>> <| , <||> |> ?> ) <||> |> : <-function->
+    <:>
+
+    <:return:>
+        return -->> \n
+    <:>
+
+    <:raise:>
+        raise <<'name'>> ( -->> ) \n
+    <:>
+
+    <:if:>
+        if -->> : <--->
+    <:>
+
+    <:elif:>
+        elif -->> : <--->
+    <:>
+
+    <:else:>
+        else : <--->
+    <:>
+
+    <:for:>
+        for <<name>> in -->> : <--->
+    <:>
+
+    <:while:>
+        while -->> : <--->
+    <:>
+
+    <:try:>
+        try : <--->
+    <:>
+
+    <:except:>
+        except <| <<'name'>> <| as <<name>> <||> |> <||> |> : <--->
+    <:>
+
+    <:finally:>
+        finally : <--->
+    <:>
+
+    <:with:>
+        with -->> as <<name>> : <--->
+    <:>
+
+    <:assert:>
+        assert -->> \n
+    <:>
+
+    <:pass:>
+        pass \n
+    <:>
+
+<~>
