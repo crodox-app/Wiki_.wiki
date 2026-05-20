@@ -28,7 +28,7 @@
     <:>
 
     <:function:>
-        <| async <||> |> def <<name:up>> ( <? <-{parameter}-> ?> ) <| -> <<'name'>> <||> |> : <--->
+        <| async <||> |> def <<name:up>> ( <? <-{parameter}-> ?> ) -->> : <--->
     <:>
 
     <:class:>
