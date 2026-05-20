@@ -36,11 +36,14 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
         <| EXEC <||> EXECUTE |> <<'name'>> <? <<name>> <| , <||> |> ?> <| ; <||> \n |>
     <:>
 
+    <:join:>
+        <| INNER <||> LEFT <||> RIGHT <||> FULL <||> CROSS <||> |> JOIN <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> ON -->> \n
+    <:>
+
     <:select:>
         SELECT <| TOP <<name>> <||> |> <? <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> <| , <||> |> ?>
-        <| FROM <? <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |>
-            <| <| INNER <||> LEFT <||> RIGHT <||> FULL <||> CROSS |> JOIN <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> ON -->> <| , <||> |> <||> |>
-        ?> <||> |>
+        <| FROM <? <| <<'name'>> <||> <<name>> |> <| <| AS <||> |> <<name>> <||> |> <| , <||> |> ?> <||> |>
+        <? <-{join}-> ?>
         <| WHERE -->> <||> |>
         <| GROUP BY <? <<'name'>> <| , <||> |> ?> <||> |>
         <| HAVING -->> <||> |>
@@ -178,7 +181,8 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
 
 | Object | Purpose | Key Features |
 |---|---|---|
-| `select` | `SELECT` queries | Optional `TOP`, column list (repeat), `FROM` with optional `JOIN` (5 join types), `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY` with `ASC`/`DESC` |
+| `join` | `[INNER\|LEFT\|RIGHT\|FULL\|CROSS] JOIN ... ON` | Separate object referenced by `select`; ON condition jumps to `\n`; also matches plain `JOIN` (empty type branch) |
+| `select` | `SELECT` queries | Optional `TOP`, column list (repeat), `FROM` with comma-separated tables, repeated `join` references, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY` with `ASC`/`DESC` |
 | `insert` | `INSERT INTO` | Table name, optional column list, optional `VALUES` row |
 | `update` | `UPDATE ... SET ... WHERE` | Table name, repeated `col = expr` assignments, optional `WHERE` |
 | `delete` | `DELETE FROM ... WHERE` | Table name, optional `WHERE` clause |
