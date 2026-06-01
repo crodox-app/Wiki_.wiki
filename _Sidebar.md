@@ -3,6 +3,7 @@
 ---
 
 ### Getting Started
+- [Getting Started](Getting-Started)
 - [Syntax Overview](Syntax-Overview)
 
 ### Core Concepts

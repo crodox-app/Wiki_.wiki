@@ -56,12 +56,13 @@ graph LR
 
 | Step | Topic | Description |
 |:----:|-------|-------------|
-| 1 | [Syntax Overview](Syntax-Overview) | All grammar elements at a glance |
-| 2 | [Objects](Objects) | Visible `<: :>` and hidden `<* *>` building blocks |
-| 3 | [Sub-bodies](Sub-bodies) | Nesting child objects inside parents |
-| 4 | [References](References) | Reusing objects without nesting |
-| 5 | [Variables](Variables) | Capturing tokens and controlling scope |
-| 6 | [Query Language](Query-Language) | Querying the dependency tree |
+| 1 | [Getting Started](Getting-Started) | Sign in, link GitHub, create your first template |
+| 2 | [Syntax Overview](Syntax-Overview) | All grammar elements at a glance |
+| 3 | [Objects](Objects) | Visible `<: :>` and hidden `<* *>` building blocks |
+| 4 | [Sub-bodies](Sub-bodies) | Nesting child objects inside parents |
+| 5 | [References](References) | Reusing objects without nesting |
+| 6 | [Variables](Variables) | Capturing tokens and controlling scope |
+| 7 | [Query Language](Query-Language) | Querying the dependency tree |
 
 ---
 
