@@ -1,22 +1,26 @@
 # Bubbles
 
-**Bubbles** are workspaces that connect a grammar template to a GitHub repository. They are the core unit for parsing, browsing, querying, and slicing your codebase.
+The **Bubbles** tab lists all your bubbles. A bubble connects a [Template](App-Template) to a GitHub repository and produces a pull request.
+
+```mermaid
+flowchart LR
+    A[Select Repo] --> B[Select Template]
+    B --> C[Create Bubble]
+    C --> D[Parsing]
+    D --> E[Browse & Query]
+    E --> F[PR into GitHub]
+```
 
 ---
 
 ## Creating a Bubble
 
 1. Switch to the **Bubbles** tab
-2. Enter a name (e.g., `Angular`)
-3. Click **create**
+2. Select a **repository** from your [linked GitHub repos](App-GitHub)
+3. Select the **template** to apply
+4. Click **create**
 
-> **Note:** Creation may take a few seconds. Performance will improve in the release version.
-
----
-
-## Parsing
-
-After creating a Bubble, Crodox parses the linked repository using your [Template](App-Template).
+Crodox parses the repository using the selected template and creates a bubble entry in the list.
 
 | Status | Indicator |
 |--------|-----------|
@@ -27,12 +31,11 @@ After creating a Bubble, Crodox parses the linked repository using your [Templat
 
 ## Browsing Results
 
-Once parsing completes:
+Once parsing completes, click a bubble to inspect the results:
 
-1. **Select a repository** from the dropdown at the top
-2. **Browse parsed files** — each file is listed with a checkbox
-3. **Inspect details** — click a file to view its parsed structure in the right panel
-4. Use the **toggle** in the top right to switch views
+- **Browse parsed files** — each file is listed with a checkbox
+- **Inspect details** — click a file to view its parsed structure in the right panel
+- Use the **toggle** in the top right to switch views
 
 ---
 
@@ -42,21 +45,19 @@ At the bottom of the results view, use the [Query Language](Query-Language) to s
 
 ---
 
-## Slicing into Pull Requests
+## Creating a Pull Request
 
-Bubbles allow you to slice the parsed repository into separate **pull requests**:
+After reviewing the parsed structure, create a **pull request** directly into your GitHub repository:
 
-- Select files and objects to group into logical units
-- Each PR represents a self-contained change set based on the dependency structure
-- The dependency graph ensures PRs are coherent and don't break cross-file relationships
+- Select the files and objects to include
+- Crodox uses the dependency graph to ensure the PR is coherent
+- The PR is pushed to your linked GitHub repository
 
 ---
 
 ## Deleting a Bubble
 
-1. Switch to the **Bubbles** tab
-2. Enter the bubble name
-3. Click **delete**
+Click **delete** next to a bubble entry to remove it from the list.
 
 ---
 
