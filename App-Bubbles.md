@@ -7,7 +7,7 @@ flowchart LR
     A[Select Repo] --> B[Select Template]
     B --> C[Create Bubble]
     C --> D[Parsing]
-    D --> E[Browse & Query]
+    D --> E[Browse & Select]
     E --> F[PR into GitHub]
 ```
 
@@ -16,48 +16,34 @@ flowchart LR
 ## Creating a Bubble
 
 1. Switch to the **Bubbles** tab
-2. Select a **repository** from your [linked GitHub repos](App-GitHub)
-3. Select the **template** to apply
-4. Click **create**
+2. Enter a name in the text field at the bottom (e.g., `pythontest0106`)
+3. Click **create**
 
-Crodox parses the repository using the selected template and creates a bubble entry in the list.
-
-| Status | Indicator |
-|--------|-----------|
-| Parsing | Hourglass icon with **"Parsing... (started HH:MM:SS)"** in yellow |
-| Finished | Checkmark with **"Finished at HH:MM:SS"** in green |
+Crodox parses the linked repository using the selected [Template](App-Template). The header shows the **Repository** and **Project ID** for the active bubble.
 
 ---
 
 ## Browsing Results
 
-Once parsing completes, click a bubble to inspect the results:
+Once parsing completes, the bubble view shows two panels:
 
-- **Browse parsed files** — each file is listed with a checkbox
-- **Inspect details** — click a file to view its parsed structure in the right panel
+| Panel | Content |
+|-------|---------|
+| **Left — File tree** | Parsed files and folders, expanded into their grammar objects (e.g., `comment_block`, `import`, `parameter`). Each node has a **checkbox** for selection. |
+| **Right — Detail view** | Content of the selected file or object. Shows the actual code matched by the grammar. |
+
+- Expand folders and files to see the parsed structure down to individual grammar objects
 - Use the **toggle** in the top right to switch views
-
----
-
-## Querying
-
-At the bottom of the results view, use the [Query Language](Query-Language) to search and filter the parsed dependency tree.
+- **Check** files or objects to select them for a pull request
 
 ---
 
 ## Creating a Pull Request
 
-After reviewing the parsed structure, create a **pull request** directly into your GitHub repository:
+After selecting files and objects with the checkboxes:
 
-- Select the files and objects to include
-- Crodox uses the dependency graph to ensure the PR is coherent
+- Crodox uses the [Dependency Structure](Dependency-Structure) to ensure the PR is coherent
 - The PR is pushed to your linked GitHub repository
-
----
-
-## Deleting a Bubble
-
-Click **delete** next to a bubble entry to remove it from the list.
 
 ---
 
