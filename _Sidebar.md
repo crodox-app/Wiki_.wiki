@@ -6,6 +6,11 @@
 - [Getting Started](Getting-Started)
 - [Syntax Overview](Syntax-Overview)
 
+### App
+- [Template](App-Template)
+- [Bubbles](App-Bubbles)
+- [GitHub Integration](App-GitHub)
+
 ### Core Concepts
 - [Objects](Objects)
 - [Sub-bodies](Sub-bodies)
