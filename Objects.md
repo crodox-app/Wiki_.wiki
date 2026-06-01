@@ -1,6 +1,7 @@
 # Objects
 
-Objects are the fundamental building blocks of a Crodox grammar. Every pattern you define — a class, a function, a comment — is an object. There are two types: **visible** and **hidden**.
+Objects are the fundamental building blocks of a Crodox grammar. Every pattern you define 
+— a class, a function, a comment — is an object. There are two types: **visible** and **hidden**.
 
 ---
 
