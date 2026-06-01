@@ -33,7 +33,7 @@ The `:hook` scope connects a variable to **any variable of the same type and tex
 ```
 
 ```
-<:element:> < <<name>> -->> > <---> < <<name>> > <:>
+<:element:> < <<name>> -->> > <---> </ <<name>> > <:>
 ```
 
 ### Behavior

@@ -58,9 +58,10 @@ Hidden objects are structural — they define patterns the parser needs to recog
 
 **Key properties:**
 - Have a **name** between `<*` and `*>`
-- Cannot be referenced by other objects
 - Not shown in the dependency graph
 - Ideal for: comments, delimiters, structural brackets
+
+> **Note:** The distinction between visible and hidden objects is not yet fully implemented. Currently, all objects behave like visible objects. This will change in a future version.
 
 ---
 
@@ -69,11 +70,13 @@ Hidden objects are structural — they define patterns the parser needs to recog
 | Feature | Visible `<: :>` | Hidden `<* *>` |
 |---------|:----------------:|:--------------:|
 | Named | ✅ | ✅ |
-| Referenceable | ✅ | ❌ |
+| Referenceable | ✅ | ✅ * |
 | In dependency graph | ✅ | ❌ |
 | Sub-bodies | ✅ | ✅ |
 | Variables | ✅ | ✅ |
 | Use case | Language constructs | Structural patterns |
+
+\* *Currently all objects behave as visible. The distinction will be enforced in a future version.*
 
 ---
 

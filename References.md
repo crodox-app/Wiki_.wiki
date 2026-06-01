@@ -49,6 +49,18 @@ The function can accept `string` or `int` parameters. The `<<var>>` variable fro
 
 ---
 
+## Behavior
+
+When a reference is used, the parser attempts to match the referenced object's pattern at that position in the input. If a match is found:
+
+1. The referenced object's **variables** are captured and merged into the parent object
+2. The referenced object itself does **not** appear as a child in the dependency tree
+3. Multiple references are tried in order — the first matching definition wins
+
+This makes references ideal for reusable patterns like type annotations, parameter lists, or modifier keywords that need to contribute variables without creating structural nesting.
+
+---
+
 ## vs. Sub-bodies
 
 | Feature | Reference `<-{}->`  | Sub-body `<--->` |
