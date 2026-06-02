@@ -1,6 +1,20 @@
 # Jump Instructions
 
-The jump instruction skips all tokens until a **concrete target token** is found. Useful when the content between delimiters is irrelevant to the grammar.
+The jump instruction skips all tokens until a **concrete target token** is found.
+
+---
+
+## When to Use Jumps
+
+Jumps are intended for **comments** and **string literals** — cases where the content between delimiters is irrelevant to the grammar and may contain tokens (like brackets) that would confuse the parser.
+
+> **Prefer [Sub-bodies](Sub-bodies) over jumps** for all other cases. A jump skips over *everything* until the target token, which can quickly lead to problems if the target token appears earlier than expected or is missing entirely.
+
+| Use Case | Recommended |
+|----------|-------------|
+| Comments (`//`, `/* */`) | Jump |
+| String literals (`'...'`, `"..."`) | Jump |
+| Structured content (blocks, parameters, expressions) | [Sub-body](Sub-bodies) |
 
 ---
 
@@ -22,7 +36,6 @@ The jump instruction skips all tokens until a **concrete target token** is found
 |---------|---------|
 | `// -->> \n` | Single-line comment: from `//` to end of line |
 | `/* -->> */` | Block comment: from `/*` to `*/` |
-| `( -->> )` | Parenthesized content: skip to closing `)` |
 | `' -->> '` | String literal: from `'` to `'` |
 
 ### Single-line comment
