@@ -47,4 +47,22 @@ With default scope, `F2` would only be visible to younger siblings and their dow
 
 ---
 
+---
+
+## In Practice
+
+The [Basics grammar](Example-Basics) uses `:up` on imports, classes, and functions:
+
+| Declaration | Why `:up`? |
+|---|---|
+| `import <<name:up>>` | Imported name must be visible to sibling objects. In `testFile.txt`, `C2` is imported and then used in `C2.F3()` and `C2.F4()`. |
+| `class <<NAME:up>>` | Class name must be visible to siblings and the parent file. `C1` is used by `refference` objects at file level. |
+| `function <<NAME:up>>` | Function name visible to parent class. `F1` and `F2` are referenced via `C1.F1()` using dependency selection. |
+
+Without `:up`, the `refference` objects at the bottom of `testFile.txt` would not be able to resolve `C1`, `C2`, `F1`, etc.
+
+> See [Repo Analysis - Variable Resolution](Repo-Analysis#variable-resolution) for the full resolution walkthrough.
+
+---
+
 > **See also:** [`:following`](Variables-Following) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)

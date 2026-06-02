@@ -39,4 +39,21 @@ With a standard `<<name>>`, the variable **is** overwritten, so subsequent refer
 
 ---
 
+---
+
+## In Practice
+
+The [Basics grammar](Example-Basics) uses `<<'name'>>` in two objects:
+
+| Object | Usage | Effect |
+|---|---|---|
+| `variable` | `let <<NAME>> <? = <<'name'>> ?>` | `let xxx = zzz` - creates a dependency from `xxx` to `zzz` without overwriting the variable |
+| `refference` | `<<'name'>> . <<![class\|function]name!>>` | `C1.F1(aaa)` - `'C1'` creates a dependency to class C1, `'aaa'` creates a dependency to variable aaa |
+
+In `testFile.txt`, `let xxx = zzz` inside function F1 creates a dependency to `variable zzz` in the parent class C1. Because `<<'name'>>` is used (not `<<name>>`), the `name` variable is not overwritten - later references still resolve correctly.
+
+> See [Repo Analysis - Variable Resolution](Repo-Analysis#variable-resolution) for the full resolution chain.
+
+---
+
 > **See also:** [Path Variables](Variables-Path) · [Uppercase Variables](Variables-Uppercase) · [All Variables](Variables)

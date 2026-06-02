@@ -39,4 +39,23 @@ Crodox resolves variables and dependencies using a scoping system that controls 
 
 ---
 
+---
+
+## In Practice
+
+The [Basics grammar](Example-Basics) demonstrates several dependency patterns in the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo):
+
+| Source | Target | Mechanism |
+|---|---|---|
+| `testFile.txt` | `bridgeTest2.txt` | Path variable `<<"FROM".txt>>` in import |
+| `let xxx` in F1 | `variable zzz` in C1 | Reference `<<'name'>>` resolves upward |
+| `C1.F1(aaa)` | `class C1` | Reference `<<'name'>>` |
+| `C1.F1(aaa)` | `function F1` | Dependency selection `<<![class\|function]name!>>` |
+| `C1.F1(aaa)` | `variable aaa` | Reference `<<'name'>>` for the argument |
+| `let yyy = eee` in F4 | `parameter eee` (F4) | `:down` parameter shadows class-level `eee` |
+
+> See [Repo Analysis](Repo-Analysis) for the full parsed trees and [Analysing a Repository](Analysing-a-Repository) for a step-by-step walkthrough.
+
+---
+
 > **See also:** [Variables](Variables) - Types and scoping · [Grammar Structure](Grammar-and-Subgrammar-Structure) - File composition

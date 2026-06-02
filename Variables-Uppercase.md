@@ -39,4 +39,20 @@ With a standard `<<name>>`, each declaration both overwrites the variable **and*
 
 ---
 
+---
+
+## In Practice
+
+The [Basics grammar](Example-Basics) uses `<<NAME>>` for class names, function names, and variable declarations:
+
+| Object | Declaration | Why uppercase? |
+|---|---|---|
+| `class` | `class <<NAME:up>>` | The class name should be visible (`:up`) but declaring a class should not create a dependency to another object |
+| `function` | `function <<NAME:up>>` | Same - the name is declared, not referencing something |
+| `variable` | `let <<NAME>>` | Declaring a variable just stores the name. The dependency comes from the optional `= <<'name'>>` part |
+
+In `testFile.txt`, `let aaa ;` and `let bbb ;` each capture a `NAME` without creating dependencies. But `let xxx = zzz ;` captures `NAME = xxx` (no dependency) and `'name' = zzz` (creates dependency).
+
+---
+
 > **See also:** [Path Variables](Variables-Path) · [Reference Variables](Variables-Reference) · [All Variables](Variables)

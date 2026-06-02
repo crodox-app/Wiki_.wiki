@@ -81,4 +81,22 @@ Hidden objects are structural - they define patterns the parser needs to recogni
 
 ---
 
+## In Practice
+
+In the [Basics grammar](Example-Basics), all objects are visible:
+
+| Object | Type | Why visible? |
+|---|---|---|
+| `import` | `<: :>` | Needs to be referenceable so imported names can be resolved across files |
+| `class` | `<: :>` | Must appear in the dependency graph so references like `C1.F1()` can link to it |
+| `function` | `<: :>` | Referenced via dependency selection `<<![class\|function]name!>>` |
+| `variable` | `<: :>` | Must be referenceable for `<<'name'>>` dependencies like `let xxx = zzz` |
+| `refference` | `<: :>` | Creates dependency links between objects |
+
+If the Basics grammar also handled comments (e.g., `// hello world` in `refFile.txt`), those would be **hidden** objects since they carry no dependency information.
+
+> See [Analysing a Repository](Analysing-a-Repository) for how these objects appear in a parsed result.
+
+---
+
 > **Next:** [Sub-bodies](Sub-bodies) - Nesting child objects inside parents.

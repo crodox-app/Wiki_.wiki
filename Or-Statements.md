@@ -30,4 +30,20 @@ A function with an optional visibility modifier:
 
 ---
 
+---
+
+## In Practice
+
+The [Basics grammar](Example-Basics) uses or-statements in several places:
+
+| Object | Or-statement | Alternatives |
+|---|---|---|
+| `import` | `<\| <<name:up>> <\|\|> { <<name:up>> } \|>` | Direct import (`import X`) or destructured import (`import { X }`) |
+| `import` | `<\| ; <\|\|> \n \|>` | Import ends with semicolon or newline |
+| `class` / `function` | `<\| , <\|\|> <<NAME:down>> \|>` | Parameter preceded by comma, or first parameter (no comma) |
+
+In the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo), `import { C2 } from './bridgeTest2.txt'` matches the `{ <<name:up>> }` branch, while `import C3 from '../refFile.txt'` would match the `<<name:up>>` branch.
+
+---
+
 > **Next:** [Repeat Statements](Repeat-Statements) - Matching a pattern zero or more times.

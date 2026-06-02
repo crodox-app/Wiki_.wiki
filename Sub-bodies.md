@@ -58,4 +58,21 @@ This allows loosely coupled structures - e.g., functions within a class where th
 
 ---
 
+---
+
+## In Practice
+
+The [Basics grammar](Example-Basics) uses both types:
+
+| Object | Sub-body | Effect |
+|---|---|---|
+| `class` | `<-function, class, refference, variable->` | Typed - only these four types can appear inside a class. The class does not depend on its children. |
+| `function` | `<-function_->` | Wildcard (underscore) - any object type can appear inside a function body. |
+
+In the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo), `class C1` contains `function F1`, `function F2`, and several `variable` objects. These are allowed by the typed sub-body. If the source code contained an `import` inside the class, it would not be parsed because `import` is not listed.
+
+> See [Repo Analysis](Repo-Analysis) for the full parsed object trees.
+
+---
+
 > **Next:** [References](References) - Substituting objects into other definitions.
