@@ -4,7 +4,7 @@ This guide walks you through setting up Crodox and creating your first grammar t
 
 ---
 
-## Step 1 — Sign In
+## Step 1 - Sign In
 
 1. Open the Crodox app at your organization's URL
 2. Enter your **email address** and click **Send login code**
@@ -12,7 +12,7 @@ This guide walks you through setting up Crodox and creating your first grammar t
 
 ---
 
-## Step 2 — Set Up Your Profile
+## Step 2 - Set Up Your Profile
 
 After signing in, you land on the **Github** tab.
 
@@ -24,7 +24,7 @@ Once authorized, the page shows "GitHub account linked" with your GitHub usernam
 
 ---
 
-## Step 3 — Create a Template
+## Step 3 - Create a Template
 
 Switch to the **Template** tab. This is where you define your Crodox grammar.
 
@@ -45,7 +45,7 @@ Click **save** when done. The parser validates your template:
 
 ---
 
-## Step 4 — Create a Bubble
+## Step 4 - Create a Bubble
 
 Switch to the **Bubbles** tab.
 
@@ -58,18 +58,18 @@ The bubble opens with your template linked. You can now select a repository to t
 
 ---
 
-## Step 5 — Browse Parsed Results
+## Step 5 - Browse Parsed Results
 
 After parsing completes (shown as a green **"Finished at ..."** message), the results view opens:
 
 1. **Select a repository** from the dropdown at the top
-2. **Browse parsed files** — each file from the repository is listed with a checkbox
-3. **Inspect file details** — click on a file to see its parsed structure in the detail panel on the right
+2. **Browse parsed files** - each file from the repository is listed with a checkbox
+3. **Inspect file details** - click on a file to see its parsed structure in the detail panel on the right
 4. Use the **toggle** in the top right to switch between views
 
 ---
 
-## Step 6 — Query the Structure
+## Step 6 - Query the Structure
 
 At the bottom of the results view, you can **search and query** the parsed dependency tree using the [Query Language](Query-Language).
 
@@ -77,7 +77,7 @@ This lets you filter and find specific objects, dependencies, and relationships 
 
 ---
 
-## Step 7 — Slice into Pull Requests
+## Step 7 - Slice into Pull Requests
 
 Switch to the **Bubbles** tab to work with the parsed structure:
 
@@ -143,7 +143,7 @@ If the template is valid but parsing fails on your repository:
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| Parsing hangs | Grammar is too broad or has infinite loops | Review [Repeat Statements](Repeat-Statements) — ensure repeats have proper terminators |
+| Parsing hangs | Grammar is too broad or has infinite loops | Review [Repeat Statements](Repeat-Statements) - ensure repeats have proper terminators |
 | Objects not found | Grammar doesn't match the actual source code | Compare your definition against the real file syntax |
-| Wrong dependencies | Variable scoping is incorrect | Review [Variables](Variables) — check `:following`, `:up`, `:down` scopes |
-| Files not linked | Path variable name doesn't match file grammar name | Ensure `<~"FROM".ts~>` and `<<"FROM".ts>>` share the same name — see [Path Variables](Variables-Path) |
+| Wrong dependencies | Variable scoping is incorrect | Review [Variables](Variables) - check `:following`, `:up`, `:down` scopes |
+| Files not linked | Path variable name doesn't match file grammar name | Ensure `<~"FROM".ts~>` and `<<"FROM".ts>>` share the same name - see [Path Variables](Variables-Path) |

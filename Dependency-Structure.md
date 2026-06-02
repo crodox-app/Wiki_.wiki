@@ -22,11 +22,11 @@ Crodox resolves variables and dependencies using a scoping system that controls 
 | Syntax | Creates Dependency | Overwrites Variable | Notes |
 |--------|:------------------:|:-------------------:|-------|
 | `title:any` | ✅ | ✅ | Standard behavior |
-| `TITLE:any` | ❌ | ✅ | Uppercase — no dependency |
-| `'title'` | ✅ | ❌ | Reference — no overwrite |
-| `"title"` | File path | — | Must match file path bridge definitions |
-| `![x\|y]title!` | ✅ (sub-body) | — | Limits to object types `x`, `y` |
-| `<-A,B->` | One-sided | — | Child → parent only for types A, B |
+| `TITLE:any` | ❌ | ✅ | Uppercase - no dependency |
+| `'title'` | ✅ | ❌ | Reference - no overwrite |
+| `"title"` | File path | - | Must match file path bridge definitions |
+| `![x\|y]title!` | ✅ (sub-body) | - | Limits to object types `x`, `y` |
+| `<-A,B->` | One-sided | - | Child → parent only for types A, B |
 
 ---
 
@@ -39,4 +39,4 @@ Crodox resolves variables and dependencies using a scoping system that controls 
 
 ---
 
-> **See also:** [Variables](Variables) — Types and scoping · [Grammar Structure](Grammar-and-Subgrammar-Structure) — File composition
+> **See also:** [Variables](Variables) - Types and scoping · [Grammar Structure](Grammar-and-Subgrammar-Structure) - File composition

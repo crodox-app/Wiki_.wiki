@@ -1,6 +1,6 @@
 # References
 
-References substitute reusable object patterns into other definitions. The referenced object's **variables** are merged into the parent — without creating a child relationship.
+References substitute reusable object patterns into other definitions. The referenced object's **variables** are merged into the parent - without creating a child relationship.
 
 ---
 
@@ -55,7 +55,7 @@ When a reference is used, the parser attempts to match the referenced object's p
 
 1. The referenced object's **variables** are captured and merged into the parent object
 2. The referenced object itself does **not** appear as a child in the dependency tree
-3. Multiple references are tried in order — the first matching definition wins
+3. Multiple references are tried in order - the first matching definition wins
 
 This makes references ideal for reusable patterns like type annotations, parameter lists, or modifier keywords that need to contribute variables without creating structural nesting.
 
@@ -71,4 +71,4 @@ This makes references ideal for reusable patterns like type annotations, paramet
 
 ---
 
-> **Next:** [Or Statements](Or-Statements) — Matching one of several alternatives.
+> **Next:** [Or Statements](Or-Statements) - Matching one of several alternatives.

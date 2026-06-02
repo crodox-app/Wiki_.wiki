@@ -37,7 +37,7 @@ graph TB
 | Syntax | Type | Creates Dependency | Overwrites |
 |--------|------|--------------------|-----------|
 | `<< var >>` | Standard | ✅ | ✅ |
-| `<< "path" >>` | Path | — | — |
+| `<< "path" >>` | Path | - | - |
 | `<< 'var' >>` | Reference | ✅ | ❌ |
 | `<< VAR >>` | Uppercase | ❌ | ✅ |
 
@@ -69,4 +69,4 @@ graph TB
 
 ---
 
-> **Next:** [Variable Declarations](Variable-Declarations) — How variables are declared in grammar definitions.
+> **Next:** [Variable Declarations](Variable-Declarations) - How variables are declared in grammar definitions.

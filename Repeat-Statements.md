@@ -31,4 +31,4 @@ A function with a comma-separated parameter list:
 
 ---
 
-> **Next:** [Jump Instructions](Jump-Instructions) — Skipping tokens until a target is found.
+> **Next:** [Jump Instructions](Jump-Instructions) - Skipping tokens until a target is found.

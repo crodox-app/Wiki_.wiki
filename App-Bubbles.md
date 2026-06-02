@@ -29,8 +29,8 @@ Once parsing completes, the bubble view shows two panels:
 
 | Panel | Content |
 |-------|---------|
-| **Left — File tree** | Parsed files and folders, expanded into their grammar objects (e.g., `comment_block`, `import`, `parameter`). Each node has a **checkbox** for selection. |
-| **Right — Detail view** | Content of the selected file or object. Shows the actual code matched by the grammar. |
+| **Left - File tree** | Parsed files and folders, expanded into their grammar objects (e.g., `comment_block`, `import`, `parameter`). Each node has a **checkbox** for selection. |
+| **Right - Detail view** | Content of the selected file or object. Shows the actual code matched by the grammar. |
 
 - Expand folders and files to see the parsed structure down to individual grammar objects
 - Use the **toggle** in the top right to switch views
@@ -47,4 +47,4 @@ After selecting files and objects with the checkboxes:
 
 ---
 
-> **See also:** [Template](App-Template) — Write grammar definitions · [GitHub Integration](App-GitHub) — Link your account
+> **See also:** [Template](App-Template) - Write grammar definitions · [GitHub Integration](App-GitHub) - Link your account

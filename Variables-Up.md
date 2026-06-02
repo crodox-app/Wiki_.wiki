@@ -43,7 +43,7 @@ class C1 ( ) {
 <:ref:> <<'name'>> ( ) ; <:>
 ```
 
-With default scope, `F2` would only be visible to younger siblings and their downstream — it would **not** be visible to `F1` (an older sibling) or the parent scope above it.
+With default scope, `F2` would only be visible to younger siblings and their downstream - it would **not** be visible to `F1` (an older sibling) or the parent scope above it.
 
 ---
 

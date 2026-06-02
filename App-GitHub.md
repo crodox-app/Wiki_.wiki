@@ -28,4 +28,4 @@ To add or remove repositories from the listing:
 
 ---
 
-> **See also:** [Getting Started](Getting-Started) — Full setup walkthrough · [Bubbles](App-Bubbles) — Parse repositories
+> **See also:** [Getting Started](Getting-Started) - Full setup walkthrough · [Bubbles](App-Bubbles) - Parse repositories

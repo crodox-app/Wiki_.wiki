@@ -1,8 +1,8 @@
 # Crodox Documentation
 
-**Changing Software Development for Good — Simplifying the Complex**
+**Changing Software Development for Good - Simplifying the Complex**
 
-Welcome to the official Crodox documentation. Crodox is a grammar definition tool that lets you describe how source code is structured — files, objects, variables, and their relationships — so it can be parsed, queried, and understood.
+Welcome to the official Crodox documentation. Crodox is a grammar definition tool that lets you describe how source code is structured - files, objects, variables, and their relationships - so it can be parsed, queried, and understood.
 
 ---
 

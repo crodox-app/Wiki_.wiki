@@ -197,7 +197,7 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
 | `return` | `RETURN [value]` | Optional return expression |
 | `print` | `PRINT expr` | Diagnostic output |
 
-### DDL – Tables
+### DDL - Tables
 
 | Object | Purpose | Notes |
 |---|---|---|
@@ -206,7 +206,7 @@ This page documents the complete Crodox grammar definition for **T-SQL** (Transa
 | `alter_table` | `ALTER TABLE` | Three or-branches: `ADD`, `DROP COLUMN`, `ALTER COLUMN` |
 | `drop_table` | `DROP TABLE [IF EXISTS]` | Optional `IF EXISTS` guard |
 
-### DDL – Programmable Objects
+### DDL - Programmable Objects
 
 | Object | Purpose | Notes |
 |---|---|---|

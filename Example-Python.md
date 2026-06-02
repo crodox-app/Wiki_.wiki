@@ -120,20 +120,20 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
 
 | Object | Description |
 |---|---|
-| `import` | `import module` with optional `as alias` — uses [`:up` scope](Variables-Up) so the name is visible to all siblings |
-| `from_import` | `from module import name` — uses [path variable](Variables-Path) `<<"FROM">>` for cross-file dependency |
+| `import` | `import module` with optional `as alias` - uses [`:up` scope](Variables-Up) so the name is visible to all siblings |
+| `from_import` | `from module import name` - uses [path variable](Variables-Path) `<<"FROM">>` for cross-file dependency |
 
 ### Decorators
 
 | Object | Description |
 |---|---|
-| `decorator` | `@name(args)` — uses [reference variable](Variables-Reference) `<<'name'>>` to link to the decorator definition without overwriting |
+| `decorator` | `@name(args)` - uses [reference variable](Variables-Reference) `<<'name'>>` to link to the decorator definition without overwriting |
 
 ### Functions & Classes
 
 | Object | Description |
 |---|---|
-| `parameter` | Function parameter with optional type annotation and default value — used as a [Reference](References) inside `function` |
+| `parameter` | Function parameter with optional type annotation and default value - used as a [Reference](References) inside `function` |
 | `function` | `def name(params):` with optional `async` and return type annotation. Uses [`:up` scope](Variables-Up) and [typed sub-body](Sub-bodies) `<-{parameter}->` for params |
 | `class` | `class Name(bases):` with optional inheritance list. Uses `<-function->` [typed sub-body](Sub-bodies) so methods depend on the class but not vice versa |
 
@@ -148,12 +148,12 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
 | Object | Description |
 |---|---|
 | `if` / `elif` / `else` | Conditional blocks |
-| `for` | For loop — captures the loop variable `<<name>>` |
+| `for` | For loop - captures the loop variable `<<name>>` |
 | `while` | While loop |
-| `try` / `except` / `finally` | Exception handling — `except` captures the exception type and optional alias |
-| `with` | Context manager — captures the alias `<<name>>` |
+| `try` / `except` / `finally` | Exception handling - `except` captures the exception type and optional alias |
+| `with` | Context manager - captures the alias `<<name>>` |
 | `return` | Return statement |
-| `raise` | Raise statement — references the exception class |
+| `raise` | Raise statement - references the exception class |
 | `assert` | Assert statement |
 | `pass` | Pass placeholder |
 

@@ -35,16 +35,16 @@ You have three options to get a grammar definition into the editor:
 
 When you click **save**, the parser validates your grammar:
 
-- **Valid** — The template is saved. You can now use it in a [Bubble](App-Bubbles) to parse repositories.
-- **Error** — The parser rejects the template. Check the [Troubleshooting](Getting-Started#troubleshooting) section for common fixes.
+- **Valid** - The template is saved. You can now use it in a [Bubble](App-Bubbles) to parse repositories.
+- **Error** - The parser rejects the template. Check the [Troubleshooting](Getting-Started#troubleshooting) section for common fixes.
 
 ---
 
 ## Export / Import
 
-- **export** — Downloads the current template as a `.crodox` file for sharing or backup
-- **import** — Loads a `.crodox` file into the editor, replacing the current content
+- **export** - Downloads the current template as a `.crodox` file for sharing or backup
+- **import** - Loads a `.crodox` file into the editor, replacing the current content
 
 ---
 
-> **See also:** [Bubbles](App-Bubbles) — Parse repositories with your template · [Syntax Overview](Syntax-Overview) — Grammar element reference
+> **See also:** [Bubbles](App-Bubbles) - Parse repositories with your template · [Syntax Overview](Syntax-Overview) - Grammar element reference

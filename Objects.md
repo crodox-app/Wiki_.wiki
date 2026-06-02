@@ -1,7 +1,7 @@
 # Objects
 
 Objects are the fundamental building blocks of a Crodox grammar. Every pattern you define 
-— a class, a function, a comment — is an object. There are two types: **visible** and **hidden**.
+- a class, a function, a comment - is an object. There are two types: **visible** and **hidden**.
 
 ---
 
@@ -50,7 +50,7 @@ Visible objects can be referenced by other objects and appear in the dependency 
 
 ## Hidden Objects `<* *>`
 
-Hidden objects are structural — they define patterns the parser needs to recognize but don't participate in the dependency graph.
+Hidden objects are structural - they define patterns the parser needs to recognize but don't participate in the dependency graph.
 
 ```
 <*comment*> // -->> \n <*>
@@ -81,4 +81,4 @@ Hidden objects are structural — they define patterns the parser needs to recog
 
 ---
 
-> **Next:** [Sub-bodies](Sub-bodies) — Nesting child objects inside parents.
+> **Next:** [Sub-bodies](Sub-bodies) - Nesting child objects inside parents.

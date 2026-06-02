@@ -78,8 +78,8 @@ Files can nest subgrammars using the file syntax. Each subgrammar **inherits** o
 
 ## Priority
 
-When two object definitions match the same input, the **upper** definition takes priority. Objects are matched in the order they are defined — top to bottom.
+When two object definitions match the same input, the **upper** definition takes priority. Objects are matched in the order they are defined - top to bottom.
 
 ---
 
-> **See also:** [Dependency Structure](Dependency-Structure) — How objects form dependency trees.
+> **See also:** [Dependency Structure](Dependency-Structure) - How objects form dependency trees.

@@ -30,7 +30,7 @@ function Class () {
 <:import:> import <<name>> from <<"FROM".js>> <:>
 ```
 
-The `<<"FROM".js>>` variable captures the file path and creates a dependency between `file.js` and `otherfile.js`. The string symbols (`"`, `'`, `` ` ``) do not need to be referred to in the Crodox definition — string objects get combined to an `§§§` input element within the input parser.
+The `<<"FROM".js>>` variable captures the file path and creates a dependency between `file.js` and `otherfile.js`. The string symbols (`"`, `'`, `` ` ``) do not need to be referred to in the Crodox definition - string objects get combined to an `§§§` input element within the input parser.
 
 ---
 
@@ -60,7 +60,7 @@ File variables should share the **same name** as the file grammar definition to 
 <~"FROM".ts~>       <<"FROM".ts>>
 ```
 
-The file definition `<~"FROM".ts~>` and the path variable `<<"FROM".ts>>` both use `"FROM"` — this is how Crodox links a file reference to the correct subgrammar.
+The file definition `<~"FROM".ts~>` and the path variable `<<"FROM".ts>>` both use `"FROM"` - this is how Crodox links a file reference to the correct subgrammar.
 
 ---
 

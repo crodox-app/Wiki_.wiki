@@ -52,10 +52,10 @@ graph TD
 
 | Syntax | Type | Scope | Description |
 |--------|------|-------|-------------|
-| `<< var >>` | Standard | `:following` | Default — visible to following siblings |
-| `<< "path" >>` | Path | — | File path reference | 
-| `<< 'ref' >>` | Reference | — | Creates dependency, no overwrite |
-| `<< VAR >>` | Uppercase | — | Overwrites value, no dependency |
+| `<< var >>` | Standard | `:following` | Default - visible to following siblings |
+| `<< "path" >>` | Path | - | File path reference | 
+| `<< 'ref' >>` | Reference | - | Creates dependency, no overwrite |
+| `<< VAR >>` | Uppercase | - | Overwrites value, no dependency |
 | `<< var:following >>` | Standard | `:following` | Explicit forward scope (default) |
 | `<< var:up >>` | Standard | `:up` | Visible to parent objects |
 | `<< var:down >>` | Standard | `:down` | Visible to child objects |
@@ -65,4 +65,4 @@ graph TD
 
 ---
 
-> **Next:** [Objects](Objects) — Learn about visible and hidden building blocks.
+> **Next:** [Objects](Objects) - Learn about visible and hidden building blocks.

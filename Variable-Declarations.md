@@ -9,9 +9,9 @@ All declaration forms available in Crodox, shown with their type and default sco
 | Syntax | Type | Scope | Behavior |
 |--------|------|-------|----------|
 | `<< variable >>` | Standard | `:following` | Creates dependency, overwrites |
-| `<< "path" >>` | Path | — | File path reference |
-| `<< 'variable' >>` | Reference | — | Creates dependency, no overwrite |
-| `<< VARIABLE >>` | Uppercase | — | Overwrites, no dependency |
+| `<< "path" >>` | Path | - | File path reference |
+| `<< 'variable' >>` | Reference | - | Creates dependency, no overwrite |
+| `<< VARIABLE >>` | Uppercase | - | Overwrites, no dependency |
 | `<< variable:following >>` | Standard | `:following` | Explicit default scope |
 | `<< variable:up >>` | Standard | `:up` | Visible to parent |
 | `<< variable:down >>` | Standard | `:down` | Visible to children |

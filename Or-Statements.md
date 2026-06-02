@@ -1,6 +1,6 @@
 # Or Statements
 
-Or statements define alternative paths — the parser matches **one** of the listed options.
+Or statements define alternative paths - the parser matches **one** of the listed options.
 
 ---
 
@@ -24,10 +24,10 @@ A function with an optional visibility modifier:
 |-------|----------------|
 | `private function myFunc () { }` | `private` |
 | `public function myFunc () { }` | `public` |
-| `function myFunc () { }` | *(empty — optional)* |
+| `function myFunc () { }` | *(empty - optional)* |
 
 > **Tip:** An empty option before `|>` makes the entire or-block **optional** (zero occurrences accepted).
 
 ---
 
-> **Next:** [Repeat Statements](Repeat-Statements) — Matching a pattern zero or more times.
+> **Next:** [Repeat Statements](Repeat-Statements) - Matching a pattern zero or more times.

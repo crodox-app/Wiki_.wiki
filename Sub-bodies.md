@@ -38,14 +38,14 @@ Accepts **any** child object. Creates a both-sided dependency between parent and
 
 ## Typed Sub-body `<-name->`
 
-Accepts only the **named** object type. Only the child depends on the parent — not the other way around.
+Accepts only the **named** object type. Only the child depends on the parent - not the other way around.
 
 ```
 <:class:> class <<name>> () { <-function-> } <:>
 <:function:> function <<name>> () { <---> } <:>
 ```
 
-This allows loosely coupled structures — e.g., functions within a class where the class doesn't depend on its functions.
+This allows loosely coupled structures - e.g., functions within a class where the class doesn't depend on its functions.
 
 ---
 
@@ -58,4 +58,4 @@ This allows loosely coupled structures — e.g., functions within a class where 
 
 ---
 
-> **Next:** [References](References) — Substituting objects into other definitions.
+> **Next:** [References](References) - Substituting objects into other definitions.

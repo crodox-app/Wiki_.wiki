@@ -1,6 +1,6 @@
 # Variables: `:siblings` Scope
 
-The `:siblings` scope makes a variable visible **only** for siblings' elements — no downstream visibility.
+The `:siblings` scope makes a variable visible **only** for siblings' elements - no downstream visibility.
 
 ## Syntax
 

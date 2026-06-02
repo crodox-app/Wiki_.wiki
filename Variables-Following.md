@@ -6,7 +6,7 @@ The `:following` scope is the **default** scope for variables. It makes the vari
 
 ```
 << name:following >>
-<< name >>          (equivalent — :following is the default)
+<< name >>          (equivalent - :following is the default)
 ```
 
 ## Example
@@ -36,7 +36,7 @@ class C1 ( ) {
 
 - `zzz = xxx` → resolves to the first `xxx` (the older sibling at the parent level)
 - `xxx = yyy` → resolves to the first `yyy` (visible from above)
-- `yyy = xxx` → resolves to the first `xxx` (the one at the same level — the inner `xxx` is not visible outside its block)
+- `yyy = xxx` → resolves to the first `xxx` (the one at the same level - the inner `xxx` is not visible outside its block)
 
 Variables with `:following` scope are visible to younger siblings and their downstream, following the hierarchical order.
 

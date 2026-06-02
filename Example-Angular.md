@@ -180,7 +180,7 @@ These objects are defined at the top level of the `.ts` file grammar and are the
 
 | Object | Description |
 |---|---|
-| `comment` | Hidden object — matches single-line (`//`) and multi-line (`/* */`) comments using [Jump Instructions](Jump-Instructions) |
+| `comment` | Hidden object - matches single-line (`//`) and multi-line (`/* */`) comments using [Jump Instructions](Jump-Instructions) |
 | `{}`, `[]`, `()` | Hidden structural objects for braces, brackets, and parentheses |
 | `expression` | Matches `value.match(...)` expressions |
 | `paramMap` | Matches Angular route parameter access (`route.snapshot.paramMap.get(...)`) |
@@ -211,7 +211,7 @@ These objects are defined at the top level of the `.ts` file grammar and are the
 
 | Object | Description |
 |---|---|
-| `input` | `@Input()` properties — handles setters/getters, type annotations, and initializers |
+| `input` | `@Input()` properties - handles setters/getters, type annotations, and initializers |
 | `output` | `@Output()` event emitters |
 | `selector` | Component selector metadata |
 | `templateUrl` | Links to the HTML template via [path variable](Variables-Path) `<<"BBB".html>>` |

@@ -28,7 +28,7 @@ class C1 ( ) {
 <:ref:>  <<name:global>> ( ) ; <:>
 ```
 
-The `aaa` variable is visible everywhere in the file — to all siblings, upstream, downstream, and in any file that references this file.
+The `aaa` variable is visible everywhere in the file - to all siblings, upstream, downstream, and in any file that references this file.
 
 ### Compared to default (`:following`)
 

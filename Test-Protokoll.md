@@ -1,4 +1,4 @@
-# Testprotokoll – Feedback & Testing
+# Testprotokoll - Feedback & Testing
 
 **Tester:** Benedict Albrecht, Reik  
 **Datum:** 01.06.2026  
@@ -30,7 +30,7 @@
 - **Priorität:** Niedrig
 - **Beschreibung:** Beim Sign-Up tritt ein Relinking-Issue auf.
 - **Häufigkeit:** Ca. jeder 10. Aufruf betroffen.
-- **Verbesserung:** Reduziert von vorher alle 3–4 Aufrufe auf ca. alle 10 Aufrufe.
+- **Verbesserung:** Reduziert von vorher alle 3-4 Aufrufe auf ca. alle 10 Aufrufe.
 
 ### 1.2 Username vergessen
 - **Priorität:** Niedrig
@@ -46,9 +46,9 @@
 ## 2. GitHub Laden
 
 - **Priorität:** Mittel
-- **Ladezeit:** Durchschnittlich ca. 10–15 Sekunden.
-- **Verbesserung:** Von ca. 1 Minute (vor 2 Wochen) auf 10–15 Sekunden reduziert.
-- **Offener Punkt:** Berechtigungsverwaltung – aktuell werden alle Repos angezeigt. Ggf. Filterfunktion ergänzen.
+- **Ladezeit:** Durchschnittlich ca. 10-15 Sekunden.
+- **Verbesserung:** Von ca. 1 Minute (vor 2 Wochen) auf 10-15 Sekunden reduziert.
+- **Offener Punkt:** Berechtigungsverwaltung - aktuell werden alle Repos angezeigt. Ggf. Filterfunktion ergänzen.
 
 ---
 
@@ -68,7 +68,7 @@
 ### 3.3 Laden von Templates
 - **Priorität:** Mittel
 - **Erfolgsrate ohne größeren Lag (>1 min oder Neuladen):** ~60%
-- **Antwortzeiten bei Lag:** 10–20 Sekunden.
+- **Antwortzeiten bei Lag:** 10-20 Sekunden.
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Beispiel | Erfolgsrate | Durchschnittliche Dauer |
 |---|---|---|
-| Angular | ~90% | ~30–45 Sekunden |
+| Angular | ~90% | ~30-45 Sekunden |
 | Python | ~70% | ~1 Min 30 Sek |
 | TSQL | ~40% | ~4 Minuten |
 
@@ -111,7 +111,7 @@
 
 | # | Bereich | Beschreibung | Priorität |
 |---|---|---|---|
-| 1 | Bubbles-Ansicht | Remote-Ausführung seit Freitag defekt – Ursache klären | Kritisch |
+| 1 | Bubbles-Ansicht | Remote-Ausführung seit Freitag defekt - Ursache klären | Kritisch |
 | 2 | Template Erstellen | 10% Seitenabstürze beheben | Hoch |
 | 3 | Template Erstellen | Lag in 50% der Fälle reduzieren | Hoch |
 | 4 | Template Löschen | Ghost-Images nach Löschen beseitigen | Hoch |
