@@ -43,6 +43,7 @@
 
 ### Examples
 - [Basics (Pseudo-code)](Example-Basics)
+  - [Repo Analysis](Repo-Analysis)
 - [Angular](Example-Angular)
 - [C#](Example-CSharp)
 - [Python](Example-Python)
