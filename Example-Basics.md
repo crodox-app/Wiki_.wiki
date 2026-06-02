@@ -75,7 +75,7 @@ A minimal Crodox grammar using pseudo-code with `.txt` files. This example is de
 
 ## Test Repository
 
-A matching test repository is available at [`test_repo`](https://crodox-software-gmbh.ghe.com/crodox/test_repo) with the following structure:
+A matching test repository is available at [`Test_Repo`](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo) with the following structure:
 
 ```
 testFile.txt          - imports, class C1 with functions F1/F2, references
