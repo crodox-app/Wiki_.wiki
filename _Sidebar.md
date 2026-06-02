@@ -42,6 +42,7 @@
 - [Query Language](Query-Language)
 
 ### Examples
+- [Basics (Pseudo-code)](Example-Basics)
 - [Angular](Example-Angular)
 - [C#](Example-CSharp)
 - [Python](Example-Python)

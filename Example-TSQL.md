@@ -1,6 +1,8 @@
 # Example: T-SQL Definition
 
-This page documents the complete Crodox grammar definition for **T-SQL** (Transact-SQL), covering stored procedures, functions, triggers, DML/DDL statements, control flow, and more.
+This page documents a Crodox grammar definition for **T-SQL** (Transact-SQL), covering stored procedures, functions, triggers, DML/DDL statements, control flow, and more.
+
+> **Work in progress:** This grammar is not complete. It is a starting point meant to be extended and adapted to your project.
 
 > **Key difference from Python:** T-SQL uses `BEGIN ... END` for blocks, which maps perfectly to Crodox sub-bodies (`BEGIN <---> END`).
 

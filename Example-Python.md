@@ -2,6 +2,8 @@
 
 This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
 
+> **Work in progress:** This grammar is not complete. It is a starting point meant to be extended and adapted to your project.
+
 > **Tip:** You can generate this definition automatically using the [Template Generator](Template-Generator):
 > ```
 > python crodox_template_generator.py python

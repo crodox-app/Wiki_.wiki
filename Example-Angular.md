@@ -1,6 +1,8 @@
 # Example: Angular
 
-This page demonstrates a complete Crodox grammar definition for **Angular** projects, covering TypeScript (`.ts`), HTML (`.html`), and CSS (`.css`) files with subgrammars for modules, services, and components.
+This page demonstrates a Crodox grammar definition for **Angular** projects, covering TypeScript (`.ts`), HTML (`.html`), and CSS (`.css`) files with subgrammars for modules, services, and components.
+
+> **Work in progress:** This grammar is not complete. It is a starting point meant to be extended and adapted to your project.
 
 ---
 

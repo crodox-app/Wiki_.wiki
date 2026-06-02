@@ -1,6 +1,8 @@
 # Example: C#
 
-This page demonstrates a complete Crodox grammar definition for **C#** projects, covering `.cs` files with classes, structs, enums, fields, methods, and common control flow patterns.
+This page demonstrates a Crodox grammar definition for **C#** projects, covering `.cs` files with classes, structs, enums, fields, methods, and common control flow patterns.
+
+> **Work in progress:** This grammar is not complete. It is a starting point meant to be extended and adapted to your project.
 
 ---
 
