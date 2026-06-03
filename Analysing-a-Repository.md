@@ -135,7 +135,7 @@ Method calls on objects:
 ## Step 4 - Save and Parse
 
 1. Copy the complete grammar into the [Template tab](App-Template) and click **save**
-2. Create a [Bubble](App-Bubbles) linked to your repository
+2. Create a [Workbench](App-Workbench) linked to your repository
 3. Wait for parsing to complete
 
 If the parser reports errors, check the [Syntax Overview](Syntax-Overview) and verify your grammar matches the actual source code patterns.

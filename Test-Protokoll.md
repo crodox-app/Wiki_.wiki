@@ -20,7 +20,7 @@
 | Parsing TSQL | ~40% | Hoch |
 | Repo-Beispiele Laden | Funktional | Niedrig |
 | Objektbetrachtung | Funktional | Niedrig |
-| Bubbles-Ansicht | ~50% (aktuell 0%) | Kritisch |
+| Workbench-Ansicht | ~50% (aktuell 0%) | Kritisch |
 
 ---
 
@@ -99,7 +99,7 @@
 
 ---
 
-## 7. Bubbles-Ansicht
+## 7. Workbench-Ansicht
 
 - **Priorität:** Kritisch
 - **Failure Rate:** ~50%
@@ -111,7 +111,7 @@
 
 | # | Bereich | Beschreibung | Priorität |
 |---|---|---|---|
-| 1 | Bubbles-Ansicht | Remote-Ausführung seit Freitag defekt - Ursache klären | Kritisch |
+| 1 | Workbench-Ansicht | Remote-Ausführung seit Freitag defekt - Ursache klären | Kritisch |
 | 2 | Template Erstellen | 10% Seitenabstürze beheben | Hoch |
 | 3 | Template Erstellen | Lag in 50% der Fälle reduzieren | Hoch |
 | 4 | Template Löschen | Ghost-Images nach Löschen beseitigen | Hoch |

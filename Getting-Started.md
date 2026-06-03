@@ -45,14 +45,14 @@ Click **save** when done. The parser validates your template:
 
 ---
 
-## Step 4 - Create a Bubble
+## Step 4 - Create a Workbench
 
-Switch to the **Bubbles** tab.
+Switch to the **Workbench** tab.
 
-1. Enter a name for your bubble (e.g., `Angular`)
+1. Enter a name for your workbench (e.g., `Angular`)
 2. Click **create**
 
-The bubble opens with your template linked. You can now select a repository to test against. After saving, Crodox begins **parsing** the repository using your grammar definition.
+The workbench opens with your template linked. You can now select a repository to test against. After saving, Crodox begins **parsing** the repository using your grammar definition.
 
 > **Note:** Creation and parsing may take a few seconds. Performance will improve in the release version.
 
@@ -79,7 +79,7 @@ This lets you filter and find specific objects, dependencies, and relationships 
 
 ## Step 7 - Slice into Pull Requests
 
-Switch to the **Bubbles** tab to work with the parsed structure:
+Switch to the **Workbench** tab to work with the parsed structure:
 
 - Select files and objects to group into logical units
 - Slice the repository into separate **pull requests** based on the dependency structure
@@ -96,15 +96,15 @@ graph TD
     TEMPLATE --> PARSE["Save & Parse<br/><i>Validates grammar</i>"]
     PARSE -->|"Error"| FIX["Fix Syntax<br/><i>See Troubleshooting</i>"]
     FIX --> TEMPLATE
-    PARSE -->|"Valid"| BUBBLE["Create Bubble<br/><i>Link repository</i>"]
-    BUBBLE --> BROWSE["Browse Results<br/><i>File list + details</i>"]
+    PARSE -->|"Valid"| WORKBENCH["Create Workbench<br/><i>Link repository</i>"]
+    WORKBENCH --> BROWSE["Browse Results<br/><i>File list + details</i>"]
     BROWSE --> QUERY["Query Structure<br/><i>Search dependency tree</i>"]
     BROWSE --> SLICE["Slice into PRs<br/><i>Group changes</i>"]
 
     style LOGIN fill:#4a90d9,color:#fff
     style TEMPLATE fill:#7b68ee,color:#fff
     style PARSE fill:#e67e22,color:#fff
-    style BUBBLE fill:#27ae60,color:#fff
+    style WORKBENCH fill:#27ae60,color:#fff
     style BROWSE fill:#27ae60,color:#fff
     style QUERY fill:#27ae60,color:#fff
     style SLICE fill:#27ae60,color:#fff

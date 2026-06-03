@@ -6,7 +6,7 @@ The **Github** tab connects Crodox to your GitHub Enterprise account and lists t
 
 ## Repository Listing
 
-Once your account is linked, the Github tab displays all repositories you have granted Crodox access to. These are the repositories available when creating a [Bubble](App-Bubbles).
+Once your account is linked, the Github tab displays all repositories you have granted Crodox access to. These are the repositories available when creating a [Workbench](App-Workbench).
 
 ---
 
@@ -28,4 +28,4 @@ To add or remove repositories from the listing:
 
 ---
 
-> **See also:** [Getting Started](Getting-Started) - Full setup walkthrough · [Bubbles](App-Bubbles) - Parse repositories
+> **See also:** [Getting Started](Getting-Started) - Full setup walkthrough · [Workbench](App-Workbench) - Parse repositories

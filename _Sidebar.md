@@ -8,7 +8,7 @@
 
 ### App
 - [Template](App-Template)
-- [Bubbles](App-Bubbles)
+- [Workbench](App-Workbench)
 - [GitHub Integration](App-GitHub)
 
 ### Core Concepts

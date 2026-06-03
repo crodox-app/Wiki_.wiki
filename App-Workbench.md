@@ -1,11 +1,11 @@
-# Bubbles
+# Workbench
 
-The **Bubbles** tab lists all your bubbles. A bubble connects a [Template](App-Template) to a GitHub repository and produces a pull request.
+The **Workbench** tab lists all your workbenches. A workbench connects a [Template](App-Template) to a GitHub repository and produces a pull request.
 
 ```mermaid
 flowchart LR
     A[Select Repo] --> B[Select Template]
-    B --> C[Create Bubble]
+    B --> C[Create Workbench]
     C --> D[Parsing]
     D --> E[Browse & Select]
     E --> F[PR into GitHub]
@@ -13,19 +13,19 @@ flowchart LR
 
 ---
 
-## Creating a Bubble
+## Creating a Workbench
 
-1. Switch to the **Bubbles** tab
+1. Switch to the **Workbench** tab
 2. Enter a name in the text field at the bottom (e.g., `pythontest0106`)
 3. Click **create**
 
-Crodox parses the linked repository using the selected [Template](App-Template). The header shows the **Repository** and **Project ID** for the active bubble.
+Crodox parses the linked repository using the selected [Template](App-Template). The header shows the **Repository** and **Project ID** for the active workbench.
 
 ---
 
 ## Browsing Results
 
-Once parsing completes, the bubble view shows two panels:
+Once parsing completes, the workbench view shows two panels:
 
 | Panel | Content |
 |-------|---------|

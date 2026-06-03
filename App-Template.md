@@ -35,7 +35,7 @@ You have three options to get a grammar definition into the editor:
 
 When you click **save**, the parser validates your grammar:
 
-- **Valid** - The template is saved. You can now use it in a [Bubble](App-Bubbles) to parse repositories.
+- **Valid** - The template is saved. You can now use it in a [Workbench](App-Workbench) to parse repositories.
 - **Error** - The parser rejects the template. Check the [Troubleshooting](Getting-Started#troubleshooting) section for common fixes.
 
 ---
@@ -47,4 +47,4 @@ When you click **save**, the parser validates your grammar:
 
 ---
 
-> **See also:** [Bubbles](App-Bubbles) - Parse repositories with your template · [Syntax Overview](Syntax-Overview) - Grammar element reference
+> **See also:** [Workbench](App-Workbench) - Parse repositories with your template · [Syntax Overview](Syntax-Overview) - Grammar element reference
