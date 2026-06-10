@@ -21,7 +21,7 @@ The **Crodox-DEV** GitHub app enables Crodox to:
 
 When you attempt to link your GitHub account in Crodox:
 
-1. Go to [Settings](Settings)
+1. Go to Settings
 2. Click **Re-link GitHub** (or during initial setup)
 3. You will be redirected to GitHub Enterprise for authorization
 
@@ -67,7 +67,7 @@ Before creating a Workbench, ensure your GitHub repositories meet these requirem
 2. **Crodox App Access** - The repository must be included in the Crodox app's access scope
 3. **Readable Content** - The repository must contain source code that matches your Crodox grammar
 
-See [GitHub Repository Setup](GitHub-Repository-Setup) for instructions on configuring template repositories.
+See GitHub Repository Setup for instructions on configuring template repositories.
 
 ---
 
@@ -83,10 +83,10 @@ See [GitHub Repository Setup](GitHub-Repository-Setup) for instructions on confi
 **Issue:** App is installed but I can't see my repositories
 
 **Solution:**
-- Re-check [Repository Access Management](GitHub-Relink) in Settings
+- Re-check Repository Access Management in Settings
 - Ensure the repositories are included in the app's access scope
 - Click **Manage Repository Access** to update permissions
 
 ---
 
-> **See also:** [GitHub Integration](App-GitHub) - Repository management · [GitHub Re-linking](GitHub-Relink) - Update app permissions
+> **See also:** GitHub Integration - Repository management · GitHub Re-linking - Update app permissions

@@ -47,10 +47,10 @@ Template repositories in GitHub Enterprise provide:
 
 Once your repository is marked as a template:
 
-1. Go to the [Repositories](App-GitHub) tab in Crodox
+1. Go to the Repositories tab in Crodox
 2. Find your template repository in the list
-3. Create a [Workbench](App-Workbench) to analyze its structure
-4. Use your [Template](App-Template) grammar to parse the code
+3. Create a Workbench to analyze its structure
+4. Use your Template grammar to parse the code
 
 ---
 
@@ -73,4 +73,4 @@ Once your repository is marked as a template:
 
 ---
 
-> **See also:** [GitHub App Installation](GitHub-App-Installation) - Install Crodox in GitHub · [App-GitHub](App-GitHub) - Repository management
+> **See also:** GitHub App Installation - Install Crodox in GitHub · App-GitHub - Repository management

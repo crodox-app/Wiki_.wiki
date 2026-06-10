@@ -54,4 +54,4 @@ Review the public legal documents linked from the authentication flow:
 
 ---
 
-> **See also:** [Sign-Up](Sign-Up) - Initial account setup · [GitHub Integration](App-GitHub) - Repository management
+> **See also:** Sign-Up - Initial account setup · GitHub Integration - Repository management

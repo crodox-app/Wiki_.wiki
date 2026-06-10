@@ -21,7 +21,7 @@ You may need to re-link your GitHub account to:
 
 ![Re-link GitHub Button](images/github-relink-button.png)
 
-1. Go to [Settings](Settings)
+1. Go to Settings
 2. Find the **GitHub Account** section
 3. Click **Re-link GitHub**
 
@@ -43,7 +43,7 @@ After authorization, you will be redirected back to Crodox. Your GitHub account 
 
 To update which repositories Crodox can access:
 
-1. Go to [Settings](Settings)
+1. Go to Settings
 2. Click **Manage Repository Access**
 3. Update your selections in GitHub Enterprise
 4. Return to Crodox
@@ -52,4 +52,4 @@ Your changes take effect immediately.
 
 ---
 
-> **See also:** [Settings](Settings) - Profile and account management · [GitHub Integration](App-GitHub) - Repository listing
+> **See also:** Settings - Profile and account management · GitHub Integration - Repository listing

@@ -160,7 +160,7 @@ If the selector and file path match your expectations, the template is correctly
 
 ### 7. Build a Workbench
 
-Once the extracted components and patch preview look correct, you are ready to run this template at scale. Go to [Creating a Workbench](App-Workbench) to analyze your repositories and generate patches across the codebase.
+Once the extracted components and patch preview look correct, you are ready to run this template at scale. Go to Creating a Workbench to analyze your repositories and generate patches across the codebase.
 
 ---
 
@@ -194,7 +194,7 @@ In the left editor area, write your grammar using Crodox syntax:
 4. If **valid** - Template is saved and ready to use
 5. If **error** - Check the error message and fix your grammar
 
-> **Tip:** See [Syntax Overview](Syntax-Overview) for complete grammar reference.
+> **Tip:** See Syntax Overview for complete grammar reference.
 
 ---
 
@@ -213,8 +213,8 @@ From the template list, you can:
 
 1. Write your grammar definition in the editor
 2. Click **Save** to validate and store it
-3. Create a [Workbench](App-Workbench) to test your template against a repository
+3. Create a Workbench to test your template against a repository
 
 ---
 
-> **See also:** [App-Template](App-Template) - Full template documentation · [Syntax Overview](Syntax-Overview) - Grammar syntax reference · [Creating Your First Template](Creating-First-Template) - Step-by-step guide
+> **See also:** App-Template - Full template documentation · Syntax Overview - Grammar syntax reference · Creating Your First Template - Step-by-step guide

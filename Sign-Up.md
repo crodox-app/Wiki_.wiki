@@ -10,7 +10,7 @@ The sign-up process in Crodox uses GitHub Enterprise authentication for account 
 
 Enter your email address to begin the sign-up process. You must:
 
-1. Accept the [Terms of Service](https://crodox.example.com/terms) and [Privacy Policy](https://crodox.example.com/privacy)
+1. Accept the Terms of Service and Privacy Policy
 2. Confirm that you are at least 16 years old
 3. Click **Send verification code**
 
@@ -51,4 +51,4 @@ Once verified, you will set up your Crodox profile:
 
 ---
 
-> **See also:** [Getting Started](Getting-Started) - Full tutorial · [GitHub Integration](App-GitHub) - Manage repository access
+> **See also:** Getting Started - Full tutorial · GitHub Integration - Manage repository access

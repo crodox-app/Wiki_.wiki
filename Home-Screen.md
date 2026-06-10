@@ -51,7 +51,7 @@ Below the workflow section, you'll see four status cards:
 
 - **Source Mode:** Shows your current access configuration (e.g., GitHub + Local)
 - **Options:** Manage account, local path, and GitHub linking in settings
-- **Action:** Click to go to [Settings](Settings)
+- **Action:** Click to go to Settings
 
 ---
 
@@ -84,4 +84,4 @@ At the bottom of the screen, the **Workspace Status** indicator shows:
 
 ---
 
-> **See also:** [Application Navigation](Application-Navigation) - Sidebar overview · [Getting Started](Getting-Started) - Full setup walkthrough
+> **See also:** Application Navigation - Sidebar overview · Getting Started - Full setup walkthrough

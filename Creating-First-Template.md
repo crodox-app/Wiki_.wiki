@@ -34,7 +34,7 @@ The fastest way to get started is to import an existing template from a GitHub r
 4. In the dropdown, pick the source repository (e.g., `material_template (github)`)
 5. Click **Import** - the grammar from that repository's `.crodox.json` is loaded into your editor
 
-> **Tip:** If you don't have a suitable template repository yet, copy the grammar from one of the wiki examples, for instance [Example-Angular](Example-Angular), and paste it into the Grammar Editor.
+> **Tip:** If you don't have a suitable template repository yet, copy the grammar from one of the wiki examples, for instance Example-Angular, and paste it into the Grammar Editor.
 
 ### Option B - From the Templates Tab
 
@@ -45,11 +45,11 @@ The fastest way to get started is to import an existing template from a GitHub r
 
 The template editor will open with your new template ready for editing.
 
-See [Template Editor](Template-Editor) for detailed information about the editor interface and how to write your grammar.
+See Template Editor for detailed information about the editor interface and how to write your grammar.
 
 ### Option C - Quick Create from Home
 
-1. From the [Home Screen](Home-Screen), go to the **Templates** card
+1. From the Home Screen, go to the **Templates** card
 2. Click **Create Template** to start a new template
 3. Follow the same naming and creation process
 
@@ -72,17 +72,17 @@ In the template editor, write your grammar using Crodox syntax:
 - `<<name>>` - Variable reference
 - `<- type1, type2 ->` - Allowed children
 
-See [Syntax Overview](Syntax-Overview) for complete grammar reference.
+See Syntax Overview for complete grammar reference.
 
 ---
 
 ## Step 4 - Save Your Template
 
 1. Click **Save** to validate and store your template
-2. If there are errors, check the [Syntax Overview](Syntax-Overview)
+2. If there are errors, check the Syntax Overview
 3. If valid, your template is now ready to use
 
-> **Tip:** Use [Template Generator](Template-Generator) to generate a starter template for your language.
+> **Tip:** Use Template Generator to generate a starter template for your language.
 
 ---
 
@@ -90,7 +90,7 @@ See [Syntax Overview](Syntax-Overview) for complete grammar reference.
 
 Once your template is saved:
 
-1. Go to [Home Screen](Home-Screen) or click **Create Workbench**
+1. Go to Home Screen or click **Create Workbench**
 2. Select your template from the list
 3. Choose a repository to analyze
 4. Click **Create Workbench** to begin parsing
@@ -111,9 +111,9 @@ Once created, you can:
 ## Next Steps
 
 1. Create your first template for your target language
-2. [Set up a repository](GitHub-Repository-Setup) as a template repository
-3. Create a [Workbench](App-Workbench) to test your template
+2. Set up a repository as a template repository
+3. Create a Workbench to test your template
 
 ---
 
-> **See also:** [App-Template](App-Template) - Full template documentation · [Example-Basics](Example-Basics) - Basic template example · [Syntax Overview](Syntax-Overview) - Grammar reference
+> **See also:** App-Template - Full template documentation · Example-Basics - Basic template example · Syntax Overview - Grammar reference

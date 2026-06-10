@@ -23,7 +23,7 @@ Access the main dashboard and overview of your Crodox workspace.
 - Monitor your recent sessions
 - Access quick links to settings and main features
 
-**See also:** [Home Screen](Home-Screen) - Detailed dashboard documentation
+**See also:** Home Screen - Detailed dashboard documentation
 
 ---
 
@@ -38,7 +38,7 @@ Create, edit, and manage your grammar templates.
 - Validate grammar for correctness
 - Test templates against sample code
 
-**See also:** [App-Template](App-Template) - Full template documentation · [Template-Editor](Template-Editor) - Editor interface guide · [Creating Your First Template](Creating-First-Template) - Step-by-step guide
+**See also:** App-Template - Full template documentation · Template-Editor - Editor interface guide · Creating Your First Template - Step-by-step guide
 
 ---
 
@@ -53,7 +53,7 @@ Quickly create a new workbench to analyze a repository.
 3. Choose a repository to parse
 4. Begin analyzing your code
 
-**See also:** [App-Workbench](App-Workbench) - Workbench documentation
+**See also:** App-Workbench - Workbench documentation
 
 ---
 
@@ -67,7 +67,7 @@ Browse and manage your GitHub Enterprise repositories.
 - Filter by **All**, **Local**, or **GitHub**
 - Select a repository to use in a workbench
 
-**See also:** [App-GitHub](App-GitHub) - Repository management
+**See also:** App-GitHub - Repository management
 
 ---
 
@@ -82,7 +82,7 @@ View and manage all your saved grammar templates.
 - See which repositories each template is used for
 - Quick access to template details
 
-**See also:** [App-Template](App-Template) - Template documentation
+**See also:** App-Template - Template documentation
 
 ---
 
@@ -97,8 +97,8 @@ View and manage all your active and archived workbenches.
 - Browse parsed dependencies
 - Create pull requests from selections
 
-**See also:** [App-Workbench](App-Workbench) - Workbench documentation
+**See also:** App-Workbench - Workbench documentation
 
 ---
 
-> **See also:** [Getting Started](Getting-Started) - Complete setup walkthrough
+> **See also:** Getting Started - Complete setup walkthrough
