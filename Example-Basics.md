@@ -1,6 +1,6 @@
 # Example: Basics
 
-A minimal Crodox grammar using pseudo-code with `.txt` files. This example is designed as a simple starting point to learn the core concepts before moving to real-world grammars.
+This example defines a minimal Crodox grammar that parses simple `.txt` files written in pseudo-code. It is designed as a starting point to learn the core concepts before moving to real-world use cases.
 
 > **Work in progress:** This grammar is not complete. It is a starting point meant to be extended and adapted to your needs.
 

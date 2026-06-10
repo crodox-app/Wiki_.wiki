@@ -6,9 +6,11 @@ This guide walks you through setting up Crodox and creating your first grammar t
 
 ## Step 1 - Sign In
 
+![Login Screen](images/login.png)
+
 1. Open the Crodox app at your organization's URL
-2. Enter your **email address** and click **Send login code**
-3. Check your inbox for the login code and enter it
+2. Enter your **email address** and click **Send verification code**
+3. Verify with your GitHub Enterprise account (see [Sign-Up](Sign-Up) for details)
 
 ---
 

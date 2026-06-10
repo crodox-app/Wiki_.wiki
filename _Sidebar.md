@@ -4,12 +4,21 @@
 
 ### Getting Started
 - [Getting Started](Getting-Started)
+- [Sign-Up](Sign-Up)
+- [Home Screen](Home-Screen)
+- [Creating Your First Template](Creating-First-Template)
+- [Template Editor](Template-Editor)
+- [Application Navigation](Application-Navigation)
 - [Syntax Overview](Syntax-Overview)
 
 ### App
 - [Template](App-Template)
 - [Workbench](App-Workbench)
 - [GitHub Integration](App-GitHub)
+- [GitHub App Installation](GitHub-App-Installation)
+- [GitHub Repository Setup](GitHub-Repository-Setup)
+- [GitHub Re-linking](GitHub-Relink)
+- [Settings](Settings)
 
 ### Core Concepts
 - [Objects](Objects)
