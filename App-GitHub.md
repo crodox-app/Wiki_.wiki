@@ -6,7 +6,7 @@ The **Repositories** tab connects Crodox to your GitHub Enterprise account and l
 
 ## Browsing Repositories
 
-![Repositories Tab](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/repositories.png)
+![Repositories Tab](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/repositories.png)
 
 Once your GitHub account is linked, the **Repositories** tab displays all repositories available in your GitHub Enterprise instance. For each repository, you can see:
 

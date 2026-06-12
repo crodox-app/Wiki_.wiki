@@ -50,7 +50,7 @@ Review the public legal documents linked from the authentication flow:
 
 ---
 
-![Settings Page](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/settings.png)
+![Settings Page](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/settings.png)
 
 ---
 

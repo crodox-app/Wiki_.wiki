@@ -27,7 +27,7 @@ When you attempt to link your GitHub account in Crodox:
 
 ### Step 2 - Select Installation Target
 
-![Install Crodox-DEV](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/install-crodox-dev.png)
+![Install Crodox-DEV](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/install-crodox-dev.png)
 
 If the Crodox app is not yet installed in your GitHub organization:
 
@@ -37,7 +37,7 @@ If the Crodox app is not yet installed in your GitHub organization:
 
 ### Step 3 - Authorize App Permissions
 
-![Authorize Crodox-DEV](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/authorize-crodox-dev.png)
+![Authorize Crodox-DEV](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/authorize-crodox-dev.png)
 
 On the authorization screen, you will see:
 
