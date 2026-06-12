@@ -1,4 +1,4 @@
-# Settings
+﻿# Settings
 
 Manage your Crodox profile, repository configuration, and account security.
 
@@ -50,7 +50,7 @@ Review the public legal documents linked from the authentication flow:
 
 ---
 
-![Settings Page](images/settings.png)
+![Settings Page](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/settings.png)
 
 ---
 

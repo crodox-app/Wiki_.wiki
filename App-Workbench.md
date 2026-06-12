@@ -1,4 +1,4 @@
-# Workbench
+﻿# Workbench
 
 The **Workbench** tab lists all your workbenches. A workbench connects a Template to a GitHub repository and produces a pull request.
 
@@ -15,7 +15,7 @@ flowchart LR
 
 ## Creating a Workbench
 
-![Create Workbench Screen](images/create-workbench.png)
+![Create Workbench Screen](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/create-workbench.png)
 
 To open the Create Workbench screen, click the **Workbench** icon in the left sidebar (the circular arrow icon).
 
@@ -29,7 +29,7 @@ Click the **Select Template** dropdown (2) and choose the template you want to u
 
 ### Step 3 - Select Source Files
 
-![Project Explorer File Selection](images/workbench-file-select.png)
+![Project Explorer File Selection](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/workbench-file-select.png)
 
 Under **Select Source Repository & File**, a file tree of your repository appears (e.g., `github/your-repository`).
 
@@ -57,7 +57,7 @@ Crodox parses the selected files using your template and generates the workbench
 
 ## Workbenches List
 
-![Workbenches List](images/workbenches-list.png)
+![Workbenches List](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/workbenches-list.png)
 
 After you create a workbench, it appears in the **Workbenches** tab. The list displays all workbenches with the following columns:
 
@@ -73,7 +73,7 @@ To open a workbench and browse its results, click on the workbench name or row.
 
 ## Workbench Detail
 
-![Workbench Detail Screen](images/workbench-detail.png)
+![Workbench Detail Screen](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/workbench-detail.png)
 
 When you open a workbench, the detail view displays comprehensive information about the workbench and its results:
 
@@ -122,7 +122,7 @@ Any change you make in these tracked files is included in the workbench change s
 
 ### Codespace
 
-![Codespace Section](images/workbench-codespace.png)
+![Codespace Section](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/workbench-codespace.png)
 
 The **Codespace** section allows you to work on your workbench in a browser-based development environment:
 
@@ -133,7 +133,7 @@ When you click **Create Codespace**, GitHub provisions a cloud-based VS Code env
 
 #### Working in the Codespace
 
-![Codespace VS Code](images/workbench-codespace-editor.png)
+![Codespace VS Code](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/workbench-codespace-editor.png)
 
 The Codespace opens a full VS Code environment in your browser, with the workbench repository already checked out. The file tree on the left shows the full project structure (e.g., `src/app/dashboard/`).
 

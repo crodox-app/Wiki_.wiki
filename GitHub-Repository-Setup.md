@@ -1,4 +1,4 @@
-# GitHub Repository Setup
+﻿# GitHub Repository Setup
 
 Configure your GitHub Enterprise repositories for use with Crodox.
 
@@ -20,7 +20,7 @@ Configure your GitHub Enterprise repositories for use with Crodox.
 
 ### Step 2 - Enable Template Repository
 
-![Template Repository Setting](images/github-template-repo.png)
+![Template Repository Setting](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/github-template-repo.png)
 
 1. Find the **Template repository** checkbox
 2. Check the box to enable it

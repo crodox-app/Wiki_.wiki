@@ -1,4 +1,4 @@
-# Sign-Up
+﻿# Sign-Up
 
 The sign-up process in Crodox uses GitHub Enterprise authentication for account creation and verification.
 
@@ -6,7 +6,7 @@ The sign-up process in Crodox uses GitHub Enterprise authentication for account 
 
 ## Step 1 - Enter Your Email
 
-![Login Screen](images/login.png)
+![Login Screen](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/login.png)
 
 Enter your email address to begin the sign-up process. You must:
 
@@ -20,7 +20,7 @@ Enter your email address to begin the sign-up process. You must:
 
 ## Step 2 - Enter Verification Code
 
-![Verification Code](images/login-verify.png)
+![Verification Code](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/login-verify.png)
 
 1. Check your email for the verification code sent by Crodox
 2. Enter the **6-digit code** in the text field

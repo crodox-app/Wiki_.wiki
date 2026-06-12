@@ -1,4 +1,4 @@
-# GitHub Re-linking
+﻿# GitHub Re-linking
 
 Re-link your GitHub Enterprise account to Crodox or update your account permissions.
 
@@ -19,7 +19,7 @@ You may need to re-link your GitHub account to:
 
 ### Step 1 - Initiate Re-linking
 
-![Re-link GitHub Button](images/github-relink-button.png)
+![Re-link GitHub Button](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/github-relink-button.png)
 
 1. Go to Settings
 2. Find the **GitHub Account** section

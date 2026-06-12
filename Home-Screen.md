@@ -1,4 +1,4 @@
-# Home Screen
+﻿# Home Screen
 
 The Crodox application Home screen provides an overview of your workspace and quick access to common workflows.
 
@@ -6,7 +6,7 @@ The Crodox application Home screen provides an overview of your workspace and qu
 
 ## Dashboard Overview
 
-![Crodox Home Screen](images/home.png)
+![Crodox Home Screen](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/home.png)
 
 The Home screen displays your workspace status and provides quick-start options to begin your work.
 

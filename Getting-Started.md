@@ -1,4 +1,4 @@
-# Getting Started
+﻿# Getting Started
 
 This guide walks you through setting up Crodox and creating your first grammar template.
 
@@ -6,7 +6,7 @@ This guide walks you through setting up Crodox and creating your first grammar t
 
 ## Step 1 - Sign In
 
-![Login Screen](images/login.png)
+![Login Screen](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/login.png)
 
 1. Open the Crodox app at your organization's URL
 2. Enter your **email address** and click **Send verification code**

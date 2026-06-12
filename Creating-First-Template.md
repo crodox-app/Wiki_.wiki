@@ -1,4 +1,4 @@
-# Creating Your First Template
+﻿# Creating Your First Template
 
 Step-by-step guide to create your first Crodox grammar template.
 
@@ -12,7 +12,7 @@ A **Template** in Crodox is a grammar definition that describes how to parse sou
 
 ## Step 1 - Access the Templates Tab
 
-![Templates Tab](images/templates.png)
+![Templates Tab](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/templates.png)
 
 1. Click the **Templates** icon in the left sidebar (document icon)
 2. You will see the **Templates** screen
@@ -26,7 +26,7 @@ A **Template** in Crodox is a grammar definition that describes how to parse sou
 
 The fastest way to get started is to import an existing template from a GitHub repository. Crodox reads the `.crodox.json` file from the selected repository and loads it into your template.
 
-![Import Template from Repository](images/template-import.png)
+![Import Template from Repository](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/template-import.png)
 
 1. Create an empty template first (enter a name and click **+**)
 2. In the Template Editor, open the **Template** menu (top-left)
@@ -41,7 +41,7 @@ The fastest way to get started is to import an existing template from a GitHub r
 1. In the **Templates** tab, enter a name for your template (e.g., `my_first_template`, `Python`, `Angular`)
 2. Click the **+** button to create the template
 
-![Create Template](images/create-template.png)
+![Create Template](https://raw.githubusercontent.com/crodox-app/Wiki.wiki/master/images/create-template.png)
 
 The template editor will open with your new template ready for editing.
 
