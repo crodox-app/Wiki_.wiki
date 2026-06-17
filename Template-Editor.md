@@ -6,7 +6,7 @@ The Template Editor is where you write and manage your Crodox grammar definition
 
 ## Opening the Template Editor
 
-![Template List](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/templates-list.png)
+![Template List](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/templates-list.png)
 
 To edit a template:
 
@@ -32,7 +32,7 @@ In the template list, you can see for each template:
 
 ## Template Menu
 
-![Template Menu](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/template-import.png)
+![Template Menu](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/template-import.png)
 
 The **Template** menu (top-left of the editor) provides the following actions:
 
@@ -58,7 +58,7 @@ This overwrites the current grammar with the imported content. It is the recomme
 
 ## Template Editor Interface
 
-![Template Editor Screen](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/template-editor.png)
+![Template Editor Screen](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/template-editor.png)
 
 The template editor displays five sections arranged left to right:
 
@@ -112,7 +112,7 @@ When you click on a condition, the **Condition Details** panel opens on the righ
 
 ## Working Through a Test Slice
 
-![Template Editor Full View](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/template-editor.png)
+![Template Editor Full View](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/template-editor.png)
 
 The following walkthrough shows how to validate a grammar against a real repository before building a Workbench:
 

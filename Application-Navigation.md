@@ -6,7 +6,7 @@ The main navigation sidebar provides quick access to all Crodox features and wor
 
 ## Sidebar Overview
 
-![Crodox Sidebar](https://raw.githubusercontent.com/crodox-app/Wiki/master/images/sidebar.png)
+![Crodox Sidebar](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/sidebar.png)
 
 The left sidebar contains the following main sections:
 
