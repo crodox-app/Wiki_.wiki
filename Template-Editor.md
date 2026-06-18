@@ -11,7 +11,7 @@ The Template Editor is where you write and manage your Crodox grammar definition
 To edit a template:
 
 1. Go to the **Templates** tab from the sidebar
-2. Find your template in the list (e.g., `my_first_template`)
+2. Find your template in the list (e.g., `angularTemp`)
 3. Click on the template name or row to open it
 4. The **Template Editor** will open with your grammar code
 
@@ -21,7 +21,7 @@ To edit a template:
 
 In the template list, you can see for each template:
 
-- **Template Name** - The name you created (e.g., `my_first_template`)
+- **Template Name** - The name you created (e.g., `angularTemp`)
 - **Owner** - Who created the template (e.g., your username)
 - **Repository** - The GitHub repository linked to test the template (optional)
 - **Test Repository** - The specific repository used for validation
@@ -49,7 +49,7 @@ The **Template** menu (top-left of the editor) provides the following actions:
 
 When you select **Import Template from Repository**, a panel opens where you can:
 
-1. Choose a source repository from the dropdown (e.g., `material_template (github)`, `myCRM (github)`)
+1. Choose a source repository from the dropdown (e.g., `angularTemp (github)`, `simpleDemo (github)`)
 2. Click **Import** to load that repository's `.crodox.json` into the editor
 
 This overwrites the current grammar with the imported content. It is the recommended starting point for new templates.
@@ -77,7 +77,7 @@ The template editor displays five sections arranged left to right:
 
 ### Project Explorer Actions
 
-- **GitHub Link** - Shows the linked GitHub repository (e.g., `github/myCRM`)
+- **GitHub Link** - Shows the linked GitHub repository (e.g., `github/simpleDemo`)
 - **Select a folder** - Load files from your repository for testing
 - Navigate the folder tree to drill into subdirectories (e.g., `app` → `dashboard`)
 - Click a file to load it into the editor and run the grammar against it
@@ -88,7 +88,7 @@ The template editor displays five sections arranged left to right:
 - "No components extracted yet" until a file is selected and the grammar matches
 
 ### Patch Maker
-- **Template Repository** - Dropdown to select the template repository that defines patch conditions (e.g., `github/material_template`)
+- **Template Repository** - Dropdown to select the template repository that defines patch conditions (e.g., `github/angularTemp`)
 - Conditions appear as rows (e.g., `title==="service"*`, `title==="module"*`)
 - Each condition shows how many modifications apply (`1 mod`, `2 mods`)
 - Click **+ Add Root Condition** to define a new patch rule
@@ -118,11 +118,11 @@ The following walkthrough shows how to validate a grammar against a real reposit
 
 ### 1. Load the Grammar
 
-Import the grammar from your template repository via **Template > Import Template from Repository**. Select the repository containing your `.crodox.json` (e.g., `material_template`). The grammar loads into the Grammar Editor on the left.
+Import the grammar from your template repository via **Template > Import Template from Repository**. Select the repository containing your `.crodox.json` (e.g., `angularTemp`). The grammar loads into the Grammar Editor on the left.
 
 ### 2. Select the Trial Repository
 
-In the **Project Explorer**, open the repository dropdown and select your trial repository (e.g., `github/myCRM`). This is the repo you want to test the grammar against.
+In the **Project Explorer**, open the repository dropdown and select your trial repository (e.g., `github/simpleDemo`). This is the repo you want to test the grammar against.
 
 ### 3. Navigate to a Source File
 
@@ -146,7 +146,7 @@ If this section is empty, the grammar did not match the file. Review your gramma
 
 ### 5. Select a Patch Template Repository
 
-In the **Patch Maker**, open the **Template Repository** dropdown and select the repository that holds your patch definitions (e.g., `github/material_template`). The patch conditions load below.
+In the **Patch Maker**, open the **Template Repository** dropdown and select the repository that holds your patch definitions (e.g., `github/angularTemp`). The patch conditions load below.
 
 ### 6. Inspect a Condition and Modification
 

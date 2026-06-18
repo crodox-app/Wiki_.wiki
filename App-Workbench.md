@@ -25,13 +25,13 @@ At the top of the screen, type a name for your workbench into the **Workbench na
 
 ### Step 2 - Select a Template
 
-Click the **Select Template** dropdown (2) and choose the template you want to use (e.g., `your_template_name`). This is the grammar that will be applied to your repository.
+Click the **Select Template** dropdown (2) and choose the template you want to use (e.g., `angularTemp`). This is the grammar that will be applied to your repository.
 
 ### Step 3 - Select Source Files
 
 ![Project Explorer File Selection](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/workbench-file-select.png)
 
-Under **Select Source Repository & File**, a file tree of your repository appears (e.g., `github/your-repository`).
+Under **Select Source Repository & File**, a file tree of your repository appears (e.g., `github/simpleDemo`).
 
 1. Select your repository from the dropdown (1)
 2. Expand **app** (2)

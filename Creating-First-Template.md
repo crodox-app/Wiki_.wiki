@@ -31,14 +31,14 @@ The fastest way to get started is to import an existing template from a GitHub r
 1. Create an empty template first (enter a name and click **+**)
 2. In the Template Editor, open the **Template** menu (top-left)
 3. Select **Import Template from Repository**
-4. In the dropdown, pick the source repository (e.g., `material_template (github)`)
+4. In the dropdown, pick the source repository (e.g., `angularTemp (github)`)
 5. Click **Import** - the grammar from that repository's `.crodox.json` is loaded into your editor
 
 > **Tip:** If you don't have a suitable template repository yet, copy the grammar from one of the wiki examples, for instance Example-Angular, and paste it into the Grammar Editor.
 
 ### Option B - From the Templates Tab
 
-1. In the **Templates** tab, enter a name for your template (e.g., `my_first_template`, `Python`, `Angular`)
+1. In the **Templates** tab, enter a name for your template (e.g., `angularTemp`, `Python`, `Angular`)
 2. Click the **+** button to create the template
 
 ![Create Template](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/create-template.png)
