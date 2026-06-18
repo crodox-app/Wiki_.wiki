@@ -11,6 +11,12 @@
 - [Application Navigation](Application-Navigation)
 - [Syntax Overview](Syntax-Overview)
 
+### Workflows & Demos
+- [Workflow: End-to-End](Workflow-End-to-End)
+- [Workflow: Test with simpleDemo](Workflow-SimpleDemo)
+- [Workflow: Build Template from angularTemp](Workflow-AngularTemplate)
+- [Demo Repositories](Demo-Repositories)
+
 ### App
 - [Template](App-Template)
 - [Workbench](App-Workbench)
