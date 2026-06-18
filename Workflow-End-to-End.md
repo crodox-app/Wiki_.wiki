@@ -1,18 +1,18 @@
 # Workflow: End-to-End – From Sign-Up to Pull Request
 
-Complete journey through Crodox from initial sign-up to generating your first pull request.
+The whole Crodox journey in one go.
 
 ---
 
 ## Overview
 
-This workflow covers the entire Crodox user experience:
+Here's what you'll do:
 
-1. **Sign Up & Authenticate** – Create your account
-2. **Set Up GitHub** – Connect your repositories
-3. **Create Your First Template** – Build or import a grammar
-4. **Run Your First Workbench** – Analyze code and extract components
-5. **Generate a Pull Request** – Push changes back to your repository
+1. **Sign Up & Authenticate** - Create your account
+2. **Set Up GitHub** - Connect your repositories
+3. **Create Your First Template** - Build or import a grammar
+4. **Run Your First Workbench** - Analyze code and extract components
+5. **Generate a Pull Request** - Push changes back to your repository
 
 **Time estimate:** 20–30 minutes  
 **Start here:** https://crodox-app.com/home
@@ -176,39 +176,23 @@ In the **Trial Extraction Field**, you should see extracted components. If nothi
 
 ---
 
-## Congratulations! 🎉
+## That's it
 
-You have successfully:
-
-- ✅ Created a Crodox account
-- ✅ Connected your GitHub repositories
-- ✅ Created or imported a template
-- ✅ Analyzed code with a workbench
-- ✅ Generated a pull request
+You've now been through the whole cycle: signed up, connected your repos, built a template, ran a workbench, and pushed a PR. You know how the tool works.
 
 ---
 
-## What's Next?
+## Going Deeper
 
-### Level Up
+From here you can:
 
-- **Customize Your Template** – Modify the grammar to extract additional patterns
-- **Analyze More Repositories** – Create workbenches for different projects
-- **Extend the Grammar** – Add support for new code patterns (see Syntax-Overview)
-- **Share Your Template** – Export and share templates with your team
+- Modify the grammar to catch more patterns in your own code
+- Create workbenches for different projects or codebases
+- Use the Codespace feature to edit results directly in VS Code
+- Define custom transformation rules with the Patch Maker
+- Export templates and share them with your team
 
-### Explore Advanced Features
-
-- **Codespaces Integration** – Edit workbench results in a browser VS Code
-- **Patch Maker** – Define custom transformation rules
-- **Multi-Repository Workflows** – Analyze large codebases across multiple repos
-
-### Recommended Next Reads
-
-- Workflow-SimpleDemo – Deep dive into testing grammar
-- Workflow-AngularTemplate – Building production-ready templates
-- Template-Editor – Complete editor documentation
-- Syntax-Overview – Full grammar reference
+For more detail on specific features, check Workflow-SimpleDemo, Workflow-AngularTemplate, Template-Editor, or Syntax-Overview.
 
 ---
 

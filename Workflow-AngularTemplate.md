@@ -1,18 +1,18 @@
 # Workflow: Building a Template from angularTemp
 
-Step-by-step guide to create a production-ready template by importing and customizing the angularTemp grammar.
+Import a working template and see how it extracts components from real code.
 
 ---
 
 ## Overview
 
-This workflow teaches you how to:
+Here's what you'll do:
 
 1. Access the Crodox app
 2. Import the pre-built template from angularTemp
 3. Study the template structure and patterns
-4. Customize the template for your needs
-5. Build and test a workbench with real code
+4. Customize it for your needs
+5. Build a workbench with the real source code
 
 **Start here:** https://crodox-app.com/home
 

@@ -1,18 +1,18 @@
 # Workflow: Testing Grammar with simpleDemo
 
-Step-by-step guide to test your Crodox grammar using the simpleDemo repository.
+Test your Crodox grammar against real code before you use it on your own repositories.
 
 ---
 
 ## Overview
 
-This workflow teaches you how to:
+Here's what you'll do:
 
 1. Access the Crodox app
 2. Create a simple grammar template
 3. Test the grammar on simpleDemo's pseudo-code files
-4. Validate syntax parsing and extraction
-5. Iterate on your grammar definition
+4. See what components your grammar extracts
+5. Refine your grammar if needed
 
 **Start here:** https://crodox-app.com/home
 
