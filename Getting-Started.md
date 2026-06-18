@@ -118,7 +118,7 @@ graph TD
 
 - Learn the grammar syntax: [Syntax Overview](Syntax-Overview)
 - Understand the building blocks: [Objects](Objects), [Sub-bodies](Sub-bodies), [Variables](Variables)
-- See complete examples: [Basics](Example-Basics), [Angular](Example-Angular), [C#](Example-CSharp), [Python](Example-Python), [T-SQL](Example-TSQL)
+- See complete examples: [Basics](Example-Basics), [Angular](Example-Angular), [Python](Example-Python), [T-SQL](Example-TSQL)
 - Analyse your own repository: [Analysing a Repository](Analysing-a-Repository)
 - See a worked analysis: [Repo Analysis](Repo-Analysis)
 - Generate starter templates: [Template Generator](Template-Generator)

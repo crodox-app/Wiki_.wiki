@@ -61,7 +61,6 @@
   - [Repo Analysis](Repo-Analysis)
   - [Analysing a Repository](Analysing-a-Repository)
 - [Angular](Example-Angular)
-- [C#](Example-CSharp)
 - [Python](Example-Python)
 - [T-SQL](Example-TSQL)
 

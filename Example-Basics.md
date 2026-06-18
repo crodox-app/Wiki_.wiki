@@ -161,4 +161,4 @@ class C3 () {
 
 ---
 
-> **See also:** [Angular Example](Example-Angular) - [C# Example](Example-CSharp) - [Python Example](Example-Python) - [Syntax Overview](Syntax-Overview)
+> **See also:** [Angular Example](Example-Angular) - [Python Example](Example-Python) - [Syntax Overview](Syntax-Overview)
