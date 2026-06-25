@@ -16,6 +16,7 @@
 - [Workflow: Test with simpleDemo](Workflow-SimpleDemo)
 - [Workflow: Build Template from angularTemp](Workflow-AngularTemplate)
 - [Demo Repositories](Demo-Repositories)
+- [How to Create a Mod](How-to-Create-a-Mod)
 
 ### App
 - [Template](App-Template)
