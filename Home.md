@@ -56,13 +56,13 @@ graph LR
 
 | Step | Topic | Description |
 |:----:|-------|-------------|
-| 1 | [Getting Started](Getting-Started) | Sign in, link GitHub, create your first template |
-| 2 | [Syntax Overview](Syntax-Overview) | All grammar elements at a glance |
-| 3 | [Objects](Objects) | Visible `<: :>` and hidden `<* *>` building blocks |
-| 4 | [Sub-bodies](Sub-bodies) | Nesting child objects inside parents |
-| 5 | [References](References) | Reusing objects without nesting |
-| 6 | [Variables](Variables) | Capturing tokens and controlling scope |
-| 7 | [Query Language](Query-Language) | Querying the dependency tree |
+| 1 | [Getting Started](./Getting-Started.md) | Sign in, link GitHub, create your first template |
+| 2 | [Syntax Overview](./Syntax-Overview.md) | All grammar elements at a glance |
+| 3 | [Objects](./Objects.md) | Visible `<: :>` and hidden `<* *>` building blocks |
+| 4 | [Sub-bodies](./Sub-bodies.md) | Nesting child objects inside parents |
+| 5 | [References](./References.md) | Reusing objects without nesting |
+| 6 | [Variables](./Variables.md) | Capturing tokens and controlling scope |
+| 7 | [Query Language](./Query-Language.md) | Querying the dependency tree |
 
 ---
 
@@ -72,56 +72,56 @@ graph LR
 
 | Page | Description |
 |------|-------------|
-| [Syntax Overview](Syntax-Overview) | Complete syntax reference table |
-| [Objects](Objects) | Visible vs. hidden objects |
-| [Sub-bodies](Sub-bodies) | `<--->` child object nesting |
-| [References](References) | `<-{ref}->` object substitution |
-| [Or Statements](Or-Statements) | `<\| a <\|\|> b \|>` alternatives |
-| [Repeat Statements](Repeat-Statements) | `<? ... ?>` repeating patterns |
-| [Jump Instructions](Jump-Instructions) | `-->>` skip to target |
+| [Syntax Overview](./Syntax-Overview.md) | Complete syntax reference table |
+| [Objects](./Objects.md) | Visible vs. hidden objects |
+| [Sub-bodies](./Sub-bodies.md) | `<--->` child object nesting |
+| [References](./References.md) | `<-{ref}->` object substitution |
+| [Or Statements](./Or-Statements.md) | `<\| a <\|\|> b \|>` alternatives |
+| [Repeat Statements](./Repeat-Statements.md) | `<? ... ?>` repeating patterns |
+| [Jump Instructions](./Jump-Instructions.md) | `-->>` skip to target |
 
 ### Grammar Structure
 
 | Page | Description |
 |------|-------------|
-| [Grammar & Subgrammar Structure](Grammar-and-Subgrammar-Structure) | File composition and subgrammar nesting |
-| [Dependency Structure](Dependency-Structure) | How objects form dependency trees |
+| [Grammar & Subgrammar Structure](./Grammar-and-Subgrammar-Structure.md) | File composition and subgrammar nesting |
+| [Dependency Structure](./Dependency-Structure.md) | How objects form dependency trees |
 
 ### Variables & Scoping
 
 | Page | Description |
 |------|-------------|
-| [Variables Overview](Variables) | All variable types and scoping rules |
-| [Declarations](Variable-Declarations) | How variables are declared |
-| [Path `<<"path">>`](Variables-Path) | File path references |
-| [Reference `<<'name'>>`](Variables-Reference) | Dependency-creating references |
-| [Uppercase `<<NAME>>`](Variables-Uppercase) | Overwrite variables |
-| [Scope: `:following`](Variables-Following) | Default forward scope |
-| [Scope: `:up`](Variables-Up) | Parent scope |
-| [Scope: `:down`](Variables-Down) | Child scope |
-| [Scope: `:siblings`](Variables-Siblings) | Sibling scope |
-| [Scope: `:global`](Variables-Global) | Global scope |
-| [Scope: `:hook`](Variables-Hook) | Hook scope |
+| [Variables Overview](./Variables.md) | All variable types and scoping rules |
+| [Declarations](./Variable-Declarations.md) | How variables are declared |
+| [Path `<<"path">>`](./Variables-Path.md) | File path references |
+| [Reference `<<'name'>>`](./Variables-Reference.md) | Dependency-creating references |
+| [Uppercase `<<NAME>>`](./Variables-Uppercase.md) | Overwrite variables |
+| [Scope: `:following`](./Variables-Following.md) | Default forward scope |
+| [Scope: `:up`](./Variables-Up.md) | Parent scope |
+| [Scope: `:down`](./Variables-Down.md) | Child scope |
+| [Scope: `:siblings`](./Variables-Siblings.md) | Sibling scope |
+| [Scope: `:global`](./Variables-Global.md) | Global scope |
+| [Scope: `:hook`](./Variables-Hook.md) | Hook scope |
 
 ### Advanced
 
 | Page | Description |
 |------|-------------|
-| [Query Language](Query-Language) | Querying parsed dependency trees |
+| [Query Language](./Query-Language.md) | Querying parsed dependency trees |
 
 ### Examples
 
 | Language | Description |
 |----------|-------------|
-| [Angular](Example-Angular) | Multi-file grammar (`.ts`, `.html`, `.css`, `.module.ts`, `.service.ts`, `.component.ts`) |
-| [Python](Example-Python) | Single-file grammar with indentation-based scoping |
-| [T-SQL](Example-TSQL) | SQL grammar with `BEGIN ... END` sub-bodies |
+| [Angular](./Example-Angular.md) | Multi-file grammar (`.ts`, `.html`, `.css`, `.module.ts`, `.service.ts`, `.component.ts`) |
+| [Python](./Example-Python.md) | Single-file grammar with indentation-based scoping |
+| [T-SQL](./Example-TSQL.md) | SQL grammar with `BEGIN ... END` sub-bodies |
 
 ### Tools
 
 | Tool | Description |
 |------|-------------|
-| [Template Generator](Template-Generator) | Python CLI to generate starter Crodox definitions |
+| [Template Generator](./Template-Generator.md) | Python CLI to generate starter Crodox definitions |
 
 ---
 

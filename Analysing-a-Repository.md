@@ -1,6 +1,6 @@
 # Analysing a Repository
 
-A step-by-step guide to writing a Crodox grammar for your own repository and interpreting the results. This page uses the [Basics grammar](Example-Basics) and the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo) as a worked example, but the process applies to any language or project.
+A step-by-step guide to writing a Crodox grammar for your own repository and interpreting the results. This page uses the [Basics grammar](./Example-Basics.md) and the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo) as a worked example, but the process applies to any language or project.
 
 > **Work in progress:** This guide is based on the Basics grammar, which is not complete. It is a starting point meant to be extended and adapted to your needs.
 
@@ -49,7 +49,7 @@ Start your grammar with the file definition. This tells Crodox which files to pa
 <~>
 ```
 
-- `"FROM"` is the [path variable](Variables-Path) - it stores the relative path of each file
+- `"FROM"` is the [path variable](./Variables-Path.md) - it stores the relative path of each file
 - `.txt` is the file extension to match
 
 > **Tip:** The path variable name must match between the file definition and any import references. Here both use `"FROM"`.
@@ -87,9 +87,9 @@ Classes have a name, optional parameters, and a body containing other objects:
 ```
 
 Decisions made here:
-- `<<NAME:up>>` - [uppercase](Variables-Uppercase) (no dependency) with [`:up` scope](Variables-Up) (visible to parent)
-- `<<NAME:down>>` - parameters use [`:down` scope](Variables-Down) (visible inside the class body only)
-- `<-function, class, refference, variable->` - [typed sub-body](Sub-bodies) listing exactly which object types can appear as children
+- `<<NAME:up>>` - [uppercase](./Variables-Uppercase.md) (no dependency) with [`:up` scope](./Variables-Up.md) (visible to parent).
+- `<<NAME:down>>` - parameters use [`:down` scope](./Variables-Down.md) (visible inside the class body only)
+- `<-function, class, refference, variable->` - [typed sub-body](./Sub-bodies.md) listing exactly which object types can appear as children
 
 ### 3c - Functions
 
@@ -113,8 +113,8 @@ Variable declarations, with an optional initializer:
 <:>
 ```
 
-- `<<NAME>>` - [uppercase](Variables-Uppercase) so declaring a variable does not create a dependency
-- `<<'name'>>` - [reference variable](Variables-Reference) for the initializer, creates a dependency without overwriting
+- `<<NAME>>` - [uppercase](./Variables-Uppercase.md) so declaring a variable does not create a dependency
+- `<<'name'>>` - [reference variable](./Variables-Reference.md) for the initializer, creates a dependency without overwriting
 
 ### 3e - References (method calls)
 
@@ -127,18 +127,18 @@ Method calls on objects:
 ```
 
 - `<<'name'>>` - reference to the object being called on
-- `<<![class|function]name!>>` - [dependency selection](Dependency-Structure) limits the reference to `class` or `function` types only
+- `<<![class|function]name!>>` - [dependency selection](./Dependency-Structure.md) limits the reference to `class` or `function` types only
 - Parameters use `<<'name'>>` references with repeat and optional commas
 
 ---
 
 ## Step 4 - Save and Parse
 
-1. Copy the complete grammar into the [Template tab](App-Template) and click **save**
-2. Create a [Workbench](App-Workbench) linked to your repository
+1. Copy the complete grammar into the [Template tab](./App-Template.md) and click **save**
+2. Create a [Workbench](./App-Workbench.md) linked to your repository
 3. Wait for parsing to complete
 
-If the parser reports errors, check the [Syntax Overview](Syntax-Overview) and verify your grammar matches the actual source code patterns.
+If the parser reports errors, check the [Syntax Overview](./Syntax-Overview.md) and verify your grammar matches the actual source code patterns.
 
 ---
 
@@ -235,10 +235,10 @@ Your first grammar will not capture everything. That is expected. Improve it by:
 | Missing constructs | Add new objects for unmatched patterns |
 | Wrong scope | Change the variable scope modifier (`:up`, `:down`, `:following`, etc.) |
 | Too many false matches | Make the object pattern more specific (add literal tokens) |
-| Comments confuse parser | Add a [jump instruction](Jump-Instructions) for comment syntax |
+| Comments confuse parser | Add a [jump instruction](./Jump-Instructions.md) for comment syntax |
 | Unresolved references | Check variable types - use `<<'name'>>` for references, `<<NAME>>` for declarations |
 
-> See the full [Repo Analysis](Repo-Analysis) for the complete parsed output of the test repository.
+> See the full [Repo Analysis](./Repo-Analysis.md) for the complete parsed output of the test repository.
 
 ---
 

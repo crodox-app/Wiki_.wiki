@@ -47,26 +47,26 @@ graph TB
 
 | Scope | Direction | Description |
 |-------|-----------|-------------|
-| [`:following`](Variables-Following) | Forward | Visible to siblings that come **after** this object *(default)* |
-| [`:up`](Variables-Up) | Upward | Visible to **parent** objects |
-| [`:down`](Variables-Down) | Downward | Visible to **child** objects |
-| [`:siblings`](Variables-Siblings) | Lateral | Visible to **all** siblings (before and after) |
-| [`:global`](Variables-Global) | Everywhere | Visible to **all** objects in the grammar |
-| [`:hook`](Variables-Hook) | Targeted | Visible to a specifically **hooked** object |
+| [`:following`](./Variables-Following.md) | Forward | Visible to siblings that come **after** this object *(default)* |
+| [`:up`](./Variables-Up.md) | Upward | Visible to **parent** objects |
+| [`:down`](./Variables-Down.md) | Downward | Visible to **child** objects |
+| [`:siblings`](./Variables-Siblings.md) | Lateral | Visible to **all** siblings (before and after) |
+| [`:global`](./Variables-Global.md) | Everywhere | Visible to **all** objects in the grammar |
+| [`:hook`](./Variables-Hook.md) | Targeted | Visible to a specifically **hooked** object |
 
 ---
 
 ## Detailed Pages
 
 **Types:**
-- [Path Variables `<<"path">>`](Variables-Path)
-- [Reference Variables `<<'name'>>`](Variables-Reference)
-- [Uppercase Variables `<<NAME>>`](Variables-Uppercase)
-- [Variable Declarations](Variable-Declarations)
+- [Path Variables `<<"path">>`](./Variables-Path.md)
+- [Reference Variables `<<'name'>>`](./Variables-Reference.md)
+- [Uppercase Variables `<<NAME>>`](./Variables-Uppercase.md)
+- [Variable Declarations](./Variable-Declarations.md)
 
 **Scoping:**
-- [`:following`](Variables-Following) · [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)
+- [`:following`](./Variables-Following.md) · [`:up`](./Variables-Up.md) · [`:down`](./Variables-Down.md) · [`:siblings`](./Variables-Siblings.md) · [`:global`](./Variables-Global.md) · [`:hook`](./Variables-Hook.md)
 
 ---
 
-> **Next:** [Variable Declarations](Variable-Declarations) - How variables are declared in grammar definitions.
+> **Next:** [Variable Declarations](./Variable-Declarations.md) - How variables are declared in grammar definitions.

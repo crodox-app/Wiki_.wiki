@@ -224,4 +224,4 @@ This example is archived and kept for reference.
 
 ---
 
-> **See also:** [Angular Example](Example-Angular) - [Python Example](Example-Python) - [T-SQL Example](Example-TSQL) - [Syntax Overview](Syntax-Overview)
+> **See also:** [Angular Example](./Example-Angular.md) - [Python Example](./Example-Python.md) - [T-SQL Example](./Example-TSQL.md) - [Syntax Overview](./Syntax-Overview.md)

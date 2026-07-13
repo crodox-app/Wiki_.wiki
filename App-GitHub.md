@@ -14,7 +14,7 @@ Once your GitHub account is linked, the **Repositories** tab displays all reposi
 - **Repository Path** - The local storage path (e.g., `/var/crodox/repo`)
 - **Origin** - Shows "GITHUB" for GitHub Enterprise repositories
 
-> **Important:** Repositories must be marked as **Template Repositories** in GitHub Enterprise to be used with Crodox. See [GitHub Repository Setup](GitHub-Repository-Setup) for instructions.
+> **Important:** Repositories must be marked as **Template Repositories** in GitHub Enterprise to be used with Crodox. See [GitHub Repository Setup](./GitHub-Repository-Setup.md) for instructions.
 
 ### Repository Views
 
@@ -29,7 +29,7 @@ Once your GitHub account is linked, the **Repositories** tab displays all reposi
 ## Linking Your Account
 
 1. Go to the **Repositories** tab
-2. If not already linked, click **Re-link GitHub** (see [GitHub App Installation](GitHub-App-Installation))
+2. If not already linked, click **Re-link GitHub** (see [GitHub App Installation](./GitHub-App-Installation.md))
 3. Authorize the **Crodox-DEV** app in GitHub Enterprise
 4. The page confirms your connection with your GitHub username
 
@@ -39,7 +39,7 @@ Once linked, your accessible repositories will appear in the list.
 
 ## Using Repositories
 
-To create a [Workbench](App-Workbench) for analyzing a repository:
+To create a [Workbench](./App-Workbench.md) for analyzing a repository:
 
 1. Find the repository in the **Repositories** tab
 2. Select it to load its structure into Crodox
@@ -51,11 +51,11 @@ To create a [Workbench](App-Workbench) for analyzing a repository:
 
 To update which repositories Crodox can access:
 
-1. Go to [Settings](Settings)
+1. Go to [Settings](./Settings.md)
 2. Click **Manage Repository Access**
 3. Update your GitHub app permissions
 4. Return to the Repositories tab to see the changes
 
 ---
 
-> **See also:** [GitHub App Installation](GitHub-App-Installation) - Install and authorize the app · [Workbench](App-Workbench) - Analyze repositories
+> **See also:** [GitHub App Installation](./GitHub-App-Installation.md) - Install and authorize the app · [Workbench](./App-Workbench.md) - Analyze repositories

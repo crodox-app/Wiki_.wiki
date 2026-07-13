@@ -41,4 +41,4 @@ With default scope, `aaa` would also be visible inside the nested `{ }` block (d
 
 ---
 
-> **See also:** [`:following`](Variables-Following) · [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)
+> **See also:** [`:following`](./Variables-Following.md) · [`:up`](./Variables-Up.md) · [`:down`](./Variables-Down.md) · [`:global`](./Variables-Global.md) · [`:hook`](./Variables-Hook.md)

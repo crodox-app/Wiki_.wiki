@@ -1,72 +1,72 @@
-### [Home](Home)
+### [Home](./Home.md)
 
 ---
 
 ### Getting Started
-- [Getting Started](Getting-Started)
-- [Sign-Up](Sign-Up)
-- [Home Screen](Home-Screen)
-- [Creating Your First Template](Creating-First-Template)
-- [Template Editor](Template-Editor)
-- [Application Navigation](Application-Navigation)
-- [Syntax Overview](Syntax-Overview)
+- [Getting Started](./Getting-Started.md)
+- [Sign-Up](./Sign-Up.md)
+- [Home Screen](./Home-Screen.md)
+- [Creating Your First Template](./Creating-First-Template.md)
+- [Template Editor](./Template-Editor.md)
+- [Application Navigation](./Application-Navigation.md)
+- [Syntax Overview](./Syntax-Overview.md)
 
 ### Workflows & Demos
-- [Workflow: End-to-End](Workflow-End-to-End)
-- [Workflow: Test with simpleDemo](Workflow-SimpleDemo)
-- [Workflow: Build Template from angularTemp](Workflow-AngularTemplate)
-- [Demo Repositories](Demo-Repositories)
-- [How to Create a Mod](How-to-Create-a-Mod)
+- [Workflow: End-to-End](./Workflow-End-to-End.md)
+- [Workflow: Test with simpleDemo](./Workflow-SimpleDemo.md)
+- [Workflow: Build Template from angularTemp](./Workflow-AngularTemplate.md)
+- [Demo Repositories](./Demo-Repositories.md)
+- [How to Create a Mod](./How-to-Create-a-Mod.md)
 
 ### App
-- [Template](App-Template)
-- [Workbench](App-Workbench)
-- [GitHub Integration](App-GitHub)
-- [GitHub App Installation](GitHub-App-Installation)
-- [GitHub Repository Setup](GitHub-Repository-Setup)
-- [GitHub Re-linking](GitHub-Relink)
-- [Settings](Settings)
+- [Template](./App-Template.md)
+- [Workbench](./App-Workbench.md)
+- [GitHub Integration](./App-GitHub.md)
+- [GitHub App Installation](./GitHub-App-Installation.md)
+- [GitHub Repository Setup](./GitHub-Repository-Setup.md)
+- [GitHub Re-linking](./GitHub-Relink.md)
+- [Settings](./Settings.md)
 
 ### Core Concepts
-- [Objects](Objects)
-- [Sub-bodies](Sub-bodies)
-- [References](References)
-- [Or Statements](Or-Statements)
-- [Repeat Statements](Repeat-Statements)
-- [Jump Instructions](Jump-Instructions)
+- [Objects](./Objects.md)
+- [Sub-bodies](./Sub-bodies.md)
+- [References](./References.md)
+- [Or Statements](./Or-Statements.md)
+- [Repeat Statements](./Repeat-Statements.md)
+- [Jump Instructions](./Jump-Instructions.md)
 
 ### Grammar
-- [Grammar & Subgrammar](Grammar-and-Subgrammar-Structure)
-- [Dependency Structure](Dependency-Structure)
+- [Grammar & Subgrammar](./Grammar-and-Subgrammar-Structure.md)
+- [Dependency Structure](./Dependency-Structure.md)
 
 ### Variables
-- [Overview](Variables)
-- [Declarations](Variable-Declarations)
+- [Overview](./Variables.md)
+- [Declarations](./Variable-Declarations.md)
 - Types
-  - [Path `<<"path">>`](Variables-Path)
-  - [Reference `<<'name'>>`](Variables-Reference)
-  - [Uppercase `<<NAME>>`](Variables-Uppercase)
+  - [Path `<<"path">>`](./Variables-Path.md)
+  - [Reference `<<'name'>>`](./Variables-Reference.md)
+  - [Uppercase `<<NAME>>`](./Variables-Uppercase.md)
 - Scoping
-  - [`:following`](Variables-Following)
-  - [`:up`](Variables-Up)
-  - [`:down`](Variables-Down)
-  - [`:siblings`](Variables-Siblings)
-  - [`:global`](Variables-Global)
-  - [`:hook`](Variables-Hook)
+  - [`:following`](./Variables-Following.md)
+  - [`:up`](./Variables-Up.md)
+  - [`:down`](./Variables-Down.md)
+  - [`:siblings`](./Variables-Siblings.md)
+  - [`:global`](./Variables-Global.md)
+  - [`:hook`](./Variables-Hook.md)
 
 ### Advanced
-- [Query Language](Query-Language)
+- [Query Language](./Query-Language.md)
 
 ### Examples
-- [Basics (Pseudo-code)](Example-Basics)
-  - [Repo Analysis](Repo-Analysis)
-  - [Analysing a Repository](Analysing-a-Repository)
-- [Angular](Example-Angular)
-- [Python](Example-Python)
-- [T-SQL](Example-TSQL)
+- [Basics (Pseudo-code)](./Example-Basics.md)
+  - [Repo Analysis](./Repo-Analysis.md)
+  - [Analysing a Repository](./Analysing-a-Repository.md)
+- [Angular](./Example-Angular.md)
+- [Python](./Example-Python.md)
+- [T-SQL](./Example-TSQL.md)
 
 ### Tools
-- [Template Generator](Template-Generator)
+- [Template Generator](./Template-Generator.md)
 
 ### Archived
-- [C# Example (Archived)](Example-CSharp-Archived)
+- [C# Example (Archived)](./Example-CSharp-Archived.md)

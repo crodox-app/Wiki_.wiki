@@ -68,7 +68,7 @@ The file definition `<~"FROM".ts~>` and the path variable `<<"FROM".ts>>` both u
 
 ## In Practice
 
-The [Basics grammar](Example-Basics) uses path variables for imports:
+The [Basics grammar](./Example-Basics.md) uses path variables for imports:
 
 ```
 <~"FROM".txt~>
@@ -86,8 +86,8 @@ import { C2 } from './bridgeTest2.txt';
 3. The imported name `C2` (`:up` scope) becomes available in `testFile.txt`
 4. References like `C2.F3()` now resolve into `bridgeTest2.txt`
 
-> See [Repo Analysis - Cross-file Dependencies](Repo-Analysis#cross-file-dependencies) for the full dependency chain.
+> See [Repo Analysis - Cross-file Dependencies](./Repo-Analysis.md#cross-file-dependencies) for the full dependency chain.
 
 ---
 
-> **See also:** [Reference Variables](Variables-Reference) · [Uppercase Variables](Variables-Uppercase) · [All Variables](Variables)
+> **See also:** [Reference Variables](./Variables-Reference.md) · [Uppercase Variables](./Variables-Uppercase.md) · [All Variables](./Variables.md)

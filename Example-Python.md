@@ -4,7 +4,7 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
 
 > **Work in progress:** This grammar is not complete. It is a starting point meant to be extended and adapted to your project.
 
-> **Tip:** You can generate this definition automatically using the [Template Generator](Template-Generator):
+> **Tip:** You can generate this definition automatically using the [Template Generator](./Template-Generator.md):
 > ```
 > python crodox_template_generator.py python
 > ```
@@ -114,7 +114,7 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
 
 | Object | Description |
 |---|---|
-| `comment_line` | Single-line comments (`# ... \n`) using [Jump](Jump-Instructions) |
+| `comment_line` | Single-line comments (`# ... \n`) using [Jump](./Jump-Instructions.md) |
 | `comment_block` | Docstrings / block comments (`""" ... """` or `''' ... '''`) |
 | `()`, `[]`, `{}` | Structural delimiters for grouping, lists, and dicts |
 
@@ -122,22 +122,22 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
 
 | Object | Description |
 |---|---|
-| `import` | `import module` with optional `as alias` - uses [`:up` scope](Variables-Up) so the name is visible to all siblings |
-| `from_import` | `from module import name` - uses [path variable](Variables-Path) `<<"FROM">>` for cross-file dependency |
+| `import` | `import module` with optional `as alias` - uses [`:up` scope](./Variables-Up.md) so the name is visible to all siblings |
+| `from_import` | `from module import name` - uses [path variable](./Variables-Path.md) `<<"FROM">>` for cross-file dependency |
 
 ### Decorators
 
 | Object | Description |
 |---|---|
-| `decorator` | `@name(args)` - uses [reference variable](Variables-Reference) `<<'name'>>` to link to the decorator definition without overwriting |
+| `decorator` | `@name(args)` - uses [reference variable](./Variables-Reference.md) `<<'name'>>` to link to the decorator definition without overwriting |
 
 ### Functions & Classes
 
 | Object | Description |
 |---|---|
-| `parameter` | Function parameter with optional type annotation and default value - used as a [Reference](References) inside `function` |
-| `function` | `def name(params):` with optional `async` and return type annotation. Uses [`:up` scope](Variables-Up) and [typed sub-body](Sub-bodies) `<-{parameter}->` for params |
-| `class` | `class Name(bases):` with optional inheritance list. Uses `<-function->` [typed sub-body](Sub-bodies) so methods depend on the class but not vice versa |
+| `parameter` | Function parameter with optional type annotation and default value - used as a [Reference](./References.md) inside `function` |
+| `function` | `def name(params):` with optional `async` and return type annotation. Uses [`:up` scope](./Variables-Up.md) and [typed sub-body](./Sub-bodies.md) `<-{parameter}->` for params |
+| `class` | `class Name(bases):` with optional inheritance list. Uses `<-function->` [typed sub-body](./Sub-bodies.md) so methods depend on the class but not vice versa |
 
 ### Variables & Assignments
 
@@ -162,7 +162,7 @@ This page demonstrates a Crodox grammar definition for **Python** (`.py`) files.
 ### Key Patterns Used
 
 - **No braces:** Python uses `:` + indentation instead of `{ }`, so sub-bodies use `: <--->` to capture indented blocks
-- **[`:up` scope](Variables-Up):** Used for imports, functions, and classes so they are visible to all siblings (matching Python's module-level scoping)
-- **[References](References):** `<-{parameter}->` keeps parameters as variable contributors to the function, not as child nodes
-- **[Or Statements](Or-Statements):** Used for `async`/sync, optional type annotations, and string quote styles
-- **[Jump](Jump-Instructions):** Used for comments and expression skipping (`-->> \n`)
+- **[`:up` scope](./Variables-Up.md):** Used for imports, functions, and classes so they are visible to all siblings (matching Python's module-level scoping)
+- **[References](./References.md):** `<-{parameter}->` keeps parameters as variable contributors to the function, not as child nodes
+- **[Or Statements](./Or-Statements.md):** Used for `async`/sync, optional type annotations, and string quote styles
+- **[Jump](./Jump-Instructions.md):** Used for comments and expression skipping (`-->> \n`)

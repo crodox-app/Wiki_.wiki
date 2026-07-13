@@ -36,15 +36,15 @@ graph TD
 
 | Syntax | Element | Description | Details |
 |--------|---------|-------------|---------|
-| `<~ file.xy ~>` | File | Defines a grammar for a file type | [Grammar Structure](Grammar-and-Subgrammar-Structure) |
-| `<: object :>` | Visible Object | Named object that participates in the dependency graph | [Objects](Objects) |
-| `<* object *>` | Hidden Object | Structural object, not referenceable | [Objects](Objects) |
-| `<--->` | Sub-body | Accepts child objects | [Sub-bodies](Sub-bodies) |
-| `<-{ref}->` | Reference | Substitutes another object's variables | [References](References) |
-| `<< variable >>` | Variable | Captures a token from source code | [Variables](Variables) |
-| `<\| a <\|\|> b \|>` | Or Statement | Matches one of several alternatives | [Or Statements](Or-Statements) |
-| `<? ... ?>` | Repeat | Matches a pattern zero or more times | [Repeat Statements](Repeat-Statements) |
-| `-->> target` | Jump | Skips input until target token is found | [Jump Instructions](Jump-Instructions) |
+| `<~ file.xy ~>` | File | Defines a grammar for a file type | [Grammar Structure](./Grammar-and-Subgrammar-Structure.md) |
+| `<: object :>` | Visible Object | Named object that participates in the dependency graph | [Objects](./Objects.md) |
+| `<* object *>` | Hidden Object | Structural object, not referenceable | [Objects](./Objects.md) |
+| `<--->` | Sub-body | Accepts child objects | [Sub-bodies](./Sub-bodies.md) |
+| `<-{ref}->` | Reference | Substitutes another object's variables | [References](./References.md) |
+| `<< variable >>` | Variable | Captures a token from source code | [Variables](./Variables.md) |
+| `<\| a <\|\|> b \|>` | Or Statement | Matches one of several alternatives | [Or Statements](./Or-Statements.md) |
+| `<? ... ?>` | Repeat | Matches a pattern zero or more times | [Repeat Statements](./Repeat-Statements.md) |
+| `-->> target` | Jump | Skips input until target token is found | [Jump Instructions](./Jump-Instructions.md) |
 
 ---
 
@@ -65,4 +65,4 @@ graph TD
 
 ---
 
-> **Next:** [Objects](Objects) - Learn about visible and hidden building blocks.
+> **Next:** [Objects](./Objects.md) - Learn about visible and hidden building blocks.

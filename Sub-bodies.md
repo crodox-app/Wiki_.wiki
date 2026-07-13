@@ -62,7 +62,7 @@ This allows loosely coupled structures - e.g., functions within a class where th
 
 ## In Practice
 
-The [Basics grammar](Example-Basics) uses both types:
+The [Basics grammar](./Example-Basics.md) uses both types:
 
 | Object | Sub-body | Effect |
 |---|---|---|
@@ -71,8 +71,8 @@ The [Basics grammar](Example-Basics) uses both types:
 
 In the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo), `class C1` contains `function F1`, `function F2`, and several `variable` objects. These are allowed by the typed sub-body. If the source code contained an `import` inside the class, it would not be parsed because `import` is not listed.
 
-> See [Repo Analysis](Repo-Analysis) for the full parsed object trees.
+> See [Repo Analysis](./Repo-Analysis.md) for the full parsed object trees.
 
 ---
 
-> **Next:** [References](References) - Substituting objects into other definitions.
+> **Next:** [References](./References.md) - Substituting objects into other definitions.

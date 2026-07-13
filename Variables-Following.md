@@ -42,4 +42,4 @@ Variables with `:following` scope are visible to younger siblings and their down
 
 ---
 
-> **See also:** [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:global`](Variables-Global) · [`:hook`](Variables-Hook)
+> **See also:** [`:up`](./Variables-Up.md) · [`:down`](./Variables-Down.md) · [`:siblings`](./Variables-Siblings.md) · [`:global`](./Variables-Global.md) · [`:hook`](./Variables-Hook.md)

@@ -71,4 +71,4 @@ This makes references ideal for reusable patterns like type annotations, paramet
 
 ---
 
-> **Next:** [Or Statements](Or-Statements) - Matching one of several alternatives.
+> **Next:** [Or Statements](./Or-Statements.md) - Matching one of several alternatives.

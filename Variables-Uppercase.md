@@ -43,7 +43,7 @@ With a standard `<<name>>`, each declaration both overwrites the variable **and*
 
 ## In Practice
 
-The [Basics grammar](Example-Basics) uses `<<NAME>>` for class names, function names, and variable declarations:
+The [Basics grammar](./Example-Basics.md) uses `<<NAME>>` for class names, function names, and variable declarations:
 
 | Object | Declaration | Why uppercase? |
 |---|---|---|
@@ -55,4 +55,4 @@ In `testFile.txt`, `let aaa ;` and `let bbb ;` each capture a `NAME` without cre
 
 ---
 
-> **See also:** [Path Variables](Variables-Path) · [Reference Variables](Variables-Reference) · [All Variables](Variables)
+> **See also:** [Path Variables](./Variables-Path.md) · [Reference Variables](./Variables-Reference.md) · [All Variables](./Variables.md)

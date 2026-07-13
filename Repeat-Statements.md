@@ -35,7 +35,7 @@ A function with a comma-separated parameter list:
 
 ## In Practice
 
-The [Basics grammar](Example-Basics) uses repeat in three places:
+The [Basics grammar](./Example-Basics.md) uses repeat in three places:
 
 | Object | Repeat pattern | What it captures |
 |---|---|---|
@@ -50,4 +50,4 @@ In the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo):
 
 ---
 
-> **Next:** [Jump Instructions](Jump-Instructions) - Skipping tokens until a target is found.
+> **Next:** [Jump Instructions](./Jump-Instructions.md) - Skipping tokens until a target is found.

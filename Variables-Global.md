@@ -41,4 +41,4 @@ With default scope, `aaa` would only be visible to younger siblings and their do
 
 ---
 
-> **See also:** [`:following`](Variables-Following) · [`:up`](Variables-Up) · [`:down`](Variables-Down) · [`:siblings`](Variables-Siblings) · [`:hook`](Variables-Hook)
+> **See also:** [`:following`](./Variables-Following.md) · [`:up`](./Variables-Up.md) · [`:down`](./Variables-Down.md) · [`:siblings`](./Variables-Siblings.md) · [`:hook`](./Variables-Hook.md)

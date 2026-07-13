@@ -23,11 +23,11 @@ You have three options to get a grammar definition into the editor:
 
 | Method | Description |
 |--------|-------------|
-| **Paste from wiki** | Copy an example from the wiki ([Angular](Example-Angular), [Python](Example-Python), [T-SQL](Example-TSQL)) |
+| **Paste from wiki** | Copy an example from the wiki ([Angular](./Example-Angular.md), [Python](./Example-Python.md), [T-SQL](./Example-TSQL.md)) |
 | **Import** | Click **import** to load a `.crodox` file from disk |
-| **Write from scratch** | Write your grammar using the [Syntax Overview](Syntax-Overview) |
+| **Write from scratch** | Write your grammar using the [Syntax Overview](./Syntax-Overview.md) |
 
-> **Tip:** Use the [Template Generator](Template-Generator) to generate a starter template for your language.
+> **Tip:** Use the [Template Generator](./Template-Generator.md) to generate a starter template for your language.
 
 ---
 
@@ -35,8 +35,8 @@ You have three options to get a grammar definition into the editor:
 
 When you click **save**, the parser validates your grammar:
 
-- **Valid** - The template is saved. You can now use it in a [Workbench](App-Workbench) to parse repositories.
-- **Error** - The parser rejects the template. Check the [Troubleshooting](Getting-Started#troubleshooting) section for common fixes.
+- **Valid** - The template is saved. You can now use it in a [Workbench](./App-Workbench.md) to parse repositories.
+- **Error** - The parser rejects the template. Check the [Troubleshooting](./Getting-Started.md#troubleshooting) section for common fixes.
 
 ---
 
@@ -47,4 +47,4 @@ When you click **save**, the parser validates your grammar:
 
 ---
 
-> **See also:** [Workbench](App-Workbench) - Parse repositories with your template · [Syntax Overview](Syntax-Overview) - Grammar element reference
+> **See also:** [Workbench](./App-Workbench.md) - Parse repositories with your template · [Syntax Overview](./Syntax-Overview.md) - Grammar element reference

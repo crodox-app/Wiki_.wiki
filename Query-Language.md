@@ -57,4 +57,4 @@ Defines the variable used. Index must be included as each variable is a list of 
 
 ---
 
-> **See also:** [Variables](Variables) · [Dependency Structure](Dependency-Structure)
+> **See also:** [Variables](./Variables.md) · [Dependency Structure](./Dependency-Structure.md)
