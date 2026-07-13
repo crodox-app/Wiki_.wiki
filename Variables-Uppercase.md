@@ -43,7 +43,7 @@ With a standard `<<name>>`, each declaration both overwrites the variable **and*
 
 ## In Practice
 
-The [Basics grammar](./Example-Basics.md) uses `<<NAME>>` for class names, function names, and variable declarations:
+The [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics) uses `<<NAME>>` for class names, function names, and variable declarations:
 
 | Object | Declaration | Why uppercase? |
 |---|---|---|
@@ -55,4 +55,4 @@ In `testFile.txt`, `let aaa ;` and `let bbb ;` each capture a `NAME` without cre
 
 ---
 
-> **See also:** [Path Variables](./Variables-Path.md) · [Reference Variables](./Variables-Reference.md) · [All Variables](./Variables.md)
+> **See also:** [Path Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Path) · [Reference Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Reference) · [All Variables](https://github.com/crodox-app/Wiki/wiki/Variables)

@@ -224,4 +224,4 @@ This example is archived and kept for reference.
 
 ---
 
-> **See also:** [Angular Example](./Example-Angular.md) - [Python Example](./Example-Python.md) - [T-SQL Example](./Example-TSQL.md) - [Syntax Overview](./Syntax-Overview.md)
+> **See also:** [Angular Example](https://github.com/crodox-app/Wiki/wiki/Example-Angular) - [Python Example](https://github.com/crodox-app/Wiki/wiki/Example-Python) - [T-SQL Example](https://github.com/crodox-app/Wiki/wiki/Example-TSQL) - [Syntax Overview](https://github.com/crodox-app/Wiki/wiki/Syntax-Overview)

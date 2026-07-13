@@ -8,13 +8,13 @@ The jump instruction skips all tokens until a **concrete target token** is found
 
 Jumps are intended for **comments** and **string literals** - cases where the content between delimiters is irrelevant to the grammar and may contain tokens (like brackets) that would confuse the parser.
 
-> **Prefer [Sub-bodies](./Sub-bodies.md) over jumps** for all other cases. A jump skips over *everything* until the target token, which can quickly lead to problems if the target token appears earlier than expected or is missing entirely.
+> **Prefer [Sub-bodies](https://github.com/crodox-app/Wiki/wiki/Sub-bodies) over jumps** for all other cases. A jump skips over *everything* until the target token, which can quickly lead to problems if the target token appears earlier than expected or is missing entirely.
 
 | Use Case | Recommended |
 |----------|-------------|
 | Comments (`//`, `/* */`) | Jump |
 | String literals (`'...'`, `"..."`) | Jump |
-| Structured content (blocks, parameters, expressions) | [Sub-body](./Sub-bodies.md) |
+| Structured content (blocks, parameters, expressions) | [Sub-body](https://github.com/crodox-app/Wiki/wiki/Sub-bodies) |
 
 ---
 
@@ -52,4 +52,4 @@ Jumps are intended for **comments** and **string literals** - cases where the co
 
 ---
 
-> **Next:** [Variables](./Variables.md) - Capturing tokens and controlling scope.
+> **Next:** [Variables](https://github.com/crodox-app/Wiki/wiki/Variables) - Capturing tokens and controlling scope.

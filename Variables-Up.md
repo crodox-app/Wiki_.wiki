@@ -51,7 +51,7 @@ With default scope, `F2` would only be visible to younger siblings and their dow
 
 ## In Practice
 
-The [Basics grammar](./Example-Basics.md) uses `:up` on imports, classes, and functions:
+The [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics) uses `:up` on imports, classes, and functions:
 
 | Declaration | Why `:up`? |
 |---|---|
@@ -61,8 +61,8 @@ The [Basics grammar](./Example-Basics.md) uses `:up` on imports, classes, and fu
 
 Without `:up`, the `refference` objects at the bottom of `testFile.txt` would not be able to resolve `C1`, `C2`, `F1`, etc.
 
-> See [Repo Analysis - Variable Resolution](./Repo-Analysis.md#variable-resolution) for the full resolution walkthrough.
+> See [Repo Analysis - Variable Resolution](https://github.com/crodox-app/Wiki/wiki/Repo-Analysis#variable-resolution) for the full resolution walkthrough.
 
 ---
 
-> **See also:** [`:following`](./Variables-Following.md) · [`:down`](./Variables-Down.md) · [`:siblings`](./Variables-Siblings.md) · [`:global`](./Variables-Global.md) · [`:hook`](./Variables-Hook.md)
+> **See also:** [`:following`](https://github.com/crodox-app/Wiki/wiki/Variables-Following) · [`:down`](https://github.com/crodox-app/Wiki/wiki/Variables-Down) · [`:siblings`](https://github.com/crodox-app/Wiki/wiki/Variables-Siblings) · [`:global`](https://github.com/crodox-app/Wiki/wiki/Variables-Global) · [`:hook`](https://github.com/crodox-app/Wiki/wiki/Variables-Hook)

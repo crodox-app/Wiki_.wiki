@@ -1,6 +1,6 @@
 # Repo Analysis
 
-This page walks through how Crodox parses the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo) using the [Basics grammar](./Example-Basics.md). It shows the object trees Crodox builds, how variables resolve, and how cross-file dependencies form.
+This page walks through how Crodox parses the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo) using the [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics). It shows the object trees Crodox builds, how variables resolve, and how cross-file dependencies form.
 
 > **Work in progress:** This analysis is based on the Basics grammar, which is not complete. It is a starting point meant to be extended and adapted to your needs.
 
@@ -87,7 +87,7 @@ FILE (FROM = ./refFile)
  |- class       NAME = C3  (:up)       params: (none)
 ```
 
-> The comment lines inside `C3` are plain text. The Basics grammar has no `comment` object, so Crodox does not parse them. To capture comments, you would add a jump instruction (see [Jump Instructions](./Jump-Instructions.md)).
+> The comment lines inside `C3` are plain text. The Basics grammar has no `comment` object, so Crodox does not parse them. To capture comments, you would add a jump instruction (see [Jump Instructions](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions)).
 
 ---
 

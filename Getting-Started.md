@@ -10,7 +10,7 @@ This guide walks you through setting up Crodox and creating your first grammar t
 
 1. Open the Crodox app at your organization's URL
 2. Enter your **email address** and click **Send verification code**
-3. Verify with your GitHub Enterprise account (see [Sign-Up](./Sign-Up.md) for details)
+3. Verify with your GitHub Enterprise account (see [Sign-Up](https://github.com/crodox-app/Wiki/wiki/Sign-Up) for details)
 
 ---
 
@@ -34,16 +34,16 @@ You have three options:
 
 | Method | How |
 |--------|-----|
-| **Paste from wiki** | Copy an example definition (e.g., [Angular](./Example-Angular.md), [Python](./Example-Python.md), [T-SQL](./Example-TSQL.md)) into the text editor |
+| **Paste from wiki** | Copy an example definition (e.g., [Angular](https://github.com/crodox-app/Wiki/wiki/Example-Angular), [Python](https://github.com/crodox-app/Wiki/wiki/Example-Python), [T-SQL](https://github.com/crodox-app/Wiki/wiki/Example-TSQL)) into the text editor |
 | **Import** | Click **import** to load a `.crodox` file |
-| **Write from scratch** | Write your grammar directly in the editor using the [Syntax Overview](./Syntax-Overview.md) |
+| **Write from scratch** | Write your grammar directly in the editor using the [Syntax Overview](https://github.com/crodox-app/Wiki/wiki/Syntax-Overview) |
 
 Click **save** when done. The parser validates your template:
 
 - **Valid** → The template is saved and ready to use
-- **Error** → The parser shows an error message. Refer to the [Syntax Overview](./Syntax-Overview.md) and the grammar documentation to fix it
+- **Error** → The parser shows an error message. Refer to the [Syntax Overview](https://github.com/crodox-app/Wiki/wiki/Syntax-Overview) and the grammar documentation to fix it
 
-> **Tip:** Use the [Template Generator](./Template-Generator.md) to generate a starter template for your language.
+> **Tip:** Use the [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator) to generate a starter template for your language.
 
 ---
 
@@ -73,7 +73,7 @@ After parsing completes (shown as a green **"Finished at ..."** message), the re
 
 ## Step 6 - Query the Structure
 
-At the bottom of the results view, you can **search and query** the parsed dependency tree using the [Query Language](./Query-Language.md).
+At the bottom of the results view, you can **search and query** the parsed dependency tree using the [Query Language](https://github.com/crodox-app/Wiki/wiki/Query-Language).
 
 This lets you filter and find specific objects, dependencies, and relationships across your codebase.
 
@@ -116,12 +116,12 @@ graph TD
 
 ## What's Next?
 
-- Learn the grammar syntax: [Syntax Overview](./Syntax-Overview.md)
-- Understand the building blocks: [Objects](./Objects.md), [Sub-bodies](./Sub-bodies.md), [Variables](./Variables.md)
-- See complete examples: [Basics](./Example-Basics.md), [Angular](./Example-Angular.md), [Python](./Example-Python.md), [T-SQL](./Example-TSQL.md)
-- Analyse your own repository: [Analysing a Repository](./Analysing-a-Repository.md)
-- See a worked analysis: [Repo Analysis](./Repo-Analysis.md)
-- Generate starter templates: [Template Generator](./Template-Generator.md)
+- Learn the grammar syntax: [Syntax Overview](https://github.com/crodox-app/Wiki/wiki/Syntax-Overview)
+- Understand the building blocks: [Objects](https://github.com/crodox-app/Wiki/wiki/Objects), [Sub-bodies](https://github.com/crodox-app/Wiki/wiki/Sub-bodies), [Variables](https://github.com/crodox-app/Wiki/wiki/Variables)
+- See complete examples: [Basics](https://github.com/crodox-app/Wiki/wiki/Example-Basics), [Angular](https://github.com/crodox-app/Wiki/wiki/Example-Angular), [Python](https://github.com/crodox-app/Wiki/wiki/Example-Python), [T-SQL](https://github.com/crodox-app/Wiki/wiki/Example-TSQL)
+- Analyse your own repository: [Analysing a Repository](https://github.com/crodox-app/Wiki/wiki/Analysing-a-Repository)
+- See a worked analysis: [Repo Analysis](https://github.com/crodox-app/Wiki/wiki/Repo-Analysis)
+- Generate starter templates: [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator)
 
 ---
 
@@ -147,7 +147,7 @@ If the template is valid but parsing fails on your repository:
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| Parsing hangs | Grammar is too broad or has infinite loops | Review [Repeat Statements](./Repeat-Statements.md) - ensure repeats have proper terminators |
+| Parsing hangs | Grammar is too broad or has infinite loops | Review [Repeat Statements](https://github.com/crodox-app/Wiki/wiki/Repeat-Statements) - ensure repeats have proper terminators |
 | Objects not found | Grammar doesn't match the actual source code | Compare your definition against the real file syntax |
-| Wrong dependencies | Variable scoping is incorrect | Review [Variables](./Variables.md) - check `:following`, `:up`, `:down` scopes |
-| Files not linked | Path variable name doesn't match file grammar name | Ensure `<~"FROM".ts~>` and `<<"FROM".ts>>` share the same name - see [Path Variables](./Variables-Path.md) |
+| Wrong dependencies | Variable scoping is incorrect | Review [Variables](https://github.com/crodox-app/Wiki/wiki/Variables) - check `:following`, `:up`, `:down` scopes |
+| Files not linked | Path variable name doesn't match file grammar name | Ensure `<~"FROM".ts~>` and `<<"FROM".ts>>` share the same name - see [Path Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Path) |

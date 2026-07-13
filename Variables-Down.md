@@ -52,7 +52,7 @@ With default scope, the parameter would also be visible to younger siblings, cau
 
 ## In Practice
 
-The [Basics grammar](./Example-Basics.md) uses `:down` for class and function parameters:
+The [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics) uses `:down` for class and function parameters:
 
 ```
 class <<NAME:up>> ( <? <| , <||> <<NAME:down>> |> ?> ) { <-function, class, refference, variable-> }
@@ -62,8 +62,8 @@ In `testFile.txt`, `class C1 (a , b , c )` captures parameters `a`, `b`, `c` wit
 
 In `bridgeTest2.txt`, `function F4 ( eee, aaa, bbb )` captures `eee` with `:down`. Inside F4, `let yyy = eee` resolves to the **parameter** `eee`, not to `variable eee` in the parent class - the parameter shadows the outer variable.
 
-> See [Repo Analysis - Variable Resolution](./Repo-Analysis.md#variable-resolution) for more shadowing examples.
+> See [Repo Analysis - Variable Resolution](https://github.com/crodox-app/Wiki/wiki/Repo-Analysis#variable-resolution) for more shadowing examples.
 
 ---
 
-> **See also:** [`:following`](./Variables-Following.md) · [`:up`](./Variables-Up.md) · [`:siblings`](./Variables-Siblings.md) · [`:global`](./Variables-Global.md) · [`:hook`](./Variables-Hook.md)
+> **See also:** [`:following`](https://github.com/crodox-app/Wiki/wiki/Variables-Following) · [`:up`](https://github.com/crodox-app/Wiki/wiki/Variables-Up) · [`:siblings`](https://github.com/crodox-app/Wiki/wiki/Variables-Siblings) · [`:global`](https://github.com/crodox-app/Wiki/wiki/Variables-Global) · [`:hook`](https://github.com/crodox-app/Wiki/wiki/Variables-Hook)

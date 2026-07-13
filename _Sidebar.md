@@ -1,72 +1,73 @@
-### [Home](./Home.md)
+### [Home](https://github.com/crodox-app/Wiki/wiki/Home)
 
 ---
 
 ### Getting Started
-- [Getting Started](./Getting-Started.md)
-- [Sign-Up](./Sign-Up.md)
-- [Home Screen](./Home-Screen.md)
-- [Creating Your First Template](./Creating-First-Template.md)
-- [Template Editor](./Template-Editor.md)
-- [Application Navigation](./Application-Navigation.md)
-- [Syntax Overview](./Syntax-Overview.md)
+- [Getting Started](https://github.com/crodox-app/Wiki/wiki/Getting-Started)
+- [Sign-Up](https://github.com/crodox-app/Wiki/wiki/Sign-Up)
+- [Home Screen](https://github.com/crodox-app/Wiki/wiki/Home-Screen)
+- [Creating Your First Template](https://github.com/crodox-app/Wiki/wiki/Creating-First-Template)
+- [Template Editor](https://github.com/crodox-app/Wiki/wiki/Template-Editor)
+- [Application Navigation](https://github.com/crodox-app/Wiki/wiki/Application-Navigation)
+- [Syntax Overview](https://github.com/crodox-app/Wiki/wiki/Syntax-Overview)
 
 ### Workflows & Demos
-- [Workflow: End-to-End](./Workflow-End-to-End.md)
-- [Workflow: Test with simpleDemo](./Workflow-SimpleDemo.md)
-- [Workflow: Build Template from angularTemp](./Workflow-AngularTemplate.md)
-- [Demo Repositories](./Demo-Repositories.md)
-- [How to Create a Mod](./How-to-Create-a-Mod.md)
+- [Workflow: End-to-End](https://github.com/crodox-app/Wiki/wiki/Workflow-End-to-End)
+- [Workflow: Test with simpleDemo](https://github.com/crodox-app/Wiki/wiki/Workflow-SimpleDemo)
+- [Workflow: Build Template from angularTemp](https://github.com/crodox-app/Wiki/wiki/Workflow-AngularTemplate)
+- [Demo Repositories](https://github.com/crodox-app/Wiki/wiki/Demo-Repositories)
+- [How to Create a Mod](https://github.com/crodox-app/Wiki/wiki/How-to-Create-a-Mod)
 
 ### App
-- [Template](./App-Template.md)
-- [Workbench](./App-Workbench.md)
-- [GitHub Integration](./App-GitHub.md)
-- [GitHub App Installation](./GitHub-App-Installation.md)
-- [GitHub Repository Setup](./GitHub-Repository-Setup.md)
-- [GitHub Re-linking](./GitHub-Relink.md)
-- [Settings](./Settings.md)
+- [Template](https://github.com/crodox-app/Wiki/wiki/App-Template)
+- [Workbench](https://github.com/crodox-app/Wiki/wiki/App-Workbench)
+- [GitHub Integration](https://github.com/crodox-app/Wiki/wiki/App-GitHub)
+- [GitHub App Installation](https://github.com/crodox-app/Wiki/wiki/GitHub-App-Installation)
+- [GitHub Repository Setup](https://github.com/crodox-app/Wiki/wiki/GitHub-Repository-Setup)
+- [GitHub Re-linking](https://github.com/crodox-app/Wiki/wiki/GitHub-Relink)
+- [Settings](https://github.com/crodox-app/Wiki/wiki/Settings)
 
 ### Core Concepts
-- [Objects](./Objects.md)
-- [Sub-bodies](./Sub-bodies.md)
-- [References](./References.md)
-- [Or Statements](./Or-Statements.md)
-- [Repeat Statements](./Repeat-Statements.md)
-- [Jump Instructions](./Jump-Instructions.md)
+- [Objects](https://github.com/crodox-app/Wiki/wiki/Objects)
+- [Sub-bodies](https://github.com/crodox-app/Wiki/wiki/Sub-bodies)
+- [References](https://github.com/crodox-app/Wiki/wiki/References)
+- [Or Statements](https://github.com/crodox-app/Wiki/wiki/Or-Statements)
+- [Repeat Statements](https://github.com/crodox-app/Wiki/wiki/Repeat-Statements)
+- [Jump Instructions](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions)
 
 ### Grammar
-- [Grammar & Subgrammar](./Grammar-and-Subgrammar-Structure.md)
-- [Dependency Structure](./Dependency-Structure.md)
+- [Grammar & Subgrammar](https://github.com/crodox-app/Wiki/wiki/Grammar-and-Subgrammar-Structure)
+- [Dependency Structure](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure)
 
 ### Variables
-- [Overview](./Variables.md)
-- [Declarations](./Variable-Declarations.md)
+- [Overview](https://github.com/crodox-app/Wiki/wiki/Variables)
+- [Declarations](https://github.com/crodox-app/Wiki/wiki/Variable-Declarations)
 - Types
-  - [Path `<<"path">>`](./Variables-Path.md)
-  - [Reference `<<'name'>>`](./Variables-Reference.md)
-  - [Uppercase `<<NAME>>`](./Variables-Uppercase.md)
+  - [Path `<<"path">>`](https://github.com/crodox-app/Wiki/wiki/Variables-Path)
+  - [Reference `<<'name'>>`](https://github.com/crodox-app/Wiki/wiki/Variables-Reference)
+  - [Uppercase `<<NAME>>`](https://github.com/crodox-app/Wiki/wiki/Variables-Uppercase)
 - Scoping
-  - [`:following`](./Variables-Following.md)
-  - [`:up`](./Variables-Up.md)
-  - [`:down`](./Variables-Down.md)
-  - [`:siblings`](./Variables-Siblings.md)
-  - [`:global`](./Variables-Global.md)
-  - [`:hook`](./Variables-Hook.md)
+  - [`:following`](https://github.com/crodox-app/Wiki/wiki/Variables-Following)
+  - [`:up`](https://github.com/crodox-app/Wiki/wiki/Variables-Up)
+  - [`:down`](https://github.com/crodox-app/Wiki/wiki/Variables-Down)
+  - [`:siblings`](https://github.com/crodox-app/Wiki/wiki/Variables-Siblings)
+  - [`:global`](https://github.com/crodox-app/Wiki/wiki/Variables-Global)
+  - [`:hook`](https://github.com/crodox-app/Wiki/wiki/Variables-Hook)
 
 ### Advanced
-- [Query Language](./Query-Language.md)
+- [Query Language](https://github.com/crodox-app/Wiki/wiki/Query-Language)
 
 ### Examples
-- [Basics (Pseudo-code)](./Example-Basics.md)
-  - [Repo Analysis](./Repo-Analysis.md)
-  - [Analysing a Repository](./Analysing-a-Repository.md)
-- [Angular](./Example-Angular.md)
-- [Python](./Example-Python.md)
-- [T-SQL](./Example-TSQL.md)
+- [Basics (Pseudo-code)](https://github.com/crodox-app/Wiki/wiki/Example-Basics)
+  - [Repo Analysis](https://github.com/crodox-app/Wiki/wiki/Repo-Analysis)
+  - [Analysing a Repository](https://github.com/crodox-app/Wiki/wiki/Analysing-a-Repository)
+- [Angular](https://github.com/crodox-app/Wiki/wiki/Example-Angular)
+- [Python](https://github.com/crodox-app/Wiki/wiki/Example-Python)
+- [T-SQL](https://github.com/crodox-app/Wiki/wiki/Example-TSQL)
 
 ### Tools
-- [Template Generator](./Template-Generator.md)
+- [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator)
+- [Deployment Ways](https://github.com/crodox-app/Wiki/wiki/Deployment-Ways)
 
 ### Archived
-- [C# Example (Archived)](./Example-CSharp-Archived.md)
+- [C# Example (Archived)](https://github.com/crodox-app/Wiki/wiki/Example-CSharp-Archived)

@@ -267,4 +267,4 @@ This keeps the grammar modular and allows the column definition to be reused.
 python crodox_template_generator.py tsql --output tsql.crodox
 ```
 
-See [Template Generator](./Template-Generator.md) for details.
+See [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator) for details.

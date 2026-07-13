@@ -182,12 +182,12 @@ These objects are defined at the top level of the `.ts` file grammar and are the
 
 | Object | Description |
 |---|---|
-| `comment` | Hidden object - matches single-line (`//`) and multi-line (`/* */`) comments using [Jump Instructions](./Jump-Instructions.md) |
+| `comment` | Hidden object - matches single-line (`//`) and multi-line (`/* */`) comments using [Jump Instructions](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions) |
 | `{}`, `[]`, `()` | Hidden structural objects for braces, brackets, and parentheses |
 | `expression` | Matches `value.match(...)` expressions |
 | `paramMap` | Matches Angular route parameter access (`route.snapshot.paramMap.get(...)`) |
-| `import` | Matches ES module imports with [`:up` scope](./Variables-Up.md) so imported names are visible to all siblings |
-| `refference` | Matches `this.xxx` references using `![service\|service_call]` [dependency selection](./Dependency-Structure.md) |
+| `import` | Matches ES module imports with [`:up` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up) so imported names are visible to all siblings |
+| `refference` | Matches `this.xxx` references using `![service\|service_call]` [dependency selection](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure) |
 | `constructor` | Matches Angular constructors with dependency injection (decorators, access modifiers, type annotations) |
 | `function` | Matches general function/method calls |
 
@@ -216,7 +216,7 @@ These objects are defined at the top level of the `.ts` file grammar and are the
 | `input` | `@Input()` properties - handles setters/getters, type annotations, and initializers |
 | `output` | `@Output()` event emitters |
 | `selector` | Component selector metadata |
-| `templateUrl` | Links to the HTML template via [path variable](./Variables-Path.md) `<<"BBB".html>>` |
+| `templateUrl` | Links to the HTML template via [path variable](https://github.com/crodox-app/Wiki/wiki/Variables-Path) `<<"BBB".html>>` |
 | `template` | Inline template (uses jump to capture template string content) |
 | `styleUrls` / `styleUrl` | Links to CSS files via path variable `<<"CCC".css>>` |
 | `standalone` | Standalone component flag |
@@ -227,9 +227,9 @@ These objects are defined at the top level of the `.ts` file grammar and are the
 
 ### Key Patterns Used
 
-- **[Or Statements](./Or-Statements.md):** Used extensively for optional keywords (`private <||> public <||>`), string delimiters (`' ' <||> " "`), and optional semicolons/newlines (`; <||> \n`)
-- **[Repeat](./Repeat-Statements.md):** Used for comma-separated lists (parameters, imports, array members)
-- **[Jump](./Jump-Instructions.md):** Used for comments (`// -->> \n`), template strings (`` ` -->> ` ``), and expression skipping
-- **[References](./References.md):** `<<'name'>>` and `<<'variable'>>` create dependencies without overwriting
-- **[Dependency Selection](./Dependency-Structure.md):** `<<![service|service_call]name!>>` targets specific object types
-- **[Sub-bodies](./Sub-bodies.md):** `<-function->` in `component` creates one-directional dependency for methods
+- **[Or Statements](https://github.com/crodox-app/Wiki/wiki/Or-Statements):** Used extensively for optional keywords (`private <||> public <||>`), string delimiters (`' ' <||> " "`), and optional semicolons/newlines (`; <||> \n`)
+- **[Repeat](https://github.com/crodox-app/Wiki/wiki/Repeat-Statements):** Used for comma-separated lists (parameters, imports, array members)
+- **[Jump](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions):** Used for comments (`// -->> \n`), template strings (`` ` -->> ` ``), and expression skipping
+- **[References](https://github.com/crodox-app/Wiki/wiki/References):** `<<'name'>>` and `<<'variable'>>` create dependencies without overwriting
+- **[Dependency Selection](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure):** `<<![service|service_call]name!>>` targets specific object types
+- **[Sub-bodies](https://github.com/crodox-app/Wiki/wiki/Sub-bodies):** `<-function->` in `component` creates one-directional dependency for methods

@@ -43,7 +43,7 @@ Crodox resolves variables and dependencies using a scoping system that controls 
 
 ## In Practice
 
-The [Basics grammar](./Example-Basics.md) demonstrates several dependency patterns in the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo):
+The [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics) demonstrates several dependency patterns in the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo):
 
 | Source | Target | Mechanism |
 |---|---|---|
@@ -54,8 +54,8 @@ The [Basics grammar](./Example-Basics.md) demonstrates several dependency patter
 | `C1.F1(aaa)` | `variable aaa` | Reference `<<'name'>>` for the argument |
 | `let yyy = eee` in F4 | `parameter eee` (F4) | `:down` parameter shadows class-level `eee` |
 
-> See [Repo Analysis](./Repo-Analysis.md) for the full parsed trees and [Analysing a Repository](./Analysing-a-Repository.md) for a step-by-step walkthrough.
+> See [Repo Analysis](https://github.com/crodox-app/Wiki/wiki/Repo-Analysis) for the full parsed trees and [Analysing a Repository](https://github.com/crodox-app/Wiki/wiki/Analysing-a-Repository) for a step-by-step walkthrough.
 
 ---
 
-> **See also:** [Variables](./Variables.md) - Types and scoping · [Grammar Structure](./Grammar-and-Subgrammar-Structure.md) - File composition
+> **See also:** [Variables](https://github.com/crodox-app/Wiki/wiki/Variables) - Types and scoping · [Grammar Structure](https://github.com/crodox-app/Wiki/wiki/Grammar-and-Subgrammar-Structure) - File composition

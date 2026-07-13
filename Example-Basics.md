@@ -42,17 +42,17 @@ This example defines a minimal Crodox grammar that parses simple `.txt` files wr
 
 | Element | Description |
 |---|---|
-| `<~"FROM".txt~>` | Matches all `.txt` files. `"FROM"` is the [path variable](./Variables-Path.md) for cross-file linking. |
+| `<~"FROM".txt~>` | Matches all `.txt` files. `"FROM"` is the [path variable](https://github.com/crodox-app/Wiki/wiki/Variables-Path) for cross-file linking. |
 
 ### Objects
 
 | Object | Description |
 |---|---|
-| `import` | Imports a name or destructured name from another file. Uses [`:up` scope](./Variables-Up.md) so the imported name is visible to all siblings. `<<"FROM".txt>>` creates a [path dependency](./Variables-Path.md) to the referenced file. |
-| `class` | Class with an [uppercase variable](./Variables-Uppercase.md) `<<NAME:up>>` (overwrites, no dependency). Parameters use `<<NAME:down>>` to pass names into the class body. Body allows nested functions, classes, references, and variables. |
+| `import` | Imports a name or destructured name from another file. Uses [`:up` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up) so the imported name is visible to all siblings. `<<"FROM".txt>>` creates a [path dependency](https://github.com/crodox-app/Wiki/wiki/Variables-Path) to the referenced file. |
+| `class` | Class with an [uppercase variable](https://github.com/crodox-app/Wiki/wiki/Variables-Uppercase) `<<NAME:up>>` (overwrites, no dependency). Parameters use `<<NAME:down>>` to pass names into the class body. Body allows nested functions, classes, references, and variables. |
 | `function` | Function with `<<NAME:up>>`. Parameters with `<<NAME:down>>`. Body uses `<-function_->` - the underscore means it accepts **any** object type as children (wildcard sub-body). |
-| `variable` | `let` declaration. Optional initializer `= <<'name'>>` uses a [reference variable](./Variables-Reference.md) - creates a dependency without overwriting. |
-| `refference` | Method call on an object. `<<![class\|function]name!>>` uses [dependency selection](./Dependency-Structure.md) - only links to objects of type `class` or `function`. Parameters repeat with `<<'name'>>` references. |
+| `variable` | `let` declaration. Optional initializer `= <<'name'>>` uses a [reference variable](https://github.com/crodox-app/Wiki/wiki/Variables-Reference) - creates a dependency without overwriting. |
+| `refference` | Method call on an object. `<<![class\|function]name!>>` uses [dependency selection](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure) - only links to objects of type `class` or `function`. Parameters repeat with `<<'name'>>` references. |
 
 ---
 
@@ -60,15 +60,15 @@ This example defines a minimal Crodox grammar that parses simple `.txt` files wr
 
 | Concept | Where | What it does |
 |---|---|---|
-| [Path variable](./Variables-Path.md) `<<"FROM".txt>>` | `import` | Links files to each other |
-| [`:up` scope](./Variables-Up.md) | `import`, `class`, `function` | Makes names visible to parent and older siblings |
-| [`:down` scope](./Variables-Down.md) | `class`, `function` | Passes names into child objects (parameters) |
-| [Uppercase variable](./Variables-Uppercase.md) `<<NAME>>` | `class`, `function`, `variable` | Overwrites the value, does not create a dependency |
-| [Reference variable](./Variables-Reference.md) `<<'name'>>` | `variable`, `refference` | Creates a dependency, does not overwrite |
-| [Dependency selection](./Dependency-Structure.md) `<<![class\|function]name!>>` | `refference` | Limits which object types the reference can link to |
-| [Or statement](./Or-Statements.md) `<\| ... <\|\|> ... \|>` | `import`, `class`, `function` | Alternative patterns (e.g., direct import vs destructured) |
-| [Repeat](./Repeat-Statements.md) `<? ?>` | `class`, `function`, `refference` | Repeats parameters separated by commas |
-| [Sub-body](./Sub-bodies.md) `<-...->` | `class` | Named sub-body - only listed object types allowed as children |
+| [Path variable](https://github.com/crodox-app/Wiki/wiki/Variables-Path) `<<"FROM".txt>>` | `import` | Links files to each other |
+| [`:up` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up) | `import`, `class`, `function` | Makes names visible to parent and older siblings |
+| [`:down` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Down) | `class`, `function` | Passes names into child objects (parameters) |
+| [Uppercase variable](https://github.com/crodox-app/Wiki/wiki/Variables-Uppercase) `<<NAME>>` | `class`, `function`, `variable` | Overwrites the value, does not create a dependency |
+| [Reference variable](https://github.com/crodox-app/Wiki/wiki/Variables-Reference) `<<'name'>>` | `variable`, `refference` | Creates a dependency, does not overwrite |
+| [Dependency selection](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure) `<<![class\|function]name!>>` | `refference` | Limits which object types the reference can link to |
+| [Or statement](https://github.com/crodox-app/Wiki/wiki/Or-Statements) `<\| ... <\|\|> ... \|>` | `import`, `class`, `function` | Alternative patterns (e.g., direct import vs destructured) |
+| [Repeat](https://github.com/crodox-app/Wiki/wiki/Repeat-Statements) `<? ?>` | `class`, `function`, `refference` | Repeats parameters separated by commas |
+| [Sub-body](https://github.com/crodox-app/Wiki/wiki/Sub-bodies) `<-...->` | `class` | Named sub-body - only listed object types allowed as children |
 | Wildcard sub-body `<-name_->` | `function` | Underscore suffix - accepts any object type |
 
 ---
@@ -161,4 +161,4 @@ class C3 () {
 
 ---
 
-> **See also:** [Angular Example](./Example-Angular.md) - [Python Example](./Example-Python.md) - [Syntax Overview](./Syntax-Overview.md)
+> **See also:** [Angular Example](https://github.com/crodox-app/Wiki/wiki/Example-Angular) - [Python Example](https://github.com/crodox-app/Wiki/wiki/Example-Python) - [Syntax Overview](https://github.com/crodox-app/Wiki/wiki/Syntax-Overview)

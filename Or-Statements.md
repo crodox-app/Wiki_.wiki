@@ -34,7 +34,7 @@ A function with an optional visibility modifier:
 
 ## In Practice
 
-The [Basics grammar](./Example-Basics.md) uses or-statements in several places:
+The [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics) uses or-statements in several places:
 
 | Object | Or-statement | Alternatives |
 |---|---|---|
@@ -46,4 +46,4 @@ In the [Test_Repo](https://crodox-software-gmbh.ghe.com/crodox/Test_Repo), `impo
 
 ---
 
-> **Next:** [Repeat Statements](./Repeat-Statements.md) - Matching a pattern zero or more times.
+> **Next:** [Repeat Statements](https://github.com/crodox-app/Wiki/wiki/Repeat-Statements) - Matching a pattern zero or more times.

@@ -42,9 +42,9 @@ Visible objects can be referenced by other objects and appear in the dependency 
 
 **Key properties:**
 - Have a **name** between `<:` and `:>`
-- Can contain [sub-bodies](./Sub-bodies.md), [references](./References.md), [variables](./Variables.md), and all other elements
-- Participate in the [dependency structure](./Dependency-Structure.md)
-- Can be used as [references](./References.md) in other objects: `<-{class}->` 
+- Can contain [sub-bodies](https://github.com/crodox-app/Wiki/wiki/Sub-bodies), [references](https://github.com/crodox-app/Wiki/wiki/References), [variables](https://github.com/crodox-app/Wiki/wiki/Variables), and all other elements
+- Participate in the [dependency structure](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure)
+- Can be used as [references](https://github.com/crodox-app/Wiki/wiki/References) in other objects: `<-{class}->` 
 
 ---
 
@@ -83,7 +83,7 @@ Hidden objects are structural - they define patterns the parser needs to recogni
 
 ## In Practice
 
-In the [Basics grammar](./Example-Basics.md), all objects are visible:
+In the [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics), all objects are visible:
 
 | Object | Type | Why visible? |
 |---|---|---|
@@ -95,8 +95,8 @@ In the [Basics grammar](./Example-Basics.md), all objects are visible:
 
 If the Basics grammar also handled comments (e.g., `// hello world` in `refFile.txt`), those would be **hidden** objects since they carry no dependency information.
 
-> See [Analysing a Repository](./Analysing-a-Repository.md) for how these objects appear in a parsed result.
+> See [Analysing a Repository](https://github.com/crodox-app/Wiki/wiki/Analysing-a-Repository) for how these objects appear in a parsed result.
 
 ---
 
-> **Next:** [Sub-bodies](./Sub-bodies.md) - Nesting child objects inside parents.
+> **Next:** [Sub-bodies](https://github.com/crodox-app/Wiki/wiki/Sub-bodies) - Nesting child objects inside parents.

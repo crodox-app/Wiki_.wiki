@@ -57,4 +57,4 @@ Defines the variable used. Index must be included as each variable is a list of 
 
 ---
 
-> **See also:** [Variables](./Variables.md) · [Dependency Structure](./Dependency-Structure.md)
+> **See also:** [Variables](https://github.com/crodox-app/Wiki/wiki/Variables) · [Dependency Structure](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure)

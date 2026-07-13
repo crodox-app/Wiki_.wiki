@@ -82,4 +82,4 @@ When two object definitions match the same input, the **upper** definition takes
 
 ---
 
-> **See also:** [Dependency Structure](./Dependency-Structure.md) - How objects form dependency trees.
+> **See also:** [Dependency Structure](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure) - How objects form dependency trees.

@@ -8,52 +8,53 @@ Welcome to the Crodox documentation wiki. This guide covers syntax, grammar stru
 
 ## Table of Contents
 
-1. [Syntax Overview](./Syntax-Overview.md)
-2. [Dependency Structure](./Dependency-Structure.md)
-3. [Grammar and Subgrammar Structure](./Grammar-and-Subgrammar-Structure.md)
-4. [Objects](./Objects.md)
-5. [Sub-bodies](./Sub-bodies.md)
-6. [References](./References.md)
-7. [Or Statements](./Or-Statements.md)
-8. [Repeat Statements](./Repeat-Statements.md)
-9. [Jump Instructions](./Jump-Instructions.md)
-10. [Variables](./Variables.md)
-   - [Variable Declarations](./Variable-Declarations.md)
-   - [Path Variables](./Variables-Path.md)
-   - [Reference Variables](./Variables-Reference.md)
-   - [Uppercase Variables](./Variables-Uppercase.md)
-   - [Following Scope](./Variables-Following.md)
-   - [Up Scope](./Variables-Up.md)
-   - [Down Scope](./Variables-Down.md)
-   - [Siblings Scope](./Variables-Siblings.md)
-   - [Global Scope](./Variables-Global.md)
-   - [Hook Scope](./Variables-Hook.md)
-11. [Query Language](./Query-Language.md)
+1. [Syntax Overview](https://github.com/crodox-app/Wiki/wiki/Syntax-Overview)
+2. [Dependency Structure](https://github.com/crodox-app/Wiki/wiki/Dependency-Structure)
+3. [Grammar and Subgrammar Structure](https://github.com/crodox-app/Wiki/wiki/Grammar-and-Subgrammar-Structure)
+4. [Objects](https://github.com/crodox-app/Wiki/wiki/Objects)
+5. [Sub-bodies](https://github.com/crodox-app/Wiki/wiki/Sub-bodies)
+6. [References](https://github.com/crodox-app/Wiki/wiki/References)
+7. [Or Statements](https://github.com/crodox-app/Wiki/wiki/Or-Statements)
+8. [Repeat Statements](https://github.com/crodox-app/Wiki/wiki/Repeat-Statements)
+9. [Jump Instructions](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions)
+10. [Variables](https://github.com/crodox-app/Wiki/wiki/Variables)
+   - [Variable Declarations](https://github.com/crodox-app/Wiki/wiki/Variable-Declarations)
+   - [Path Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Path)
+   - [Reference Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Reference)
+   - [Uppercase Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Uppercase)
+   - [Following Scope](https://github.com/crodox-app/Wiki/wiki/Variables-Following)
+   - [Up Scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up)
+   - [Down Scope](https://github.com/crodox-app/Wiki/wiki/Variables-Down)
+   - [Siblings Scope](https://github.com/crodox-app/Wiki/wiki/Variables-Siblings)
+   - [Global Scope](https://github.com/crodox-app/Wiki/wiki/Variables-Global)
+   - [Hook Scope](https://github.com/crodox-app/Wiki/wiki/Variables-Hook)
+11. [Query Language](https://github.com/crodox-app/Wiki/wiki/Query-Language)
 12. [Examples](#examples)
 13. [Workflows](#workflows)
 
 ## Examples
 
-- [Basics](./Example-Basics.md)
-- [Angular](./Example-Angular.md)
-- [Python](./Example-Python.md)
-- [Rust](./Example-Rust.md)
-- [T-SQL](./Example-TSQL.md)
+- [Basics](https://github.com/crodox-app/Wiki/wiki/Example-Basics)
+- [Angular](https://github.com/crodox-app/Wiki/wiki/Example-Angular)
+- [Python](https://github.com/crodox-app/Wiki/wiki/Example-Python)
+- [Rust](https://github.com/crodox-app/Wiki/wiki/Example-Rust)
+- [T-SQL](https://github.com/crodox-app/Wiki/wiki/Example-TSQL)
 
 ## Workflows
 
-- [Workflow End to End](./Workflow-End-to-End.md)
-- [Workflow Simple Demo](./Workflow-SimpleDemo.md)
-- [Workflow Angular Template](./Workflow-AngularTemplate.md)
+- [Workflow End to End](https://github.com/crodox-app/Wiki/wiki/Workflow-End-to-End)
+- [Workflow Simple Demo](https://github.com/crodox-app/Wiki/wiki/Workflow-SimpleDemo)
+- [Workflow Angular Template](https://github.com/crodox-app/Wiki/wiki/Workflow-AngularTemplate)
 
 ## App and Setup
 
-- [Getting Started](./Getting-Started.md)
-- [GitHub App Installation](./GitHub-App-Installation.md)
-- [GitHub Repository Setup](./GitHub-Repository-Setup.md)
-- [GitHub Re-link](./GitHub-Relink.md)
-- [Template Generator](./Template-Generator.md)
+- [Getting Started](https://github.com/crodox-app/Wiki/wiki/Getting-Started)
+- [GitHub App Installation](https://github.com/crodox-app/Wiki/wiki/GitHub-App-Installation)
+- [GitHub Repository Setup](https://github.com/crodox-app/Wiki/wiki/GitHub-Repository-Setup)
+- [GitHub Re-link](https://github.com/crodox-app/Wiki/wiki/GitHub-Relink)
+- [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator)
+- [Deployment Ways](https://github.com/crodox-app/Wiki/wiki/Deployment-Ways)
 
 ---
 
-You can also use the wiki home page at [Home](./Home.md) and the navigation sidebar defined in [_Sidebar](./_Sidebar.md).
+You can also use the wiki home page at [Home](https://github.com/crodox-app/Wiki/wiki/Home) and the navigation sidebar defined in [_Sidebar](https://github.com/crodox-app/Wiki/wiki/_Sidebar).

@@ -43,7 +43,7 @@ With a standard `<<name>>`, the variable **is** overwritten, so subsequent refer
 
 ## In Practice
 
-The [Basics grammar](./Example-Basics.md) uses `<<'name'>>` in two objects:
+The [Basics grammar](https://github.com/crodox-app/Wiki/wiki/Example-Basics) uses `<<'name'>>` in two objects:
 
 | Object | Usage | Effect |
 |---|---|---|
@@ -52,8 +52,8 @@ The [Basics grammar](./Example-Basics.md) uses `<<'name'>>` in two objects:
 
 In `testFile.txt`, `let xxx = zzz` inside function F1 creates a dependency to `variable zzz` in the parent class C1. Because `<<'name'>>` is used (not `<<name>>`), the `name` variable is not overwritten - later references still resolve correctly.
 
-> See [Repo Analysis - Variable Resolution](./Repo-Analysis.md#variable-resolution) for the full resolution chain.
+> See [Repo Analysis - Variable Resolution](https://github.com/crodox-app/Wiki/wiki/Repo-Analysis#variable-resolution) for the full resolution chain.
 
 ---
 
-> **See also:** [Path Variables](./Variables-Path.md) · [Uppercase Variables](./Variables-Uppercase.md) · [All Variables](./Variables.md)
+> **See also:** [Path Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Path) · [Uppercase Variables](https://github.com/crodox-app/Wiki/wiki/Variables-Uppercase) · [All Variables](https://github.com/crodox-app/Wiki/wiki/Variables)

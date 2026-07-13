@@ -129,32 +129,32 @@ This page demonstrates a Crodox grammar definition for **Rust** (`.rs`) files, c
 
 | Object | Description |
 |---|---|
-| `comment_line` | Single-line comments (`// ... \n`) using [Jump](./Jump-Instructions.md) |
-| `comment_block` | Block comments (`/* ... */`) using [Jump](./Jump-Instructions.md) |
+| `comment_line` | Single-line comments (`// ... \n`) using [Jump](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions) |
+| `comment_block` | Block comments (`/* ... */`) using [Jump](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions) |
 | `()`, `[]`, `{}` | Structural delimiters for calls, arrays/slices, and blocks |
 
 ### Imports and Modules
 
 | Object | Description |
 |---|---|
-| `use` | `use path::Item` with optional `{ multi, import }` or `::*` glob. Uses [path variable](./Variables-Path.md) `<<"FROM">>` for cross-file dependency and [`:up` scope](./Variables-Up.md) so imported names are visible to siblings |
-| `mod` | Module declaration, either as a file reference (`mod name;`) or an inline block (`mod name { ... }`). Uses [`:up` scope](./Variables-Up.md) |
-| `attribute` | `#[...]` or `#![...]` outer/inner attributes using [Jump](./Jump-Instructions.md) |
+| `use` | `use path::Item` with optional `{ multi, import }` or `::*` glob. Uses [path variable](https://github.com/crodox-app/Wiki/wiki/Variables-Path) `<<"FROM">>` for cross-file dependency and [`:up` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up) so imported names are visible to siblings |
+| `mod` | Module declaration, either as a file reference (`mod name;`) or an inline block (`mod name { ... }`). Uses [`:up` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up) |
+| `attribute` | `#[...]` or `#![...]` outer/inner attributes using [Jump](https://github.com/crodox-app/Wiki/wiki/Jump-Instructions) |
 
 ### Declarations
 
 | Object | Description |
 |---|---|
 | `let` | Local variable binding with optional `mut`, type annotation, and initializer |
-| `const` | Compile-time constant with type annotation. Uses [`:up` scope](./Variables-Up.md) |
+| `const` | Compile-time constant with type annotation. Uses [`:up` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up) |
 | `static` | Static item, optionally `mut`, with type annotation |
 
 ### Functions
 
 | Object | Description |
 |---|---|
-| `param` | Function parameter: optional reference (`&` / `&mut`), name, and optional type annotation. Used as a [Reference](./References.md) inside `function` |
-| `function` | `fn name(params) -> ReturnType { ... }` with optional visibility, `async`, `unsafe`. Uses [`:up` scope](./Variables-Up.md) and `<-{param}->` [typed sub-body](./Sub-bodies.md) for parameters |
+| `param` | Function parameter: optional reference (`&` / `&mut`), name, and optional type annotation. Used as a [Reference](https://github.com/crodox-app/Wiki/wiki/References) inside `function` |
+| `function` | `fn name(params) -> ReturnType { ... }` with optional visibility, `async`, `unsafe`. Uses [`:up` scope](https://github.com/crodox-app/Wiki/wiki/Variables-Up) and `<-{param}->` [typed sub-body](https://github.com/crodox-app/Wiki/wiki/Sub-bodies) for parameters |
 
 ### Types
 
@@ -182,7 +182,7 @@ This page demonstrates a Crodox grammar definition for **Rust** (`.rs`) files, c
 
 | Object | Description |
 |---|---|
-| `macro_call` | Invocation of any macro: `name!(...)`, `name![...]`, or `name!{ ... }`. Uses [reference variable](./Variables-Reference.md) `<<'name'>>` to link to the macro definition |
+| `macro_call` | Invocation of any macro: `name!(...)`, `name![...]`, or `name!{ ... }`. Uses [reference variable](https://github.com/crodox-app/Wiki/wiki/Variables-Reference) `<<'name'>>` to link to the macro definition |
 
 ---
 

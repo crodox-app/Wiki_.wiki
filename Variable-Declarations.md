@@ -21,4 +21,4 @@ All declaration forms available in Crodox, shown with their type and default sco
 
 ---
 
-> **See also:** [Variables Overview](./Variables.md) · [Path](./Variables-Path.md) · [Reference](./Variables-Reference.md) · [Uppercase](./Variables-Uppercase.md)
+> **See also:** [Variables Overview](https://github.com/crodox-app/Wiki/wiki/Variables) · [Path](https://github.com/crodox-app/Wiki/wiki/Variables-Path) · [Reference](https://github.com/crodox-app/Wiki/wiki/Variables-Reference) · [Uppercase](https://github.com/crodox-app/Wiki/wiki/Variables-Uppercase)

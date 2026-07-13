@@ -47,26 +47,26 @@ graph TB
 
 | Scope | Direction | Description |
 |-------|-----------|-------------|
-| [`:following`](./Variables-Following.md) | Forward | Visible to siblings that come **after** this object *(default)* |
-| [`:up`](./Variables-Up.md) | Upward | Visible to **parent** objects |
-| [`:down`](./Variables-Down.md) | Downward | Visible to **child** objects |
-| [`:siblings`](./Variables-Siblings.md) | Lateral | Visible to **all** siblings (before and after) |
-| [`:global`](./Variables-Global.md) | Everywhere | Visible to **all** objects in the grammar |
-| [`:hook`](./Variables-Hook.md) | Targeted | Visible to a specifically **hooked** object |
+| [`:following`](https://github.com/crodox-app/Wiki/wiki/Variables-Following) | Forward | Visible to siblings that come **after** this object *(default)* |
+| [`:up`](https://github.com/crodox-app/Wiki/wiki/Variables-Up) | Upward | Visible to **parent** objects |
+| [`:down`](https://github.com/crodox-app/Wiki/wiki/Variables-Down) | Downward | Visible to **child** objects |
+| [`:siblings`](https://github.com/crodox-app/Wiki/wiki/Variables-Siblings) | Lateral | Visible to **all** siblings (before and after) |
+| [`:global`](https://github.com/crodox-app/Wiki/wiki/Variables-Global) | Everywhere | Visible to **all** objects in the grammar |
+| [`:hook`](https://github.com/crodox-app/Wiki/wiki/Variables-Hook) | Targeted | Visible to a specifically **hooked** object |
 
 ---
 
 ## Detailed Pages
 
 **Types:**
-- [Path Variables `<<"path">>`](./Variables-Path.md)
-- [Reference Variables `<<'name'>>`](./Variables-Reference.md)
-- [Uppercase Variables `<<NAME>>`](./Variables-Uppercase.md)
-- [Variable Declarations](./Variable-Declarations.md)
+- [Path Variables `<<"path">>`](https://github.com/crodox-app/Wiki/wiki/Variables-Path)
+- [Reference Variables `<<'name'>>`](https://github.com/crodox-app/Wiki/wiki/Variables-Reference)
+- [Uppercase Variables `<<NAME>>`](https://github.com/crodox-app/Wiki/wiki/Variables-Uppercase)
+- [Variable Declarations](https://github.com/crodox-app/Wiki/wiki/Variable-Declarations)
 
 **Scoping:**
-- [`:following`](./Variables-Following.md) · [`:up`](./Variables-Up.md) · [`:down`](./Variables-Down.md) · [`:siblings`](./Variables-Siblings.md) · [`:global`](./Variables-Global.md) · [`:hook`](./Variables-Hook.md)
+- [`:following`](https://github.com/crodox-app/Wiki/wiki/Variables-Following) · [`:up`](https://github.com/crodox-app/Wiki/wiki/Variables-Up) · [`:down`](https://github.com/crodox-app/Wiki/wiki/Variables-Down) · [`:siblings`](https://github.com/crodox-app/Wiki/wiki/Variables-Siblings) · [`:global`](https://github.com/crodox-app/Wiki/wiki/Variables-Global) · [`:hook`](https://github.com/crodox-app/Wiki/wiki/Variables-Hook)
 
 ---
 
-> **Next:** [Variable Declarations](./Variable-Declarations.md) - How variables are declared in grammar definitions.
+> **Next:** [Variable Declarations](https://github.com/crodox-app/Wiki/wiki/Variable-Declarations) - How variables are declared in grammar definitions.
