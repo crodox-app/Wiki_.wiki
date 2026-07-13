@@ -1,0 +1,5 @@
+# Internal / sensitive assets — must never be committed to this public wiki
+*.docx
+*.zip
+*.py
+images/2026-*
