@@ -16,7 +16,7 @@ A mod is a single modification rule inside a condition. A condition decides when
 
 Pick the extracted object in the editor, then open the Patch Maker.
 
-![Patch Maker overview](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/2026-06-18%2009_42_53-Philip%20Albrecht%20_%20Birdt%20_%20Benedict.Albrecht@birdt.de%20_%20Microsoft%20Teams.png)
+![Patch Maker overview](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/patch-maker-overview.png)
 
 In this example, the selected condition is `title==="component"`.
 
@@ -26,7 +26,7 @@ In this example, the selected condition is `title==="component"`.
 
 In **Condition Details**, set a clear condition name.
 
-![Condition name](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/2026-06-18%2009_44_58-Philip%20Albrecht%20_%20Birdt%20_%20Benedict.Albrecht@birdt.de%20_%20Microsoft%20Teams.png)
+![Condition name](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/patch-maker-condition.png)
 
 Example condition:
 - `title==="component"`
@@ -39,7 +39,7 @@ Use one condition per object type when possible. It keeps mods easier to maintai
 
 Add one or more mods under **MODIFICATIONS**.
 
-![Modification list](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/2026-06-18%2009_43_10-Philip%20Albrecht%20_%20Birdt%20_%20Benedict.Albrecht@birdt.de%20_%20Microsoft%20Teams.png)
+![Modification list](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/patch-maker-modifications.png)
 
 Example mods:
 - `RouteList` -> `src/app/sidebar/sidebar.component.ts`
@@ -55,7 +55,7 @@ Tip:
 
 Inside the mod content, use placeholders from the selected object.
 
-![Placeholder usage](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/2026-06-18%2009_44_08-Philip%20Albrecht%20_%20Birdt%20_%20Benedict.Albrecht@birdt.de%20_%20Microsoft%20Teams.png)
+![Placeholder usage](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/patch-maker-placeholder.png)
 
 Example snippet:
 ```ts
@@ -72,7 +72,7 @@ routeList: string[][] = [
 
 Check the extracted object values in the object panel before finalizing your placeholder.
 
-![Object values](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/2026-06-18%2009_44_15-Philip%20Albrecht%20_%20Birdt%20_%20Benedict.Albrecht@birdt.de%20_%20Microsoft%20Teams.png)
+![Object values](https://raw.githubusercontent.com/wiki/crodox-app/Wiki/images/patch-maker-object-values.png)
 
 If the object shows:
 - `name[0] = "DashboardComponent"`
