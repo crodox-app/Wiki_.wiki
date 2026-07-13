@@ -122,7 +122,6 @@ graph LR
 | Tool | Description |
 |------|-------------|
 | [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator) | Python CLI to generate starter Crodox definitions |
-| [Deployment Ways](https://github.com/crodox-app/Wiki/wiki/Deployment-Ways) | Reference deployment paths for wiki and code README |
 
 ---
 

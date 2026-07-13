@@ -53,7 +53,6 @@ Welcome to the Crodox documentation wiki. This guide covers syntax, grammar stru
 - [GitHub Repository Setup](https://github.com/crodox-app/Wiki/wiki/GitHub-Repository-Setup)
 - [GitHub Re-link](https://github.com/crodox-app/Wiki/wiki/GitHub-Relink)
 - [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator)
-- [Deployment Ways](https://github.com/crodox-app/Wiki/wiki/Deployment-Ways)
 
 ---
 

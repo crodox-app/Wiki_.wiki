@@ -67,7 +67,6 @@
 
 ### Tools
 - [Template Generator](https://github.com/crodox-app/Wiki/wiki/Template-Generator)
-- [Deployment Ways](https://github.com/crodox-app/Wiki/wiki/Deployment-Ways)
 
 ### Archived
 - [C# Example (Archived)](https://github.com/crodox-app/Wiki/wiki/Example-CSharp-Archived)
